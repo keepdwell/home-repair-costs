@@ -3,9 +3,9 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-03",
-  "guidesCovered": 635,
-  "rows": 3157,
+  "generatedAt": "2026-12-04",
+  "guidesCovered": 638,
+  "rows": 3172,
   "data": [
     {
       "guide": "Bedroom Has No Ceiling Light? Fix the Switched Outlet 4 Ways",
@@ -2244,7 +2244,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Installed total: part $15–$60 + labour, trip, and testing. Home Therapist $299 flat, Tampa Bay, November 2026; AC Repair DFW range $150–$400",
+      "notes": "Installed total: part $15–$60 + labor, trip, and testing. Home Therapist $299 flat, Tampa Bay, November 2026; AC Repair DFW range $150–$400",
       "updated": "2026-11-27"
     },
     {
@@ -2258,7 +2258,7 @@
       "cost": "$75–$150",
       "costLowUSD": 75,
       "costHighUSD": 150,
-      "notes": "Labour only, about 1 hour on site; no parts. Zimmerman Electric 2026 pricing guide, Indianapolis; the fee is often credited toward a repair done the same visit",
+      "notes": "Labor only, about 1 hour on site; no parts. Zimmerman Electric 2026 pricing guide, Indianapolis; the fee is often credited toward a repair done the same visit",
       "updated": "2026-11-27"
     },
     {
@@ -2272,7 +2272,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Installed total: part $25–$100 + labour. HVAC Calc Hub 2026 range; Home Therapist $299 flat, Tampa Bay, November 2026",
+      "notes": "Installed total: part $25–$100 + labor. HVAC Calc Hub 2026 range; Home Therapist $299 flat, Tampa Bay, November 2026",
       "updated": "2026-11-27"
     },
     {
@@ -2286,7 +2286,7 @@
       "cost": "$1,500–$3,500",
       "costLowUSD": 1500,
       "costHighUSD": 3500,
-      "notes": "Installed total: panel, main breaker, labour, and permit. Zimmerman Electric 2026, Indianapolis; a full service upgrade with meter work runs $2,600–$8,500 (Xlectrical, South Florida)",
+      "notes": "Installed total: panel, main breaker, labor, and permit. Zimmerman Electric 2026, Indianapolis; a full service upgrade with meter work runs $2,600–$8,500 (Xlectrical, South Florida)",
       "updated": "2026-11-27"
     },
     {
@@ -2300,7 +2300,7 @@
       "cost": "$900–$1,200",
       "costLowUSD": 900,
       "costHighUSD": 1200,
-      "notes": "Installed total: unit in the mid-$300s direct from Micro-Air + labour and setup. Home Therapist $1,069 flat, Tampa Bay, November 2026",
+      "notes": "Installed total: unit in the mid-$300s direct from Micro-Air + labor and setup. Home Therapist $1,069 flat, Tampa Bay, November 2026",
       "updated": "2026-11-27"
     },
     {
@@ -3014,7 +3014,7 @@
       "cost": "$171–$400",
       "costLowUSD": 171,
       "costHighUSD": 400,
-      "notes": "Installed total: part about $10–$60 + labour, trip, and testing. Home Comfort Alliance $171 fixed price for a breaker replacement, September 2026; the top of the range covers a dual-function AFCI/GFCI breaker or a panel with access problems",
+      "notes": "Installed total: part about $10–$60 + labor, trip, and testing. Home Comfort Alliance $171 fixed price for a breaker replacement, September 2026; the top of the range covers a dual-function AFCI/GFCI breaker or a panel with access problems",
       "updated": "2026-11-30"
     },
     {
@@ -3028,7 +3028,7 @@
       "cost": "$179–$295",
       "costLowUSD": 179,
       "costHighUSD": 295,
-      "notes": "Parts $0; labour $179–$295; total $179–$295 for the visit. Home Comfort Alliance $179 dispatch fee including a 30-minute diagnostic, September 2026; Smiley Electric $295 service appointment including the visit and first hour of labour, November 2026",
+      "notes": "Parts $0; labor $179–$295; total $179–$295 for the visit. Home Comfort Alliance $179 dispatch fee including a 30-minute diagnostic, September 2026; Smiley Electric $295 service appointment including the visit and first hour of labor, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -3042,7 +3042,7 @@
       "cost": "$104–$300",
       "costLowUSD": 104,
       "costHighUSD": 300,
-      "notes": "Installed total: part about $3–$15 + labour, trip, and testing. Home Comfort Alliance $104 fixed price for a standard outlet replacement, September 2026; the top of the range covers extra devices on the same chain or a box that needs repair",
+      "notes": "Installed total: part about $3–$15 + labor, trip, and testing. Home Comfort Alliance $104 fixed price for a standard outlet replacement, September 2026; the top of the range covers extra devices on the same chain or a box that needs repair",
       "updated": "2026-11-30"
     },
     {
@@ -3056,7 +3056,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Installed total: part about $20–$40 + labour, trip, and testing. Clements Electric GFCI installation guide, Dallas-Fort Worth, November 2026; a GFCI that will not reset is replaced, not reset again",
+      "notes": "Installed total: part about $20–$40 + labor, trip, and testing. Clements Electric GFCI installation guide, Dallas-Fort Worth, November 2026; a GFCI that will not reset is replaced, not reset again",
       "updated": "2026-11-30"
     },
     {
@@ -3420,7 +3420,7 @@
       "cost": "$250–$800",
       "costLowUSD": 250,
       "costHighUSD": 800,
-      "notes": "Installed total: breaker + cable + labour. Angi, October 2026; a short run from the panel is the low end, finished walls and long runs the high end",
+      "notes": "Installed total: breaker + cable + labor. Angi, October 2026; a short run from the panel is the low end, finished walls and long runs the high end",
       "updated": "2026-11-27"
     },
     {
@@ -3434,7 +3434,7 @@
       "cost": "$33–$90",
       "costLowUSD": 33,
       "costHighUSD": 90,
-      "notes": "Parts only, purchase price, no labour. $33 for a basic Pelonis at Home Depot, $50 to $90 for Lasko towers, November 2026 listings",
+      "notes": "Parts only, purchase price, no labor. $33 for a basic Pelonis at Home Depot, $50 to $90 for Lasko towers, November 2026 listings",
       "updated": "2026-11-27"
     },
     {
@@ -3448,7 +3448,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Installed total: receptacle $3–$7 + labour + trip charge. Angi, October 2026; a standard outlet is the low end, GFCI or AFCI the high end",
+      "notes": "Installed total: receptacle $3–$7 + labor + trip charge. Angi, October 2026; a standard outlet is the low end, GFCI or AFCI the high end",
       "updated": "2026-11-27"
     },
     {
@@ -3490,7 +3490,7 @@
       "cost": "$250–$900",
       "costLowUSD": 250,
       "costHighUSD": 900,
-      "notes": "The permanent cure: one circuit that belongs to the heater. HomeGuide puts a dedicated circuit install at $250–$900 and Angi's 2026 average is $700, with materials at $100–$150 and the rest labour. Short runs with open basement or attic access sit at the low end; fishing wire through finished walls costs more",
+      "notes": "The permanent cure: one circuit that belongs to the heater. HomeGuide puts a dedicated circuit install at $250–$900 and Angi's 2026 average is $700, with materials at $100–$150 and the rest labor. Short runs with open basement or attic access sit at the low end; fishing wire through finished walls costs more",
       "updated": "2026-11-19"
     },
     {
@@ -3504,7 +3504,7 @@
       "cost": "$100–$260",
       "costLowUSD": 100,
       "costHighUSD": 260,
-      "notes": "HomeGuide's 2026 figures put this job at $100–$260: the breaker itself is $5–$40 standard, $20–$150 for AFCI/GFCI types, and the rest is labour and the call-out fee. A heat-damaged outlet gets replaced, not cleaned up and reused",
+      "notes": "HomeGuide's 2026 figures put this job at $100–$260: the breaker itself is $5–$40 standard, $20–$150 for AFCI/GFCI types, and the rest is labor and the call-out fee. A heat-damaged outlet gets replaced, not cleaned up and reused",
       "updated": "2026-11-19"
     },
     {
@@ -4050,7 +4050,7 @@
       "cost": "$350–$1,000",
       "costLowUSD": 350,
       "costHighUSD": 1000,
-      "notes": "The pan itself is $30–$200 by material (Angi); the labour is the bill, because the coil often has to be lifted or removed to swap it. Angi's 2026 average for the job is $600",
+      "notes": "The pan itself is $30–$200 by material (Angi); the labor is the bill, because the coil often has to be lifted or removed to swap it. Angi's 2026 average for the job is $600",
       "updated": "2026-11-16"
     },
     {
@@ -14946,6 +14946,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "kickspace heater not working",
+      "item": "Diagnostic visit only",
+      "cost": "$125–$225",
+      "costLowUSD": 125,
+      "costHighUSD": 225,
+      "notes": "Estimate for a heating technician to prove whether the fault is flow, aquastat, fan, or power before parts are ordered; ask whether any of the fee is credited toward the repair, since that varies by firm",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "kickspace heater not working",
+      "item": "Electric toe-kick unit installed by an electrician",
+      "cost": "$365–$705",
+      "costLowUSD": 365,
+      "costHighUSD": 705,
+      "notes": "Estimate built from the part prices above plus typical labor of $150 to $350 for a like-for-like swap with no new wiring; a new circuit or a moved junction box costs more and needs its own quote",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "kickspace heater not working",
+      "item": "Electric toe-kick unit, part only",
+      "cost": "$215–$355",
+      "costLowUSD": 215,
+      "costHighUSD": 355,
+      "notes": "Parts only, December 2026 retail: a Cadet Perfectoe unit listed at $214.99 and King Electric multi-watt units at $339.99 to $355.35; match voltage and wattage to the old unit before ordering",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "kickspace heater not working",
+      "item": "Hydronic fan and motor assembly or aquastat, fitted by a heating technician",
+      "cost": "Quote by part number",
+      "costLowUSD": null,
+      "costHighUSD": null,
+      "notes": "Smith Quiet-One parts are replaceable, including the fan and motor assembly and aquastat S10046 on the maker's parts list, but no verified retail part price was published in December 2026, so ask for the part number, part price, and labor as separate lines",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "kickspace heater not working",
+      "item": "Hydronic kickspace unit replaced by a heating technician",
+      "cost": "Call for pricing",
+      "costLowUSD": null,
+      "costHighUSD": null,
+      "notes": "Smith hydronic unit pricing was not publicly listed at Ferguson in December 2026, so no honest unit price can be printed here; the written quote should separate the unit, labor, drain-down and refill, and air purging",
+      "updated": "2026-12-02"
+    },
+    {
       "guide": "Lowest Safe Thermostat Setting While Away: 55°F Fails",
       "guideUrl": "/heating-cooling/thermostat-controls/lowest-safe-thermostat-setting-while-away-in-winter/",
       "category": "heating-cooling",
@@ -15628,7 +15698,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Installed total: part about $25–$60 + labour and testing. Quincy oil furnace lockout pricing, November 2026",
+      "notes": "Installed total: part about $25–$60 + labor and testing. Quincy oil furnace lockout pricing, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -15642,7 +15712,7 @@
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Labour only, no parts; about 1 hour on site. HomeGuide 2026 diagnostic range; Quincy oil furnace lockout pricing lists an $89 visit, November 2026",
+      "notes": "Labor only, no parts; about 1 hour on site. HomeGuide 2026 diagnostic range; Quincy oil furnace lockout pricing lists an $89 visit, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -15656,7 +15726,7 @@
       "cost": "$300–$700",
       "costLowUSD": 300,
       "costHighUSD": 700,
-      "notes": "Installed total: pump about $150–$350 + labour and line bleeding. Quincy oil furnace lockout pricing, November 2026",
+      "notes": "Installed total: pump about $150–$350 + labor and line bleeding. Quincy oil furnace lockout pricing, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -15670,7 +15740,7 @@
       "cost": "$175–$450",
       "costLowUSD": 175,
       "costHighUSD": 450,
-      "notes": "Installed total: transformer about $75–$200 + electrodes and labour. Quincy oil furnace lockout pricing, November 2026",
+      "notes": "Installed total: transformer about $75–$200 + electrodes and labor. Quincy oil furnace lockout pricing, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -15684,7 +15754,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Installed total: control about $120–$300 + labour and retest. Quincy oil furnace lockout pricing, November 2026",
+      "notes": "Installed total: control about $120–$300 + labor and retest. Quincy oil furnace lockout pricing, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -17224,7 +17294,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Installed total: part $50–$150 + labour + pressure test and leak check $50–$150. A simple swap on an existing line runs $200–$300; a new run with a permit can reach $1,500",
+      "notes": "Installed total: part $50–$150 + labor + pressure test and leak check $50–$150. A simple swap on an existing line runs $200–$300; a new run with a permit can reach $1,500",
       "updated": "2026-11-27"
     },
     {
@@ -21750,6 +21820,76 @@
       "updated": "2026-11-20"
     },
     {
+      "guide": "Zone Damper Stuck Closed? Why One Zone Gets No Heat",
+      "guideUrl": "/heating-cooling/furnace/zone-damper-stuck-closed/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "zone damper stuck closed",
+      "item": "Actuator replaced by a technician",
+      "cost": "$150-$350",
+      "costLowUSD": 150,
+      "costHighUSD": 350,
+      "notes": "Parts plus labor total. The part portion is roughly $64-$100 as above, so the labor portion is the remainder, roughly $86-$250 depending on access. Basis: Bradford Heating and Cooling zone control pricing, checked December 2026.",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Zone Damper Stuck Closed? Why One Zone Gets No Heat",
+      "guideUrl": "/heating-cooling/furnace/zone-damper-stuck-closed/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "zone damper stuck closed",
+      "item": "Damper actuator motor, part only",
+      "cost": "$64-$100",
+      "costLowUSD": 64,
+      "costHighUSD": 100,
+      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: an eBay listing for a Honeywell M847D replacement at $63.59 and replacement motors generally listed at $75-$100, checked December 2026. Match the model number on the old actuator.",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Zone Damper Stuck Closed? Why One Zone Gets No Heat",
+      "guideUrl": "/heating-cooling/furnace/zone-damper-stuck-closed/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "zone damper stuck closed",
+      "item": "Whole zone damper replaced",
+      "cost": "About $350",
+      "costLowUSD": 350,
+      "costHighUSD": 350,
+      "notes": "Parts plus labor total for a typical residential damper with actuator. Angi publishes the total without splitting it; the actuator part inside it is the $64-$100 item above, and the rest is the damper body and labor. Basis: Angi HVAC damper guide, checked December 2026.",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Zone Damper Stuck Closed? Why One Zone Gets No Heat",
+      "guideUrl": "/heating-cooling/furnace/zone-damper-stuck-closed/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "zone damper stuck closed",
+      "item": "Zone board replaced by a technician",
+      "cost": "$350-$650",
+      "costLowUSD": 350,
+      "costHighUSD": 650,
+      "notes": "Parts plus labor total. The part portion is $200-$380 as above, so the labor portion is the remainder, roughly $70-$450 depending on model and rewiring time. Basis: Bradford Heating and Cooling zone control pricing, checked December 2026.",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Zone Damper Stuck Closed? Why One Zone Gets No Heat",
+      "guideUrl": "/heating-cooling/furnace/zone-damper-stuck-closed/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "zone damper stuck closed",
+      "item": "Zone board, part only",
+      "cost": "$200-$380",
+      "costLowUSD": 200,
+      "costHighUSD": 380,
+      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: Honeywell HZ322 boards listed at $200-$280 and HZ432 boards at $280-$380, checked December 2026. The board model must match the number of zones and damper type.",
+      "updated": "2026-12-02"
+    },
+    {
       "guide": "9 Essential Tools Every New Homeowner Actually Needs",
       "guideUrl": "/homeowner-basics/getting-started/homeowner-tools-starter-list/",
       "category": "homeowner-basics",
@@ -25484,7 +25624,7 @@
       "cost": "DIY $1.50–$4/ft · Almost never pro-installed",
       "costLowUSD": 1.5,
       "costHighUSD": 4,
-      "notes": "Sold by the box at home centres. Cheapest to buy, shortest-lived: foam typically needs replacing in 3–5 years, sooner in strong sun. HomeGuide 2026 material prices: foam $1.50–$3.50/ft, brush $2–$4/ft",
+      "notes": "Sold by the box at home centers. Cheapest to buy, shortest-lived: foam typically needs replacing in 3–5 years, sooner in strong sun. HomeGuide 2026 material prices: foam $1.50–$3.50/ft, brush $2–$4/ft",
       "updated": "2026-11-16"
     },
     {
@@ -25526,7 +25666,7 @@
       "cost": "Installed $3.50–$6.50/ft",
       "costLowUSD": 3.5,
       "costHighUSD": 6.5,
-      "notes": "Angi 2026 range; $550–$1,000 per 150 ft. Solid aluminium cover, water follows the curve into a slot. Rarely sold as a true DIY product",
+      "notes": "Angi 2026 range; $550–$1,000 per 150 ft. Solid aluminum cover, water follows the curve into a slot. Rarely sold as a true DIY product",
       "updated": "2026-11-16"
     },
     {
@@ -25536,11 +25676,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "gutter guards worth it",
-      "item": "Screen guards (plastic or aluminium)",
+      "item": "Screen guards (plastic or aluminum)",
       "cost": "DIY $0.50–$3/ft · Installed $5–$8/ft",
       "costLowUSD": 0.5,
       "costHighUSD": 3,
-      "notes": "The cheap end of the market. Plastic screens go brittle in sun within a few years; aluminium lasts longer. Both let seeds and grit through the holes. HomeGuide 2026 material prices: plastic $0.50–$1/ft, perforated aluminium $0.50–$2/ft; Angi puts a screened system at $6–$8/ft installed",
+      "notes": "The cheap end of the market. Plastic screens go brittle in sun within a few years; aluminum lasts longer. Both let seeds and grit through the holes. HomeGuide 2026 material prices: plastic $0.50–$1/ft, perforated aluminum $0.50–$2/ft; Angi puts a screened system at $6–$8/ft installed",
       "updated": "2026-11-16"
     },
     {
@@ -25652,7 +25792,7 @@
       "cost": "$60–$150",
       "costLowUSD": 60,
       "costHighUSD": 150,
-      "notes": "Non-negotiable for grey water; for sewage, this line item becomes 'call a professional instead'",
+      "notes": "Non-negotiable for gray water; for sewage, this line item becomes 'call a professional instead'",
       "updated": "2026-11-16"
     },
     {
@@ -33772,7 +33912,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Labour only, no parts: 1–2 hours on site with acoustic listening equipment. Angi and HomeAdvisor national data, June 2026, via CostPlain; Get Me A Plumber puts the wider detection range at $150–$600",
+      "notes": "Labor only, no parts: 1–2 hours on site with acoustic listening equipment. Angi and HomeAdvisor national data, June 2026, via CostPlain; Get Me A Plumber puts the wider detection range at $150–$600",
       "updated": "2026-11-30"
     },
     {
@@ -33786,7 +33926,7 @@
       "cost": "$500–$2,500",
       "costLowUSD": 500,
       "costHighUSD": 2500,
-      "notes": "Installed total for a typical yard-line repair: excavation, pipe section, backfill, and labour. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full line replacement runs higher by length",
+      "notes": "Installed total for a typical yard-line repair: excavation, pipe section, backfill, and labor. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full line replacement runs higher by length",
       "updated": "2026-11-30"
     },
     {
@@ -33800,7 +33940,7 @@
       "cost": "$630–$4,400",
       "costLowUSD": 630,
       "costHighUSD": 4400,
-      "notes": "Installed total including detection: pipe section and fittings $50–$150 + labour, excavation, and concrete patch; flooring build-back extra. Angi and HomeAdvisor national average $2,280, June 2026, via CostPlain and Get Me A Plumber slab-leak guide",
+      "notes": "Installed total including detection: pipe section and fittings $50–$150 + labor, excavation, and concrete patch; flooring build-back extra. Angi and HomeAdvisor national average $2,280, June 2026, via CostPlain and Get Me A Plumber slab-leak guide",
       "updated": "2026-11-30"
     },
     {
@@ -33814,7 +33954,7 @@
       "cost": "$5–$15",
       "costLowUSD": 5,
       "costHighUSD": 15,
-      "notes": "DIY: part $5–$15 + no labour. Pro total $100–$250: part $5–$15 + labour and trip. Korky 2001BP universal flapper; Get Me A Plumber 2026 high-water-bill guide, November 2026",
+      "notes": "DIY: part $5–$15 + no labor. Pro total $100–$250: part $5–$15 + labor and trip. Korky 2001BP universal flapper; Get Me A Plumber 2026 high-water-bill guide, November 2026",
       "updated": "2026-11-30"
     },
     {
@@ -33828,7 +33968,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Installed total: valve rebuild kit $50–$150 + labour and testing. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full control-head replacement costs more",
+      "notes": "Installed total: valve rebuild kit $50–$150 + labor and testing. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full control-head replacement costs more",
       "updated": "2026-11-30"
     },
     {
@@ -34514,7 +34654,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "One-time cost that brings the lid to the surface and ends digging at every future pump-out. A kit alone runs $125–$470 per opening; the installed price adds digging, sealing and labour",
+      "notes": "One-time cost that brings the lid to the surface and ends digging at every future pump-out. A kit alone runs $125–$470 per opening; the installed price adds digging, sealing and labor",
       "updated": "2026-11-16"
     },
     {
@@ -37652,6 +37792,76 @@
       "costHighUSD": 1600,
       "notes": "Installed price including labor and floats; grinder pumps run higher, typically $1,500–$3,000 installed, and deep chambers sit at the top of the range",
       "updated": "2026-11-16"
+    },
+    {
+      "guide": "Sewage Ejector Pump Alarm Going Off? Stop Water First",
+      "guideUrl": "/water-waste/plumbing/sewage-ejector-pump-alarm-going-off/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewage ejector pump alarm going off",
+      "item": "Annual inspection and alarm test visit",
+      "cost": "$100–$200",
+      "costLowUSD": 100,
+      "costHighUSD": 200,
+      "notes": "Angi annual inspection band; use this visit to price a float, alarm, or check valve fault found by testing, since small-part repair totals depend on the exact switch and access",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Sewage Ejector Pump Alarm Going Off? Stop Water First",
+      "guideUrl": "/water-waste/plumbing/sewage-ejector-pump-alarm-going-off/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewage ejector pump alarm going off",
+      "item": "Grinder pump replacement, installed total",
+      "cost": "$2,000–$4,000",
+      "costLowUSD": 2000,
+      "costHighUSD": 4000,
+      "notes": "Angi installed band when the basin needs a grinder unit rather than a standard ejector; the grinder unit alone commonly runs $1,000–$2,500 before labor",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Sewage Ejector Pump Alarm Going Off? Stop Water First",
+      "guideUrl": "/water-waste/plumbing/sewage-ejector-pump-alarm-going-off/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewage ejector pump alarm going off",
+      "item": "Labor portion of an ejector pump replacement",
+      "cost": "$650–$1,200",
+      "costLowUSD": 650,
+      "costHighUSD": 1200,
+      "notes": "Angi labor band for the replacement job; tight access, a heavy cast iron pump, or a failed check valve found during the swap pushes labor toward the top",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Sewage Ejector Pump Alarm Going Off? Stop Water First",
+      "guideUrl": "/water-waste/plumbing/sewage-ejector-pump-alarm-going-off/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewage ejector pump alarm going off",
+      "item": "Pump unit only, parts",
+      "cost": "$150–$500 plastic; $200–$2,000 cast iron",
+      "costLowUSD": 150,
+      "costHighUSD": 500,
+      "notes": "Angi material bands by pump body type; horsepower, solids handling, float type, and brand move the price inside each band, so match the old pump plate before ordering",
+      "updated": "2026-12-02"
+    },
+    {
+      "guide": "Sewage Ejector Pump Alarm Going Off? Stop Water First",
+      "guideUrl": "/water-waste/plumbing/sewage-ejector-pump-alarm-going-off/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewage ejector pump alarm going off",
+      "item": "Standard ejector pump replaced by a plumber, installed total",
+      "cost": "$850–$3,500",
+      "costLowUSD": 850,
+      "costHighUSD": 3500,
+      "notes": "Angi puts most replacements in this band with an average near $2,300; the quote should name the pump model, float arrangement, check valve, lid seal, and disposal of the old pump",
+      "updated": "2026-12-02"
     },
     {
       "guide": "Sewer Line Replacement Cost 2026: Per-Foot Prices Decoded",
