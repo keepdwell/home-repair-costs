@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "guidesCovered": 641,
   "rows": 3185,
   "data": [
@@ -298,7 +298,7 @@
       "cost": "$2,500–$5,000+",
       "costLowUSD": 2500,
       "costHighUSD": 5000,
-      "notes": "The service itself, not just the panel, is undersized or deteriorated. No named Angi or HomeGuide figure was found for this full scope, so the post's range is carried unchanged; the utility's side drives price and timeline. Get the load calculation in writing",
+      "notes": "The service itself, not just the panel, is undersized or deteriorated. The utility's side drives price and timeline. Get the load calculation in writing",
       "updated": "2026-11-16"
     },
     {
@@ -6332,7 +6332,7 @@
       "cost": "About $99",
       "costLowUSD": 99,
       "costHighUSD": 99,
-      "notes": "Window Tune-Up's published installed price (Edmonton, before GST). A bare handle from a parts store can be less; a stripped handle is a ten-minute swap either way",
+      "notes": "Window Tune-Up's published installed price (Edmonton, Canada, before GST). A bare handle from a parts store can be less; a stripped handle is a ten-minute swap either way",
       "updated": "2026-11-19"
     },
     {
@@ -6346,7 +6346,7 @@
       "cost": "About $249",
       "costLowUSD": 249,
       "costHighUSD": 249,
-      "notes": "Window Tune-Up's published installed price (Edmonton, before GST). A bare operator part alone runs about $40–$90 at a parts store, so the $249 is the fitted price, not the part. Handedness, arm length, and mounting pattern all have to match your unit, so the old one comes out first",
+      "notes": "Window Tune-Up's published installed price (Edmonton, Canada, before GST). A bare operator part alone runs about $40–$90 at a parts store, so the $249 is the fitted price, not the part. Handedness, arm length, and mounting pattern all have to match your unit, so the old one comes out first",
       "updated": "2026-11-19"
     },
     {
@@ -22432,7 +22432,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "A combustion check of the furnace, water heater, and venting. The fire department's meter sweep beforehand is free and should always come first. PickHVAC puts a diagnostic service call at $90 to $250; the heating diagnostic anchor of $150 to $300 covers a different scope, a heating diagnostic and repair visit",
+      "notes": "A combustion check of the furnace, water heater, and venting. The fire department's meter sweep beforehand is free and should always come first. PickHVAC puts a diagnostic service call at $90 to $250",
       "updated": "2026-11-19"
     },
     {
