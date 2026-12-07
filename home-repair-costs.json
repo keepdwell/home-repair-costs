@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "guidesCovered": 641,
   "rows": 3185,
   "data": [
@@ -7760,7 +7760,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "Universal thermocouples in 18, 24, 30, and 36 inch lengths. Take the old one to the store and match the length and fittings in your hand, not from memory",
+      "notes": "Universal thermocouples in 18- to 36-inch lengths. Take the old one to the store and match the length and fittings in your hand, not from memory",
       "updated": "2026-11-19"
     },
     {
