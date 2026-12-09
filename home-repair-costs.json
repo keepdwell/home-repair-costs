@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "guidesCovered": 645,
   "rows": 3205,
   "data": [
@@ -10112,7 +10112,7 @@
       "cost": "$180–$300",
       "costLowUSD": 180,
       "costHighUSD": 300,
-      "notes": "Useful as a supporting player for a genuinely damp house. On its own it cannot beat a thermal bridge, for the reasons in the section below",
+      "notes": "Useful as a supporting player for a genuinely damp house. On its own it cannot beat a thermal bridge, for the reasons given in the dehumidifier section of this guide",
       "updated": "2026-11-19"
     },
     {
