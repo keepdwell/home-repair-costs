@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "guidesCovered": 648,
   "rows": 3220,
   "data": [
@@ -1097,7 +1097,7 @@
       "costLowUSD": 125,
       "costHighUSD": 300,
       "notes": "The marginal price when the electrician is already on site for a panel, surge, or appliance job. The cheapest legitimate way to get this done",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "CSST Gas Line Bonding 2026: Is Yours Bonded and the Cost",
@@ -1111,7 +1111,7 @@
       "costLowUSD": 350,
       "costHighUSD": 900,
       "notes": "Finished ceilings, a panel far from the manifold, fishing wire through walls, or adding an accessible connection point. Get the route described in writing before you approve",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "CSST Gas Line Bonding 2026: Is Yours Bonded and the Cost",
@@ -1125,7 +1125,7 @@
       "costLowUSD": 175,
       "costHighUSD": 450,
       "notes": "Clamp at the manifold or meter pipe, 6 AWG copper to the panel ground bus or grounding electrode conductor, under about 75 feet of wire. Most simple jobs land in the middle of this range",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "CSST Gas Line Bonding 2026: Is Yours Bonded and the Cost",
@@ -1139,7 +1139,7 @@
       "costLowUSD": 100,
       "costHighUSD": 200,
       "notes": "What you pay to have a pro confirm whether an existing bond counts and meets current manufacturer instructions. Sometimes credited if they do the work",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "CSST Gas Line Bonding 2026: Is Yours Bonded and the Cost",
@@ -1153,7 +1153,7 @@
       "costLowUSD": 50,
       "costHighUSD": 200,
       "notes": "Varies widely by town. Ask who pulls it and whether the fee is inside the quote or on top of it",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Dimmer Switch Gets Hot to the Touch: How Hot Is Normal?",
@@ -1167,7 +1167,7 @@
       "costLowUSD": 175,
       "costHighUSD": 350,
       "notes": "Higher if wire insulation is heat-damaged and must be cut back or the box replaced",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Dimmer Switch Gets Hot to the Touch: How Hot Is Normal?",
@@ -1181,7 +1181,7 @@
       "costLowUSD": 100,
       "costHighUSD": 200,
       "notes": "First-hour or minimum-call pricing in most areas; ask if it credits toward repair",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Dimmer Switch Gets Hot to the Touch: How Hot Is Normal?",
@@ -1195,7 +1195,7 @@
       "costLowUSD": 15,
       "costHighUSD": 35,
       "notes": "Hardware-store tool; also finds drafts and overheating breakers later",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Dimmer Switch Gets Hot to the Touch: How Hot Is Normal?",
@@ -1209,7 +1209,7 @@
       "costLowUSD": 15,
       "costHighUSD": 30,
       "notes": "The safety check before any wire is touched; buy once, use for years",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Dimmer Switch Gets Hot to the Touch: How Hot Is Normal?",
@@ -1223,7 +1223,7 @@
       "costLowUSD": 20,
       "costHighUSD": 45,
       "notes": "Standard single-pole or 3-way model; smart dimmers run $45–$70",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Double-Tapped Breaker in 2026? What It Is and the Fix",
@@ -8153,7 +8153,7 @@
       "costLowUSD": 500,
       "costHighUSD": 1500,
       "notes": "The permanent fix when the run itself is too small; should come with a Manual D calculation, not an opinion",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Duct Booster Fans Work? The Honest Answer in 5 Checks",
@@ -8167,7 +8167,7 @@
       "costLowUSD": 65,
       "costHighUSD": 120,
       "notes": "Fan $35–$70 and the switch $30–$50; the switch matters, because the fan should only run when the blower runs",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Duct Booster Fans Work? The Honest Answer in 5 Checks",
@@ -8181,7 +8181,7 @@
       "costLowUSD": 300,
       "costHighUSD": 600,
       "notes": "Mostly labor and wiring; ask for before-and-after airflow readings at the register in the price",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Duct Booster Fans Work? The Honest Answer in 5 Checks",
@@ -8195,7 +8195,7 @@
       "costLowUSD": 50,
       "costHighUSD": 90,
       "notes": "Plug-in, ten minutes to fit, built-in temperature sensor on better models; the cheap experiment",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Duct Booster Fans Work? The Honest Answer in 5 Checks",
@@ -8209,7 +8209,7 @@
       "costLowUSD": 150,
       "costHighUSD": 500,
       "notes": "Fixes the closed-door problem a booster cannot touch; often the real answer for bedrooms",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Smart Thermostats Actually Save Money? It Depends on You",
@@ -12521,7 +12521,7 @@
       "costLowUSD": 500,
       "costHighUSD": 4000,
       "notes": "Wide range: a small accessible run at the low end vs a full attic run at the top. Angi puts whole-house sealing at $500–$4,000, averaging about $2,250; manual sealing averages $2,250 and aerosol about $1,300. Sometimes partly covered by utility efficiency programs",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Running Constantly: Normal or a Fault Sign",
@@ -12535,7 +12535,7 @@
       "costLowUSD": 75,
       "costHighUSD": 250,
       "notes": "Higher in big-city markets; ask whether the fee is credited toward the repair. Bring your runtime log. It shortens the visit",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Running Constantly: Normal or a Fault Sign",
@@ -12545,11 +12545,11 @@
       "subcategory": "heat-pump",
       "keyword": "heat pump running constantly",
       "item": "Indoor and outdoor coil cleaning",
-      "cost": "$150–$450",
-      "costLowUSD": 150,
-      "costHighUSD": 450,
+      "cost": "$100–$400",
+      "costLowUSD": 100,
+      "costHighUSD": 400,
       "notes": "Both coils as one visit; a matted outdoor coil alone can cost a system a visible share of its capacity. A coil that has to come out for cleaning can reach $700 (HomeGuide)",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Running Constantly: Normal or a Fault Sign",
@@ -12559,11 +12559,11 @@
       "subcategory": "heat-pump",
       "keyword": "heat pump running constantly",
       "item": "Refrigerant leak repair and recharge",
-      "cost": "$450–$1,500",
-      "costLowUSD": 450,
-      "costHighUSD": 1500,
+      "cost": "$300–$2,100",
+      "costLowUSD": 300,
+      "costHighUSD": 2100,
       "notes": "Depends on the leak location and how much refrigerant the system holds; a top-up without a leak repair will not last. Leak repair alone runs $200–$1,500 (Fixr); the recharge on top runs $100–$600",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Running Constantly: Normal or a Fault Sign",
@@ -12573,11 +12573,11 @@
       "subcategory": "heat-pump",
       "keyword": "heat pump running constantly",
       "item": "Thermostat or temperature sensor replacement",
-      "cost": "$150–$450",
-      "costLowUSD": 150,
-      "costHighUSD": 450,
+      "cost": "$85–$350",
+      "costLowUSD": 85,
+      "costHighUSD": 350,
       "notes": "Includes configuring heat pump settings and aux lockouts, which is where the real value is. A basic thermostat swap alone runs $85–$300 (Fixr); smart models with sensor work sit at the top of the range",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Tripping the Breaker in Winter? Read the Pattern",
@@ -12661,7 +12661,7 @@
       "costLowUSD": 25,
       "costHighUSD": 25,
       "notes": "Around 5°F for a cold-climate model. Standard models fall further and lean on backup heat sooner",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump vs Furnace: Which Is Cheaper to Run in 2026?",
@@ -12674,8 +12674,8 @@
       "cost": "≈$17 per million BTU",
       "costLowUSD": 17,
       "costHighUSD": 17,
-      "notes": "At 17.2¢/kWh, the DOE/EIA 2025 average residential electric price. Typical efficiency around 35–45°F outdoors",
-      "updated": "2026-11-19"
+      "notes": "At 17.2¢/kWh, the DOE/EIA 2025 average residential electric price. Typical efficiency around freezing outdoors; a mild 45°F day runs at a higher COP",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump vs Furnace: Which Is Cheaper to Run in 2026?",
@@ -12689,7 +12689,7 @@
       "costLowUSD": 15,
       "costHighUSD": 15,
       "notes": "At $1.43/therm, the DOE/EIA 2025 average US residential gas price. An older 80% furnace at the same gas price costs ≈$18",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump vs Furnace: Which Is Cheaper to Run in 2026?",
@@ -12703,7 +12703,7 @@
       "costLowUSD": 32,
       "costHighUSD": 32,
       "notes": "At $3.75/gallon. This gap is why oil-heated homes gain the most from switching",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump vs Furnace: Which Is Cheaper to Run in 2026?",
@@ -12717,7 +12717,7 @@
       "costLowUSD": 31,
       "costHighUSD": 31,
       "notes": "At $2.60/gallon. Propane prices swing widely by region, season and whether you own or rent the tank",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelled? Check Gelled Fuel and Filters First",
@@ -12727,11 +12727,11 @@
       "subcategory": "furnace",
       "keyword": "heating oil gelled",
       "item": "Anti-gel treatment at fill-up (per tank)",
-      "cost": "$20–$60",
-      "costLowUSD": 20,
-      "costHighUSD": 60,
-      "notes": "Cheap when it is prevention, added before or during a delivery while fuel is still flowing. Useless as a rescue once the tank has already gelled",
-      "updated": "2026-11-19"
+      "cost": "$15–$40 per tank",
+      "costLowUSD": 15,
+      "costHighUSD": 40,
+      "notes": "Current retail range for one treatment bottle for a typical tank; the older catalogue listing in the sources is dated and is not used as the current price. Cheap when it is prevention, added before or during a delivery while fuel is still flowing. Useless as a rescue once the tank has already gelled",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelled? Check Gelled Fuel and Filters First",
@@ -12744,8 +12744,8 @@
       "cost": "$175–$400",
       "costLowUSD": 175,
       "costHighUSD": 400,
-      "notes": "After-hours call-out plus diagnosis. Ask if the fee is credited toward the repair and whether filter and nozzle are included or billed on top",
-      "updated": "2026-11-19"
+      "notes": "After-hours call-out and diagnosis only, with parts and repair billed on top, which is why it sits below Angi's $300 to $1,200 completed-repair band. Ask if the fee is credited toward the repair",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelled? Check Gelled Fuel and Filters First",
@@ -12759,7 +12759,7 @@
       "costLowUSD": 150,
       "costHighUSD": 350,
       "notes": "The classic gelled-fuel repair: new filter element, new nozzle, pump strainer cleaned, line bled and burner test-fired with a combustion check",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelled? Check Gelled Fuel and Filters First",
@@ -12772,8 +12772,8 @@
       "cost": "$350–$700",
       "costLowUSD": 350,
       "costHighUSD": 700,
-      "notes": "Lets a single line behave like a two-pipe system at the burner, cuts the volume of cold oil moving through the exposed line, and removes air automatically",
-      "updated": "2026-11-19"
+      "notes": "Lets a single line behave like a two-pipe system at the burner and removes air automatically. This range is a parts-plus-labor bracket, not a published guide figure, so get it quoted on your layout",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelled? Check Gelled Fuel and Filters First",
@@ -12786,8 +12786,8 @@
       "cost": "$400–$1,200",
       "costLowUSD": 400,
       "costHighUSD": 1200,
-      "notes": "Price depends on line length and access. Top feed draws oil from above the tank bottom sludge and water, and insulation or heat tape slows the line cooling that starts most lockouts",
-      "updated": "2026-11-19"
+      "notes": "Unverified: no published US installed-price source was found for this conversion, so treat the range as a placeholder until quoted. Price depends on line length and access. Top feed draws oil from above the tank bottom sludge and water",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelling: Why It Quits on the Coldest Night",
@@ -12801,7 +12801,7 @@
       "costLowUSD": 15,
       "costHighUSD": 40,
       "notes": "A bottle treats a typical 275-gallon tank. It only works added to liquid oil before the cold arrives; poured onto gelled oil it does nothing",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelling: Why It Quits on the Coldest Night",
@@ -12814,8 +12814,8 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Cold-snap nights are the busiest of the year, so expect the top of the range and a wait. Service-contract customers usually pay less or nothing for the call itself",
-      "updated": "2026-11-19"
+      "notes": "Call and diagnostic fee only, with parts billed on top. Cold-snap nights are the busiest of the year, so expect the top of the range and a wait. Service-contract customers usually pay less or nothing for the call itself",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelling: Why It Quits on the Coldest Night",
@@ -12828,8 +12828,8 @@
       "cost": "Small premium per gallon",
       "costLowUSD": null,
       "costHighUSD": null,
-      "notes": "A 50/50 kerosene blend costs more per gallon than straight No. 2 but buys roughly 30 degrees of protection. Ask before the truck loads, not after",
-      "updated": "2026-11-19"
+      "notes": "A 50/50 kerosene blend costs more per gallon than straight No. 2 and buys substantial cold protection. The exact degrees depend on the fuel, so ask the dealer for the blend's plugging point before the truck loads, not after",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelling: Why It Quits on the Coldest Night",
@@ -12843,7 +12843,7 @@
       "costLowUSD": 40,
       "costHighUSD": 120,
       "notes": "The parts are cheap. On a gelling call this is nearly always part of the fix, because the old filter is matted with wax even after the oil warms",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Gelling: Why It Quits on the Coldest Night",
@@ -12856,8 +12856,8 @@
       "cost": "$250–$650",
       "costLowUSD": 250,
       "costHighUSD": 650,
-      "notes": "The permanent fix for a chronic outdoor-filter house. One visit in the fall beats three emergency calls in January",
-      "updated": "2026-11-19"
+      "notes": "Unverified: no published price for this job was found, so treat the range as a placeholder until quoted. The permanent fix for a chronic outdoor-filter house. One visit in the fall beats three emergency calls in January",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Tank Leaking: What Do You Do in the First Hour?",
@@ -12871,7 +12871,7 @@
       "costLowUSD": 30,
       "costHighUSD": 80,
       "notes": "Buys you the first hour: a dam around the oil and something under the drip. Keep a kit near the tank before you ever need it",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Tank Leaking: What Do You Do in the First Hour?",
@@ -12885,7 +12885,7 @@
       "costLowUSD": 400,
       "costHighUSD": 900,
       "notes": "The crew pumps the remaining oil out so the leak has nothing left to feed on, and transfers or holds your fuel. After-hours calls sit at the top of the range",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Tank Leaking: What Do You Do in the First Hour?",
@@ -12895,11 +12895,11 @@
       "subcategory": "furnace",
       "keyword": "heating oil tank leaking what to do",
       "item": "Small contained cleanup on a concrete floor (pro)",
-      "cost": "$1,500–$5,000",
-      "costLowUSD": 1500,
-      "costHighUSD": 5000,
-      "notes": "Oil recovered, saturated absorbent and materials disposed of properly, floor cleaned and checked. This is the cheap ending, and it depends on the oil never leaving the slab",
-      "updated": "2026-11-19"
+      "cost": "$2,500–$10,000",
+      "costLowUSD": 2500,
+      "costHighUSD": 10000,
+      "notes": "Oil recovered, saturated absorbent and materials disposed of properly, floor cleaned and checked, matching CostHelper's minor-contamination cleanup band. Curren Environmental puts even a small cleanup at $4,500 to $15,000, so a larger or dirtier floor job runs past this range. It all depends on the oil never leaving the slab",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Tank Leaking: What Do You Do in the First Hour?",
@@ -12909,11 +12909,11 @@
       "subcategory": "furnace",
       "keyword": "heating oil tank leaking what to do",
       "item": "Soil remediation, if oil reached the ground",
-      "cost": "$10,000–$50,000+",
-      "costLowUSD": 10000,
+      "cost": "$8,000–$50,000+",
+      "costLowUSD": 8000,
       "costHighUSD": 50000,
-      "notes": "Excavation and disposal of contaminated soil, backfill, retesting and state closure paperwork. Groundwater involvement pushes past this range, sometimes far past it",
-      "updated": "2026-11-19"
+      "notes": "Excavation and disposal of contaminated soil, backfill, retesting and state closure paperwork. A limited residential excavation can start near $8,000, while extensive cleanup runs $15,000 to $100,000 or more in the sources below. Groundwater involvement pushes past this range, sometimes far past it",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Oil Tank Leaking: What Do You Do in the First Hour?",
@@ -12926,8 +12926,8 @@
       "cost": "$400–$1,500",
       "costLowUSD": 400,
       "costHighUSD": 1500,
-      "notes": "Needed the moment oil may have reached soil, a floor crack or a drain. Results decide whether you have a cleanup or a remediation case",
-      "updated": "2026-11-19"
+      "notes": "Needed the moment oil may have reached soil, a floor crack or a drain. Lab samples run $250 to $600 each and soil testing $300 to $500 in the sources below, so the total depends on how many samples the site needs. Results decide whether you have a cleanup or a remediation case",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Pipes Ticking in Walls: Find the Contact Point",
@@ -12941,7 +12941,7 @@
       "costLowUSD": 10,
       "costHighUSD": 40,
       "notes": "A mechanic's stethoscope, plastic suspension clips or split sleeves, and felt or foam cushioning. This is the whole spend if your contact is reachable from the basement or an open bay",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Pipes Ticking in Walls: Find the Contact Point",
@@ -12955,7 +12955,7 @@
       "costLowUSD": 25,
       "costHighUSD": 75,
       "notes": "One small cut, an enlarged hole or sleeve fitted, then patch, tape, and paint. Assumes you already own basic hand tools and do the patching yourself",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Pipes Ticking in Walls: Find the Contact Point",
@@ -12969,7 +12969,7 @@
       "costLowUSD": 95,
       "costHighUSD": 185,
       "notes": "Worth it when timing points to pressure, air that keeps returning, or a steam problem rather than friction. Ask for the suspected contact location and cause in writing",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Pipes Ticking in Walls: Find the Contact Point",
@@ -12983,7 +12983,7 @@
       "costLowUSD": 450,
       "costHighUSD": 1200,
       "notes": "For a run with no travel at either end or a steam riser pitched wrong. Includes draining or isolating that section, the pipe work, refill, and a full test cycle",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heating Pipes Ticking in Walls: Find the Contact Point",
@@ -12993,11 +12993,11 @@
       "subcategory": "boiler",
       "keyword": "heating pipes ticking noise in walls",
       "item": "Pro opens one wall section, frees the pipe, and makes good",
-      "cost": "$250–$600",
-      "costLowUSD": 250,
-      "costHighUSD": 600,
-      "notes": "Covers locating, opening, enlarging or sleeving the contact, testing through a full cycle, and a basic drywall repair. Finished painting is often quoted separately",
-      "updated": "2026-11-19"
+      "cost": "$350–$800",
+      "costLowUSD": 350,
+      "costHighUSD": 800,
+      "notes": "Covers locating, opening, enlarging or sleeving the contact, testing through a full cycle, and a basic drywall repair, in line with the drywall bands in the sources below. Finished painting is often quoted separately",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Boiler Short Cycling: Time the Cycle and Fix It",
@@ -20137,7 +20137,7 @@
       "costLowUSD": 5,
       "costHighUSD": 20,
       "notes": "The whole fix, if you catch it here. Buying a case of six usually cuts the per-filter price by a third or more",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "What Happens If You Have a Dirty Furnace Filter? The Damage",
@@ -20151,7 +20151,7 @@
       "costLowUSD": 300,
       "costHighUSD": 1500,
       "notes": "Standard motors land at the low end of the range, variable-speed ECM motors at the top. Years of straining against a clogged filter is a common reason they die early",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "What Happens If You Have a Dirty Furnace Filter? The Damage",
@@ -20165,7 +20165,7 @@
       "costLowUSD": 75,
       "costHighUSD": 150,
       "notes": "What it costs just to have the damage found. Many companies credit the fee toward the repair if you go ahead with it",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "What Happens If You Have a Dirty Furnace Filter? The Damage",
@@ -20179,7 +20179,7 @@
       "costLowUSD": 1000,
       "costHighUSD": 3000,
       "notes": "The end of the chain. On an older furnace this quote usually starts a furnace-replacement conversation instead, because the part can approach the value of the whole unit",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "What Happens If You Have a Dirty Furnace Filter? The Damage",
@@ -20193,7 +20193,7 @@
       "costLowUSD": 100,
       "costHighUSD": 300,
       "notes": "The switch that trips to save your heat exchanger eventually wears out from tripping. The part is cheap; you are paying for the visit and for the airflow cause to be fixed alongside it",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "What Should Boiler Pressure Be? The PSI Numbers That Matter",
@@ -22163,11 +22163,11 @@
       "subcategory": "getting-started",
       "keyword": "essential tools for new homeowners",
       "item": "All nine tools plus the yard kit, bought this way",
-      "cost": "$350–$550",
-      "costLowUSD": 350,
-      "costHighUSD": 550,
+      "cost": "$330–$570",
+      "costLowUSD": 330,
+      "costHighUSD": 570,
       "notes": "The three trip totals added together, rounded. Compare the 200-piece boxed set at $80–$150: cheaper on the day, and you will buy half of it twice. One avoided handyman call-out ($100–$200 minimum in most metros) pays for trip 1 outright",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "9 Essential Tools Every New Homeowner Actually Needs",
@@ -22180,8 +22180,8 @@
       "cost": "$65–$120",
       "costLowUSD": 65,
       "costHighUSD": 120,
-      "notes": "The hand basics, added up from the five tools' own ranges in the guide below (checked November 2026). Every one of them gets used in the first week of living in a house, most of them in the first 48 hours",
-      "updated": "2026-11-19"
+      "notes": "The hand basics, added up from the five tools' own ranges in this guide (checked November 2026). Every one of them gets used in the first week of living in a house, most of them in the first 48 hours",
+      "updated": "2026-12-11"
     },
     {
       "guide": "9 Essential Tools Every New Homeowner Actually Needs",
@@ -22190,12 +22190,12 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "essential tools for new homeowners",
-      "item": "Trip 2, first month: drill/driver kit, hammer, pliers, adjustable wrench",
-      "cost": "$180–$260",
-      "costLowUSD": 180,
-      "costHighUSD": 260,
-      "notes": "The drill kit is $100–$160 of this on a mainstream 18V or 20V platform; the three hand tools are buy-once quality and still land under $100 together",
-      "updated": "2026-11-19"
+      "item": "Trip 2, first month: drill/driver kit with bit set, hammer, pliers, adjustable wrench",
+      "cost": "$165–$275",
+      "costLowUSD": 165,
+      "costHighUSD": 275,
+      "notes": "The drill kit is $100–$160 of this on a mainstream 18V or 20V platform, plus a $15–$25 bit set; the hammer, pliers and wrench ranges in this guide make up the rest. The item ranges add to $163–$273, rounded here",
+      "updated": "2026-12-11"
     },
     {
       "guide": "9 Essential Tools Every New Homeowner Actually Needs",
@@ -22208,8 +22208,8 @@
       "cost": "$100–$175",
       "costLowUSD": 100,
       "costHighUSD": 175,
-      "notes": "Timed to the season you actually face first; a mower is a separate, bigger decision and is covered in the section below, not buried in this line",
-      "updated": "2026-11-19"
+      "notes": "Timed to the season you actually face first; a mower is a separate, bigger decision and is covered in this guide, not buried in this line",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Alarm System Beeping With No Code? Silence or Revive It",
@@ -22755,7 +22755,7 @@
       "costLowUSD": 150,
       "costHighUSD": 300,
       "notes": "The field's standard cosmetic rung. Buys one to three seasons on small shrinkage gaps; will not survive real truss uplift on its own",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Crown Molding Gaps in Winter? Truss Uplift vs Shrinkage",
@@ -22769,7 +22769,7 @@
       "costLowUSD": 25,
       "costHighUSD": 90,
       "notes": "Brads, elastomeric caulk, backer rod, paint. Assumes you already own or borrow the nailer; your time is the real cost",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Crown Molding Gaps in Winter? Truss Uplift vs Shrinkage",
@@ -22783,7 +22783,7 @@
       "costLowUSD": 250,
       "costHighUSD": 450,
       "notes": "Only worth paying for if the crown is loose. Done wrong, nailed hard to both wall and ceiling, it guarantees the gap returns",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Crown Molding Gaps in Winter? Truss Uplift vs Shrinkage",
@@ -22797,7 +22797,7 @@
       "costLowUSD": 400,
       "costHighUSD": 800,
       "notes": "For split miters and separated joints the carpenter cuts out and re-joints properly instead of filling",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Crown Molding Gaps in Winter? Truss Uplift vs Shrinkage",
@@ -22811,7 +22811,7 @@
       "costLowUSD": 400,
       "costHighUSD": 1200,
       "notes": "The shrinkage half of the fix. Holds winter humidity steady so baseboards and miters move less every year",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Doorbell Rings by Itself? Work the 3-Part System First",
@@ -24015,7 +24015,7 @@
       "costLowUSD": 2500,
       "costHighUSD": 1400,
       "notes": "The percentage rule is the safer guide at this price: systems cost what they cost, and $1,400 rarely covers a year with one real repair in it",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Much to Budget for Home Maintenance: the 1% Rule Tested",
@@ -24028,8 +24028,8 @@
       "cost": "$4,000/yr vs $2,000/yr",
       "costLowUSD": 4000,
       "costHighUSD": 2000,
-      "notes": "The two rules diverge by a factor of two. For a mid-priced home with mid-life systems, the sinking-fund worksheet below usually lands between them",
-      "updated": "2026-11-16"
+      "notes": "The two rules diverge by a factor of two. For a mid-priced home with mid-life systems, the sinking-fund worksheet in this guide usually lands between them",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Much to Budget for Home Maintenance: the 1% Rule Tested",
@@ -24043,7 +24043,7 @@
       "costLowUSD": 6000,
       "costHighUSD": 2600,
       "notes": "At high prices in expensive neighborhoods, value inflates faster than system costs. The square-foot rule and the worksheet both beat the percentage here",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Much to Budget for Home Maintenance: the 1% Rule Tested",
@@ -24056,8 +24056,8 @@
       "cost": "About $237/month ($2,844/yr)",
       "costLowUSD": 237,
       "costHighUSD": 2844,
-      "notes": "Roof $100/mo + furnace $50/mo + water heater $38/mo + septic $49/mo, worked line by line in the worksheet section below. Add routine servicing on top",
-      "updated": "2026-11-16"
+      "notes": "Roof $100/mo + furnace $50/mo + water heater $38/mo + septic $49/mo, worked line by line in the worksheet section of this guide. Add routine servicing on top",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Much to Budget for Home Maintenance: the 1% Rule Tested",
@@ -24070,8 +24070,8 @@
       "cost": "$600–$1,500",
       "costLowUSD": 600,
       "costHighUSD": 1500,
-      "notes": "Rekeying or new locks, smoke and CO alarm replacement, first furnace and AC services, and the small deferred repairs from the inspection report. Budget it separately from the steady annual figure",
-      "updated": "2026-11-16"
+      "notes": "Rekeying or new locks, smoke and CO alarm replacement, first furnace and AC services, the small deferred repairs from the inspection report, and baseline well or septic testing where those systems apply. Budget it separately from the steady annual figure",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Often to Change Your HVAC Filter: 30 Days to 12 Months",
@@ -24225,7 +24225,7 @@
       "costLowUSD": 0,
       "costHighUSD": 0,
       "notes": "About an hour with tags, tape and a phone camera",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How to Find Your Main Water Shutoff Before a 2 a.m. Leak",
@@ -24235,11 +24235,11 @@
       "subcategory": "getting-started",
       "keyword": "how to find main water shutoff",
       "item": "Full-port brass ball valve (the part itself)",
-      "cost": "$15–$50",
-      "costLowUSD": 15,
-      "costHighUSD": 50,
-      "notes": "The part is cheap; access and labor are the bill",
-      "updated": "2026-11-16"
+      "cost": "$10–$44",
+      "costLowUSD": 10,
+      "costHighUSD": 44,
+      "notes": "Angi puts the ball valve part at $10–$20; Home Depot listings for 3/4-inch full-port brass ball valves run $16.98–$44.02. The part is cheap; access and labor are the bill",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How to Find Your Main Water Shutoff Before a 2 a.m. Leak",
@@ -24249,11 +24249,11 @@
       "subcategory": "getting-started",
       "keyword": "how to find main water shutoff",
       "item": "Main valve replacement behind a finished wall or buried",
-      "cost": "$500–$1,000+",
-      "costLowUSD": 500,
+      "cost": "$240–$1,000+",
+      "costLowUSD": 240,
       "costHighUSD": 1000,
-      "notes": "Opening the wall or excavating drives the price; buried replacements average around $875",
-      "updated": "2026-11-16"
+      "notes": "Angi puts buried-deep replacements at $240–$1,000, averaging around $875; opening a finished wall can push the job above that band",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How to Find Your Main Water Shutoff Before a 2 a.m. Leak",
@@ -24266,8 +24266,8 @@
       "cost": "$200–$600",
       "costLowUSD": 200,
       "costHighUSD": 600,
-      "notes": "Straightforward swaps commonly land at $200–$400; the 2026 national average runs around $500",
-      "updated": "2026-11-16"
+      "notes": "Straightforward swaps commonly land at $200–$400; Angi puts most homeowners at $375–$600 with a national average around $500, and Cost to Renovate puts a typical replacement at $200–$600",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How to Find Your Main Water Shutoff Before a 2 a.m. Leak",
@@ -24281,7 +24281,7 @@
       "costLowUSD": 0,
       "costHighUSD": 150,
       "notes": "Usually free for a licensed plumber with advance notice; some towns charge a fee",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How to Keep Mice Out of Your House in Winter: Seal Holes",
@@ -25737,7 +25737,7 @@
       "costLowUSD": 600,
       "costHighUSD": 1500,
       "notes": "Half-day to a day of labor for a typical low deck; buys you a level deck this season, not a cure, if the footing stays shallow",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Frost Heave: Why Your Deck Lifted This Winter",
@@ -25751,7 +25751,7 @@
       "costLowUSD": 900,
       "costHighUSD": 2000,
       "notes": "Pier, bracket, hydraulic install, and the temporary support work around your deck; new-deck piers without the retrofit labor run $300–$500 each",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Frost Heave: Why Your Deck Lifted This Winter",
@@ -25765,7 +25765,7 @@
       "costLowUSD": 400,
       "costHighUSD": 1000,
       "notes": "New structural screws or through-bolts, flashing, and any rotted rim repair the builder finds once the old board comes off",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Frost Heave: Why Your Deck Lifted This Winter",
@@ -25779,7 +25779,7 @@
       "costLowUSD": 500,
       "costHighUSD": 1200,
       "notes": "Digging, tube form, concrete, inspection, and a standoff post base; deep-frost regions and hand-dug holes beside an existing deck sit at the top of the range",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Frost Heave: Why Your Deck Lifted This Winter",
@@ -25793,7 +25793,7 @@
       "costLowUSD": 75,
       "costHighUSD": 250,
       "notes": "Two bottle or screw jacks, lumber for cribbing, composite shims, and a new post base if the old one is bent; assumes you already own a level and basic saws",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Stain Tacky and Not Drying? The Way Out Is Here",
@@ -25807,7 +25807,7 @@
       "costLowUSD": 150,
       "costHighUSD": 300,
       "notes": "Stripper, brightener, cleaner, sandpaper for later, and 2 gallons of stain",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Stain Tacky and Not Drying? The Way Out Is Here",
@@ -25821,7 +25821,7 @@
       "costLowUSD": 15,
       "costHighUSD": 35,
       "notes": "One quart to one gallon of spirits plus lint-free rags; oil stain only",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Stain Tacky and Not Drying? The Way Out Is Here",
@@ -25835,7 +25835,7 @@
       "costLowUSD": 30,
       "costHighUSD": 60,
       "notes": "Reusable; confirms wood is at or under 15 percent before restaining",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Stain Tacky and Not Drying? The Way Out Is Here",
@@ -25849,7 +25849,7 @@
       "costLowUSD": 900,
       "costHighUSD": 2500,
       "notes": "Roughly $3–$7 per sq ft including stripping; size, height, rails and coat count move it most",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Deck Stain Tacky and Not Drying? The Way Out Is Here",
@@ -25863,7 +25863,7 @@
       "costLowUSD": 60,
       "costHighUSD": 140,
       "notes": "Usually 2 gallons of stripper and 1 gallon of brightener, plus scrub brush and sprayer use",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heated Driveway Cost 2026: Electric vs Hydronic Per Storm",
@@ -25877,7 +25877,7 @@
       "costLowUSD": 12,
       "costHighUSD": 22,
       "notes": "Mats or cable, controls and electrician, not counting the new driveway surface itself. Tire-track layouts sit at the low end because the heated area is far smaller",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heated Driveway Cost 2026: Electric vs Hydronic Per Storm",
@@ -25887,11 +25887,11 @@
       "subcategory": "snow-ice",
       "keyword": "heated driveway cost",
       "item": "Surface heating mats, portable, per car lane",
-      "cost": "$1,200–$3,000",
-      "costLowUSD": 1200,
-      "costHighUSD": 3000,
+      "cost": "$2,000–$2,500",
+      "costLowUSD": 2000,
+      "costHighUSD": 2500,
       "notes": "Mats that lie on top of an existing driveway and plug in or hardwire. No demolition, removable in spring, and the only true retrofit that does not involve repouring",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heated Driveway Cost 2026: Electric vs Hydronic Per Storm",
@@ -25901,11 +25901,11 @@
       "subcategory": "snow-ice",
       "keyword": "heated driveway cost",
       "item": "Tire-track electric system, new pour, per car lane",
-      "cost": "$2,500–$6,500",
-      "costLowUSD": 2500,
-      "costHighUSD": 6500,
-      "notes": "Two heated tracks instead of the full width. The single best cost cut in this category, with running cost down by roughly two-thirds as well",
-      "updated": "2026-11-20"
+      "cost": "$2,000–$4,500",
+      "costLowUSD": 2000,
+      "costHighUSD": 4500,
+      "notes": "Two heated tracks, about 120 square feet, instead of the full 600. The single best cost cut in this category, with running cost down by about four-fifths as well. Fixed controls and electrical work keep the install saving smaller than the area saving",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heated Driveway Cost 2026: Electric vs Hydronic Per Storm",
@@ -25919,7 +25919,7 @@
       "costLowUSD": 14000,
       "costHighUSD": 28000,
       "notes": "Demolition and disposal of the old drive, new concrete slab, full-width electric heat, panel work if needed. The repour is roughly half the bill and the part most online prices leave out",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heated Driveway Cost 2026: Electric vs Hydronic Per Storm",
@@ -25933,7 +25933,7 @@
       "costLowUSD": 17000,
       "costHighUSD": 35000,
       "notes": "Tubing, manifold, pumps and a dedicated or upsized boiler. Tapping a house boiler with real spare capacity can pull this down; a new boiler pushes it up",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Much Snow Can a Deck Hold? The 40 psf Math, by Snow Type",
@@ -26801,7 +26801,7 @@
       "costLowUSD": 15,
       "costHighUSD": 40,
       "notes": "A tube or small can of plastic roofing cement, a putty knife, work gloves. Buys one to two seasons per tab. It is a postponement, not a repair",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Curling Shingles: Repair or Replace and How Long Is Left",
@@ -26815,7 +26815,7 @@
       "costLowUSD": 9000,
       "costHighUSD": 16000,
       "notes": "Average single-family home, 2026 pricing. The real fix when curling is field-wide. Varies hard with roof size, pitch, layers to remove, and region",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Curling Shingles: Repair or Replace and How Long Is Left",
@@ -26829,7 +26829,7 @@
       "costLowUSD": 1800,
       "costHighUSD": 4500,
       "notes": "For a single failed slope on a younger roof. New shingles weather in a slightly different color than the old slopes for the first year or two",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Curling Shingles: Repair or Replace and How Long Is Left",
@@ -26843,7 +26843,7 @@
       "costLowUSD": 300,
       "costHighUSD": 650,
       "notes": "Mostly trip and minimum charges. Worth it on a steep or two-story roof, or when the curled tabs crack the moment you lift them",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Curling Shingles: Repair or Replace and How Long Is Left",
@@ -26857,7 +26857,7 @@
       "costLowUSD": 800,
       "costHighUSD": 2500,
       "notes": "Does not un-curl anything. Protects the years the roof has left and the next roof, and keeps the manufacturer warranty valid",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Gutter Guards Cause Ice Dams? What Starts the Ice",
@@ -26871,7 +26871,7 @@
       "costLowUSD": 1500,
       "costHighUSD": 4500,
       "notes": "The permanent fix. Blower-door-guided air sealing first, then insulation toward R-49 to R-60 in snow country; this is the spend that actually ends dams",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Gutter Guards Cause Ice Dams? What Starts the Ice",
@@ -26885,7 +26885,7 @@
       "costLowUSD": 150,
       "costHighUSD": 400,
       "notes": "Screwed micro-mesh and hoods cost more to pull and refit than drop-in foam or brush; some owners remove only the north and shaded eaves",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Gutter Guards Cause Ice Dams? What Starts the Ice",
@@ -26899,7 +26899,7 @@
       "costLowUSD": 12,
       "costHighUSD": 20,
       "notes": "DIY plug-in kits run far less per foot but must be routed correctly with guards fitted; see the heat cable section before buying a kit",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Gutter Guards Cause Ice Dams? What Starts the Ice",
@@ -26913,7 +26913,7 @@
       "costLowUSD": 400,
       "costHighUSD": 600,
       "notes": "Guards slow the crew and often must be lifted or removed section by section first; ask whether guard handling is inside the hourly rate or billed extra",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Gutter Guards Cause Ice Dams? What Starts the Ice",
@@ -26927,7 +26927,7 @@
       "costLowUSD": 400,
       "costHighUSD": 600,
       "notes": "The comparison case: same steam, no guard in the way. The gap between the two rows is the real winter cost of keeping guards on a dam-prone eave",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Does Snow on Your Roof Insulate Your House? Read the Attic",
@@ -32695,7 +32695,7 @@
       "costLowUSD": 5,
       "costHighUSD": 10,
       "notes": "The standard dome with a rubber gasket and pull cord. One per faucet; replace when the foam cracks or the gasket goes hard",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Foam Faucet Covers Work? The Honest Answer and the Limit",
@@ -32709,7 +32709,7 @@
       "costLowUSD": 180,
       "costHighUSD": 650,
       "notes": "Priced by stem length and access from the basement side. Ends the annual drain-down for that faucet, provided the hose comes off",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Foam Faucet Covers Work? The Honest Answer and the Limit",
@@ -32723,7 +32723,7 @@
       "costLowUSD": 10,
       "costHighUSD": 25,
       "notes": "Rigid outer shell over foam or batting. Seals better on rough stone and brick, survives more winters, same temperature limits",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Foam Faucet Covers Work? The Honest Answer and the Limit",
@@ -32737,7 +32737,7 @@
       "costLowUSD": 150,
       "costHighUSD": 350,
       "notes": "The shut-off with a drain cock on its side, fitted to a faucet line that has no valve of its own. The upgrade that makes draining possible",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Foam Faucet Covers Work? The Honest Answer and the Limit",
@@ -32751,7 +32751,7 @@
       "costLowUSD": 1500,
       "costHighUSD": 15000,
       "notes": "Drying, wall and floor repair, and mold work when a split goes unnoticed. The pipe repair itself is often the smallest line on the bill",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Septic Tank Additives Work? What the EPA Study Found",
@@ -32765,7 +32765,7 @@
       "costLowUSD": 3000,
       "costHighUSD": 15000,
       "notes": "Field-only replacement per HomeGuide (average $7,900); a mound system runs $10,000–$20,000 and replacing tank and field together runs $4,500–$20,000. What actually prevents it is pumping and inspection discipline",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Septic Tank Additives Work? What the EPA Study Found",
@@ -32779,7 +32779,7 @@
       "costLowUSD": 150,
       "costHighUSD": 350,
       "notes": "Where the additive budget does real work: catches baffle, filter and drainfield trouble while it is still cheap",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Septic Tank Additives Work? What the EPA Study Found",
@@ -32793,7 +32793,7 @@
       "costLowUSD": 60,
       "costHighUSD": 180,
       "notes": "A typical monthly dose at $5–$15; $300–$900 over 5 years and $600–$1,800 over 10, and the tank still needs pumping on schedule",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Septic Tank Additives Work? What the EPA Study Found",
@@ -32807,7 +32807,7 @@
       "costLowUSD": 10,
       "costHighUSD": 25,
       "notes": "The only purchase this guide endorses, and only for the recovery cases: after heavy antibiotics, a bleach dump, long vacancy, or right after a pump-out",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Do Septic Tank Additives Work? What the EPA Study Found",
@@ -32821,7 +32821,7 @@
       "costLowUSD": 300,
       "costHighUSD": 600,
       "notes": "The service additives claim to stretch or replace. It cannot be replaced: solids leave in a truck or they do not leave",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Does Dripping a Faucet Prevent Frozen Pipes? Pick Right",
@@ -34441,11 +34441,11 @@
       "subcategory": "plumbing",
       "keyword": "heat tape for pipes",
       "item": "Constant-wattage tape kit with thermostat",
-      "cost": "$20–$50",
-      "costLowUSD": 20,
-      "costHighUSD": 50,
+      "cost": "$32–$40",
+      "costLowUSD": 32,
+      "costHighUSD": 40,
       "notes": "Cheaper and fine on straight metal runs it can never overlap. Never longer than the pipe, never crossed over itself",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Tape for Pipes: How to Choose and Install Safely",
@@ -34458,8 +34458,8 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Common under mobile homes and in crawl spaces with no receptacle nearby. Ground-fault protection is required, not a preference",
-      "updated": "2026-11-19"
+      "notes": "A GFCI outlet alone runs $130–$300 (Angi); new-outlet or circuit work pushes toward the top of the range. Common under mobile homes and in crawl spaces with no receptacle nearby. Ground-fault protection is required, not a preference",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Tape for Pipes: How to Choose and Install Safely",
@@ -34469,11 +34469,11 @@
       "subcategory": "plumbing",
       "keyword": "heat tape for pipes",
       "item": "Fiberglass pipe insulation and foil tape",
-      "cost": "$15–$40",
-      "costLowUSD": 15,
-      "costHighUSD": 40,
-      "notes": "Fire-resistant insulation only, per every maker's instructions. This is not optional garnish; the cable is sized assuming it is there",
-      "updated": "2026-11-19"
+      "cost": "$14–$17",
+      "costLowUSD": 14,
+      "costHighUSD": 17,
+      "notes": "One roll of foil-backed fiberglass wrap plus foil tape; a longer run needs a second roll. Fire-resistant insulation only, per every maker's instructions. This is not optional garnish; the cable is sized assuming it is there",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Tape for Pipes: How to Choose and Install Safely",
@@ -34483,11 +34483,11 @@
       "subcategory": "plumbing",
       "keyword": "heat tape for pipes",
       "item": "Pro install: long or hardwired bulk-cable run",
-      "cost": "$300–$800",
+      "cost": "$300–$1,000",
       "costLowUSD": 300,
-      "costHighUSD": 800,
-      "notes": "Bulk self-regulating cable cut to length on site, hardwired, with splices and end seals. The quote should name the cable type and its listing",
-      "updated": "2026-11-19"
+      "costHighUSD": 1000,
+      "notes": "Crawl-space or attic install runs $300–$700, and $400–$1,000 with the heat tape included. Bulk self-regulating cable cut to length on site, hardwired, with splices and end seals. The quote should name the cable type and its listing",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Tape for Pipes: How to Choose and Install Safely",
@@ -34497,11 +34497,11 @@
       "subcategory": "plumbing",
       "keyword": "heat tape for pipes",
       "item": "Self-regulating plug-in cable kit (12–24 ft)",
-      "cost": "$45–$110",
-      "costLowUSD": 45,
-      "costHighUSD": 110,
-      "notes": "The kind to buy for most houses. Price climbs with length; includes the built-in thermostat and usually an indicator light in the plug",
-      "updated": "2026-11-19"
+      "cost": "$35–$90",
+      "costLowUSD": 35,
+      "costHighUSD": 90,
+      "notes": "The kind to buy for most houses. Price climbs with length; includes the built-in thermostat and usually an indicator light in the plug. Premium and manufacturer list-price kits run higher",
+      "updated": "2026-12-11"
     },
     {
       "guide": "High Water Bill No Visible Leak? Find It in One Test",
@@ -34514,8 +34514,8 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Labor only, no parts: 1–2 hours on site with acoustic listening equipment. Angi and HomeAdvisor national data, June 2026, via CostPlain; Get Me A Plumber puts the wider detection range at $150–$600",
-      "updated": "2026-11-30"
+      "notes": "Labor only, no parts: 1–2 hours on site with acoustic listening equipment. Angi and HomeAdvisor national data, June 2026, via CostPlain. Get Me A Plumber puts wider detection work, beyond this acoustic visit, at $150–$600",
+      "updated": "2026-12-11"
     },
     {
       "guide": "High Water Bill No Visible Leak? Find It in One Test",
@@ -34529,7 +34529,7 @@
       "costLowUSD": 500,
       "costHighUSD": 2500,
       "notes": "Installed total for a typical yard-line repair: excavation, pipe section, backfill, and labor. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full line replacement runs higher by length",
-      "updated": "2026-11-30"
+      "updated": "2026-12-11"
     },
     {
       "guide": "High Water Bill No Visible Leak? Find It in One Test",
@@ -34543,7 +34543,7 @@
       "costLowUSD": 630,
       "costHighUSD": 4400,
       "notes": "Installed total including detection: pipe section and fittings $50–$150 + labor, excavation, and concrete patch; flooring build-back extra. Angi and HomeAdvisor national average $2,280, June 2026, via CostPlain and Get Me A Plumber slab-leak guide",
-      "updated": "2026-11-30"
+      "updated": "2026-12-11"
     },
     {
       "guide": "High Water Bill No Visible Leak? Find It in One Test",
@@ -34557,7 +34557,7 @@
       "costLowUSD": 5,
       "costHighUSD": 15,
       "notes": "DIY: part $5–$15 + no labor. Pro total $100–$250: part $5–$15 + labor and trip. Korky 2001BP universal flapper; Get Me A Plumber 2026 high-water-bill guide, November 2026",
-      "updated": "2026-11-30"
+      "updated": "2026-12-11"
     },
     {
       "guide": "High Water Bill No Visible Leak? Find It in One Test",
@@ -34571,24 +34571,24 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Installed total: valve rebuild kit $50–$150 + labor and testing. Get Me A Plumber 2026 high-water-bill guide, November 2026; a full control-head replacement costs more",
-      "updated": "2026-11-30"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Coming Out of the Cold Faucet? the Timing Test",
+      "guide": "Hot Water Coming Out of the Cold Faucet? The Timing Test",
       "guideUrl": "/water-waste/plumbing/hot-water-coming-out-of-cold-faucet/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
       "keyword": "hot water coming out of cold faucet",
       "item": "Check valves fitted on faucet angle stops, DIY",
-      "cost": "$20–$50 per fixture",
-      "costLowUSD": 20,
-      "costHighUSD": 50,
-      "notes": "Small inline check valves or check stops, priced as a pair, one on hot and one on cold; the usual fix for touchless and single-handle faucets that cross over",
-      "updated": "2026-11-20"
+      "cost": "$16–$34 per fixture",
+      "costLowUSD": 16,
+      "costHighUSD": 34,
+      "notes": "Small inline check valves or check stops, priced as a pair, one on hot and one on cold, at $8 to $17 per valve; the usual fix for touchless and single-handle faucets that cross over",
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Coming Out of the Cold Faucet? the Timing Test",
+      "guide": "Hot Water Coming Out of the Cold Faucet? The Timing Test",
       "guideUrl": "/water-waste/plumbing/hot-water-coming-out-of-cold-faucet/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -34599,24 +34599,24 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Diagnosis, one fixture repaired, and a re-test of the cold line; crossed pipes or a wall-open shower valve run higher",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Coming Out of the Cold Faucet? the Timing Test",
+      "guide": "Hot Water Coming Out of the Cold Faucet? The Timing Test",
       "guideUrl": "/water-waste/plumbing/hot-water-coming-out-of-cold-faucet/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
       "keyword": "hot water coming out of cold faucet",
-      "item": "Recirculation pump check valve, DIY parts",
+      "item": "Recirculation crossover or check valve, parts only",
       "cost": "$25–$110",
       "costLowUSD": 25,
       "costHighUSD": 110,
-      "notes": "Parts only; the pro version costs more because the pump loop has to be drained and re-primed",
-      "updated": "2026-11-20"
+      "notes": "Parts only. The under-sink crossover valve is the DIY version; replacing a pump check valve is a plumber job because the loop has to be drained and re-primed, so labor sits on top of this range",
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Coming Out of the Cold Faucet? the Timing Test",
+      "guide": "Hot Water Coming Out of the Cold Faucet? The Timing Test",
       "guideUrl": "/water-waste/plumbing/hot-water-coming-out-of-cold-faucet/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -34627,21 +34627,21 @@
       "costLowUSD": 15,
       "costHighUSD": 60,
       "notes": "Part only for most common brands; a cartridge puller tool adds $15–$25 if the old cartridge is stuck",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Coming Out of the Cold Faucet? the Timing Test",
+      "guide": "Hot Water Coming Out of the Cold Faucet? The Timing Test",
       "guideUrl": "/water-waste/plumbing/hot-water-coming-out-of-cold-faucet/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
       "keyword": "hot water coming out of cold faucet",
       "item": "Washing machine shut-off or Y-mixer replacement, DIY",
-      "cost": "$20–$55",
+      "cost": "$20–$56",
       "costLowUSD": 20,
-      "costHighUSD": 55,
+      "costHighUSD": 56,
       "notes": "New single-lever washer valve or hoses with individual shut-offs; cheapest whole-house fix when this is the culprit",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
@@ -34655,7 +34655,7 @@
       "costLowUSD": 150,
       "costHighUSD": 600,
       "notes": "Valve itself is $60–$150; access through a wall or ceiling pushes the price up",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
@@ -34669,7 +34669,7 @@
       "costLowUSD": 20,
       "costHighUSD": 50,
       "notes": "Per fixture; a stopgap that can mask a worn cartridge, so fix the cartridge first if you find one",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
@@ -34683,7 +34683,7 @@
       "costLowUSD": 400,
       "costHighUSD": 1200,
       "notes": "Only for a confirmed wrong-pipe job; get the crossover hunt in writing before you approve this",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
@@ -34697,7 +34697,7 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Mostly labor and the visit; higher if the old cartridge is seized in the valve body",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
@@ -34711,7 +34711,7 @@
       "costLowUSD": 15,
       "costHighUSD": 60,
       "notes": "Price depends on brand; bring the old cartridge to match the replacement exactly",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -34725,7 +34725,7 @@
       "costLowUSD": 180,
       "costHighUSD": 450,
       "notes": "Basic timer pumps sit at the low end; ECM and learning models like Grundfos Comfort and Taco SmartPlus sit at the top",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -34739,7 +34739,7 @@
       "costLowUSD": 100,
       "costHighUSD": 200,
       "notes": "Usually credited toward the repair if you hire the same company; the visit should end with the cause named, not just a replacement quote",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -34753,7 +34753,7 @@
       "costLowUSD": 350,
       "costHighUSD": 700,
       "notes": "One to two hours on site including purging the loop; the quote should name the exact model and include the air purge",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -34767,7 +34767,7 @@
       "costLowUSD": 165,
       "costHighUSD": 235,
       "notes": "The cartridge carries the impeller, rotor and bearings, every moving part; the pump body and motor stay on the pipe",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -34777,11 +34777,11 @@
       "subcategory": "plumbing",
       "keyword": "hot water recirculating pump noise",
       "item": "Under-sink crossover kit replacement (Watts Premier, Grundfos Comfort valve)",
-      "cost": "$40–$90",
-      "costLowUSD": 40,
-      "costHighUSD": 90,
-      "notes": "The sensor valve alone, if a comfort system gets noisy or lukewarm at one sink; the full kit with pump runs $180–$340",
-      "updated": "2026-11-19"
+      "cost": "about $78",
+      "costLowUSD": 78,
+      "costHighUSD": 78,
+      "notes": "The sensor valve alone (the Grundfos comfort valve in Sources lists at $77.78), if a comfort system gets noisy or lukewarm at one sink; the full kit with pump runs $180–$340",
+      "updated": "2026-12-11"
     },
     {
       "guide": "How a Septic System Works: What Year One Costs in 2026",
@@ -42159,7 +42159,7 @@
       "costLowUSD": 150,
       "costHighUSD": 300,
       "notes": "Ask for the element and compressor runtime split in writing if the unit reports it. That split is the whole winter story in two numbers",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater in Cold Weather: Winter Modes",
@@ -42169,11 +42169,11 @@
       "subcategory": "tank",
       "keyword": "heat pump water heater in cold weather",
       "item": "Duct adapter kit, inlet or outlet (parts only)",
-      "cost": "$120–$300",
-      "costLowUSD": 120,
+      "cost": "$165–$300",
+      "costLowUSD": 165,
       "costHighUSD": 300,
       "notes": "Brand-specific kits from Rheem, A. O. Smith, and Bradford White. Lets the unit breathe from a bigger or warmer space, or dump its cold exhaust elsewhere",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater in Cold Weather: Winter Modes",
@@ -42187,7 +42187,7 @@
       "costLowUSD": 0,
       "costHighUSD": 0,
       "notes": "A thermometer, a vacuum or a sink for the filter, and ten minutes with the manual. This is the fix more often than any part",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater in Cold Weather: Winter Modes",
@@ -42201,7 +42201,7 @@
       "costLowUSD": 350,
       "costHighUSD": 900,
       "notes": "Depends on how far the duct or drain has to travel. The quote should name the duct size, the termination point, and who patches the wall or joist opening",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater in Cold Weather: Winter Modes",
@@ -42211,11 +42211,11 @@
       "subcategory": "tank",
       "keyword": "heat pump water heater in cold weather",
       "item": "Relocating the unit to a heated space (pro)",
-      "cost": "$800–$2,000",
-      "costLowUSD": 800,
-      "costHighUSD": 2000,
-      "notes": "Plumbing reroute plus a moved or new 240-volt circuit. Expensive, and still cheaper than a decade of winters spent heating water with resistance elements",
-      "updated": "2026-11-19"
+      "cost": "$600–$1,500",
+      "costLowUSD": 600,
+      "costHighUSD": 1500,
+      "notes": "Simple electric move: plumbing reroute plus a moved or new 240-volt circuit. A complex move runs $1,500–$4,000. Expensive, and still cheaper than a decade of winters spent heating water with resistance elements",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater Makes Room Cold? What Is Normal",
@@ -42228,8 +42228,8 @@
       "cost": "$120–$300",
       "costLowUSD": 120,
       "costHighUSD": 300,
-      "notes": "Brand specific kits from Rheem, A. O. Smith, and Bradford White. You may need one kit or both, plus duct and a termination cap",
-      "updated": "2026-11-20"
+      "notes": "Brand-specific kits from Rheem, A. O. Smith, and Bradford White. You may need one kit or both, plus duct and a termination cap",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater Makes Room Cold? What Is Normal",
@@ -42243,7 +42243,7 @@
       "costLowUSD": 40,
       "costHighUSD": 250,
       "notes": "Door price swings with size and material. Often the cheapest real fix for a closet or small laundry room",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater Makes Room Cold? What Is Normal",
@@ -42257,7 +42257,7 @@
       "costLowUSD": 0,
       "costHighUSD": 25,
       "notes": "Two cheap thermometers and an hour. A thermometer left by the unit for a week is worth more than any guess",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater Makes Room Cold? What Is Normal",
@@ -42271,7 +42271,7 @@
       "costLowUSD": 350,
       "costHighUSD": 900,
       "notes": "Quote should name duct size, length, where air comes from or goes to, and who patches the opening",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Heat Pump Water Heater Makes Room Cold? What Is Normal",
@@ -42285,10 +42285,10 @@
       "costLowUSD": 800,
       "costHighUSD": 2000,
       "notes": "Plumbing reroute plus electrical work. Only pays when the current room can never feed the unit",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Smells Bad After Vacation? the Safe Restart",
+      "guide": "Hot Water Smells Bad After Vacation? The Safe Restart",
       "guideUrl": "/water-heater/tank/hot-water-smells-bad-after-vacation/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -42299,24 +42299,24 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Part plus labor; low ceilings that force a tank tilt or a segmented rod push it up",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Smells Bad After Vacation? the Safe Restart",
+      "guide": "Hot Water Smells Bad After Vacation? The Safe Restart",
       "guideUrl": "/water-heater/tank/hot-water-smells-bad-after-vacation/",
       "category": "water-heater",
       "categoryName": "Water Heater",
       "subcategory": "tank",
       "keyword": "hot water smells bad after vacation",
       "item": "DIY anode rod swap",
-      "cost": "$25–$90",
+      "cost": "$25–$140",
       "costLowUSD": 25,
-      "costHighUSD": 90,
-      "notes": "Aluminum/zinc rod at the low end, a flexible segmented rod for tight headroom costs more",
-      "updated": "2026-11-20"
+      "costHighUSD": 140,
+      "notes": "Aluminum/zinc rod at the low end (about $25 to $60 as a part); a flexible segmented rod for tight headroom runs higher, with brand-name flexible magnesium rods to about $140 as a part",
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Smells Bad After Vacation? the Safe Restart",
+      "guide": "Hot Water Smells Bad After Vacation? The Safe Restart",
       "guideUrl": "/water-heater/tank/hot-water-smells-bad-after-vacation/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -42327,10 +42327,10 @@
       "costLowUSD": 10,
       "costHighUSD": 25,
       "notes": "One or two pints of standard peroxide, a washing-machine hose and a bucket; bleach shock costs even less",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Smells Bad After Vacation? the Safe Restart",
+      "guide": "Hot Water Smells Bad After Vacation? The Safe Restart",
       "guideUrl": "/water-heater/tank/hot-water-smells-bad-after-vacation/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -42341,10 +42341,10 @@
       "costLowUSD": 175,
       "costHighUSD": 350,
       "notes": "One visit, tank drained, flushed and dosed; price moves with access and tank size",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water Smells Bad After Vacation? the Safe Restart",
+      "guide": "Hot Water Smells Bad After Vacation? The Safe Restart",
       "guideUrl": "/water-heater/tank/hot-water-smells-bad-after-vacation/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -42354,8 +42354,8 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "Higher part cost, needs an outlet near the tank; the usual endgame for repeat odor",
-      "updated": "2026-11-20"
+      "notes": "Installed total: the powered part itself runs about $150 to $300, plus labor and an outlet near the tank; the usual endgame for repeat odor",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Sputtering From the Faucet? Starts in the Heater",
@@ -42368,8 +42368,8 @@
       "cost": "$200–$300",
       "costLowUSD": 200,
       "costHighUSD": 300,
-      "notes": "The rod itself is $25–$100; most of the bill is labor, and a seized rod or tight headroom can add an extra hour of labor",
-      "updated": "2026-11-20"
+      "notes": "The rod itself is $28–$100 in the retail listings in Sources (Angi puts a basic rod part at $20 to $50); most of the bill is labor, and a seized rod or tight headroom can add an extra hour of labor",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Sputtering From the Faucet? Starts in the Heater",
@@ -42383,7 +42383,7 @@
       "costLowUSD": 0,
       "costHighUSD": 20,
       "notes": "A garden hose, a bucket, and a hose washer; about an hour once the water has cooled",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Sputtering From the Faucet? Starts in the Heater",
@@ -42397,7 +42397,7 @@
       "costLowUSD": 100,
       "costHighUSD": 300,
       "notes": "The tube is a $15–$40 part; the rest is one to two hours of labor to drain the tank and break the cold inlet union loose",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Sputtering From the Faucet? Starts in the Heater",
@@ -42410,8 +42410,8 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "The powered unit costs $160–$200 as a part; the rest is labor and the service call. It needs a nearby outlet and never depletes like a sacrificial rod",
-      "updated": "2026-11-20"
+      "notes": "The powered unit costs $159–$190 as a part in the listings in Sources; the rest is labor and the service call. It needs a nearby outlet and never depletes like a sacrificial rod",
+      "updated": "2026-12-11"
     },
     {
       "guide": "Hot Water Sputtering From the Faucet? Starts in the Heater",
@@ -42425,7 +42425,7 @@
       "costLowUSD": 100,
       "costHighUSD": 250,
       "notes": "Labor for a standalone flush visit; worth it on an inherited tank of unknown history, or bundled with the anode check",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "guide": "How Long Does a Water Heater Last? Read the Serial Number",
@@ -45018,7 +45018,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Your Hot Water Runs Out So Fast: the Bucket Test",
+      "guide": "Why Your Hot Water Runs Out So Fast: The Bucket Test",
       "guideUrl": "/water-heater/tank/hot-water-runs-out-fast/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45029,10 +45029,10 @@
       "costLowUSD": 0,
       "costHighUSD": 0,
       "notes": "A bucket, a thermometer and twenty minutes; this is the diagnosis, and it is free",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Why Your Hot Water Runs Out So Fast: the Bucket Test",
+      "guide": "Why Your Hot Water Runs Out So Fast: The Bucket Test",
       "guideUrl": "/water-heater/tank/hot-water-runs-out-fast/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45043,10 +45043,10 @@
       "costLowUSD": 100,
       "costHighUSD": 300,
       "notes": "The part itself is $10–$25; you are paying for draining the tank and freeing the inlet nipple. Angi's average professional dip tube replacement is $150",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Why Your Hot Water Runs Out So Fast: the Bucket Test",
+      "guide": "Why Your Hot Water Runs Out So Fast: The Bucket Test",
       "guideUrl": "/water-heater/tank/hot-water-runs-out-fast/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45057,24 +45057,24 @@
       "costLowUSD": 150,
       "costHighUSD": 350,
       "notes": "Per visit, parts and labor; a good tech tests both elements and both thermostats before replacing anything. Angi prices element replacement at $200–$300 and thermostat replacement at $150–$200; HomeGuide's element range tops out at $350",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Why Your Hot Water Runs Out So Fast: the Bucket Test",
+      "guide": "Why Your Hot Water Runs Out So Fast: The Bucket Test",
       "guideUrl": "/water-heater/tank/hot-water-runs-out-fast/",
       "category": "water-heater",
       "categoryName": "Water Heater",
       "subcategory": "tank",
       "keyword": "hot water runs out fast",
       "item": "Heating element swap, DIY (electric)",
-      "cost": "$20–$60",
-      "costLowUSD": 20,
+      "cost": "$15–$60",
+      "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Element plus a new gasket; an element wrench adds about $10 if you do not own one. Angi lists the element part at $15–$60",
-      "updated": "2026-11-16"
+      "notes": "Element part, matching the $15 to $60 band Angi lists; a new gasket and, if you do not own one, an element wrench at about $10 sit on top of the part price",
+      "updated": "2026-12-11"
     },
     {
-      "guide": "Why Your Hot Water Runs Out So Fast: the Bucket Test",
+      "guide": "Why Your Hot Water Runs Out So Fast: The Bucket Test",
       "guideUrl": "/water-heater/tank/hot-water-runs-out-fast/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45085,7 +45085,7 @@
       "costLowUSD": 1200,
       "costHighUSD": 2800,
       "notes": "Installed, parts and labor. The right spend only when the test plus the tank's age say the household has genuinely outgrown it; the range sits inside the $600–$3,100 national installed band for a 40–50 gal tank",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     }
   ]
 }
