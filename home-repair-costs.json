@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "guidesCovered": 655,
   "rows": 3253,
   "data": [
@@ -17896,7 +17896,7 @@
       "cost": "$120–$300",
       "costLowUSD": 120,
       "costHighUSD": 300,
-      "notes": "Sized to your main pipe, commonly 3/4 inch or 1 inch. Fitting it means cutting into boiler piping, so most owners pay for installation on top",
+      "notes": "Sized to your main pipe, commonly 3/4 inch or 1 inch. This band leans on a non-US listing, so treat it as a guide and confirm current US retail pricing before budgeting. Fitting it means cutting into boiler piping, so most owners pay for installation on top",
       "updated": "2026-11-19"
     },
     {
@@ -25274,7 +25274,7 @@
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Book in March for the full inspection-and-cleaning visit at shoulder-season prices, not the July emergency rate",
+      "notes": "Book in March for the full inspection-and-cleaning visit at shoulder-season prices, not the July emergency rate (Angi, 2026)",
       "updated": "2026-11-16"
     },
     {
@@ -25288,7 +25288,7 @@
       "cost": "$130–$380",
       "costLowUSD": 130,
       "costHighUSD": 380,
-      "notes": "Standard sweep with a Level 1 inspection; national average about $254. Creosote-heavy flues cost more, and a Level 2 camera inspection runs about $260–$460",
+      "notes": "Standard sweep with a Level 1 inspection; national average about $254 (Angi, 2026). Creosote-heavy flues cost more, and a Level 2 camera inspection runs about $260–$460",
       "updated": "2026-11-16"
     },
     {
@@ -25302,7 +25302,7 @@
       "cost": "$70–$200",
       "costLowUSD": 70,
       "costHighUSD": 200,
-      "notes": "Book in September; the same visit in the first cold snap comes with a waiting list. See our furnace tune-up cost guide for what the visit should include",
+      "notes": "Book in September; the same visit in the first cold snap comes with a waiting list. See our furnace tune-up cost guide for what the visit should include (HomeGuide, 2026)",
       "updated": "2026-11-16"
     },
     {
@@ -37818,7 +37818,7 @@
       "cost": "$75–$600",
       "costLowUSD": 75,
       "costHighUSD": 600,
-      "notes": "A gauge is about $15 to buy. A lab water panel runs $75 to $200. A professionally installed pressure-reducing valve typically runs $300 to $600",
+      "notes": "This row bundles three separate diagnostic and pressure jobs, not one repair: a gauge is about $15 to buy, a lab water panel runs $75 to $200, and a professionally installed pressure-reducing valve typically runs $300 to $600",
       "updated": "2026-11-20"
     },
     {
@@ -37972,7 +37972,7 @@
       "cost": "$0–$20 DIY / $110–$250 pro visit",
       "costLowUSD": 0,
       "costHighUSD": 20,
-      "notes": "A garden hose and a bucket at home; a pro visit bundles the flush with an anode and expansion-tank check",
+      "notes": "A garden hose and a bucket at home; a pro visit bundles the flush with an anode and expansion-tank check (Angi, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -37986,7 +37986,7 @@
       "cost": "$4,000–$15,000",
       "costLowUSD": 4000,
       "costHighUSD": 15000,
-      "notes": "Only when the timed test condemns the whole system. House size, stories and wall repair drive the spread",
+      "notes": "Only when the timed test condemns the whole system. House size, stories and wall repair drive the spread (Angi and ThePricer, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -38000,7 +38000,7 @@
       "cost": "$650–$1,200",
       "costLowUSD": 650,
       "costHighUSD": 1200,
-      "notes": "For heavier sand loads that overwhelm a screen. Spins grit out to a purge valve; still a symptom-catcher, just a stronger one",
+      "notes": "For heavier sand loads that overwhelm a screen. Spins grit out to a purge valve; still a symptom-catcher, just a stronger one (PlumbingSupply.com Lakos listings, checked November 2026)",
       "updated": "2026-11-16"
     },
     {
@@ -38042,7 +38042,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Flushable screen (around 50 microns) installed after the pressure tank. Catches sand and protects the house; treats the symptom, not the well",
+      "notes": "Flushable screen (around 50 microns) installed after the pressure tank. Catches sand and protects the house; treats the symptom, not the well (Mid Atlantic Water retail listings, checked November 2026)",
       "updated": "2026-11-16"
     },
     {
@@ -38070,7 +38070,7 @@
       "cost": "$600–$1,500",
       "costLowUSD": 600,
       "costHighUSD": 1500,
-      "notes": "Price swings with pump size and whether the chamber needs pumping down first. A pump that died against a frozen line should trigger a conversation about the line, not just a new pump",
+      "notes": "HomeGuide and Angi pump figures as compiled by The Septic Guide. Price swings with pump size and whether the chamber needs pumping down first. A pump that died against a frozen line should trigger a conversation about the line, not just a new pump",
       "updated": "2026-11-19"
     },
     {
@@ -38084,7 +38084,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "The part is cheap; you are paying for the chamber work and for re-setting the float heights correctly. Ask for the old float's failure to be shown or described, stiff cable, cracked housing, or stuck pivot",
+      "notes": "Fixr float band as compiled by Septic System Calculator. The part is cheap; you are paying for the chamber work and for resetting the float heights correctly. Ask for the old float's failure to be shown or described, stiff cable, cracked housing, or stuck pivot",
       "updated": "2026-11-19"
     },
     {
@@ -38098,7 +38098,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Done with a steamer or high-pressure jetter worked through the line. The quote should name the thaw method and include checking the line's slope afterward, because a sagging line refreezes",
+      "notes": "SepticTankHub thawing band, narrowed in the table. Done with a steamer or high-pressure jetter worked through the line. The quote should name the thaw method and include checking the line's slope afterward, because a sagging line refreezes",
       "updated": "2026-11-19"
     },
     {
@@ -38112,7 +38112,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "Buys you a full reserve and lets the tech inspect the chamber floor and baffles. Often bundled at a better rate when the truck is already on site",
+      "notes": "Angi and HomeGuide pumping figures. Buys you a full reserve and lets the tech inspect the chamber floor and baffles. Often bundled at a better rate when the truck is already on site",
       "updated": "2026-11-19"
     },
     {
@@ -38126,7 +38126,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Should include opening the chamber, testing each float, checking the pump's amp draw, and confirming whether the discharge line is frozen. Ask if the fee applies toward the repair",
+      "notes": "HomeFixx diagnostic band. Should include opening the chamber, testing each float, checking the pump's amp draw, and confirming whether the discharge line is frozen. Ask if the fee applies toward the repair",
       "updated": "2026-11-19"
     },
     {
@@ -38168,7 +38168,7 @@
       "cost": "$900–$1,500",
       "costLowUSD": 900,
       "costHighUSD": 1500,
-      "notes": "Typical range $500–$1,500 for a standard effluent pump; grinder pumps run $1,000–$2,500",
+      "notes": "Typical range $500–$1,500 for a standard effluent pump; grinder pumps run $1,000–$2,500 (HomeGuide and Septic Tank Hub, checked November 2026)",
       "updated": "2026-11-16"
     },
     {
@@ -38210,7 +38210,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "The visit that separates a drowned field from a dead one. Should end with sludge and scum measurements and a written finding, not a verbal shrug",
+      "notes": "HomeGuide inspection data. The visit that separates a drowned field from a dead one. Should end with sludge and scum measurements and a written finding, not a verbal shrug",
       "updated": "2026-11-19"
     },
     {
@@ -38224,7 +38224,7 @@
       "cost": "$25–$150",
       "costLowUSD": 25,
       "costHighUSD": 150,
-      "notes": "Splash blocks, extension pipe, and a few yards of soil. The cheapest line on this table and the one that prevents next spring's version of the same week",
+      "notes": "Topsoil Calc Online and Home Depot retail pricing. Splash blocks, extension pipe, and a few yards of soil. The cheapest line on this table and the one that prevents next spring's version of the same week",
       "updated": "2026-11-19"
     },
     {
@@ -38238,7 +38238,7 @@
       "cost": "$3,000–$15,000",
       "costLowUSD": 3000,
       "costHighUSD": 15000,
-      "notes": "The number everyone fears in March. Do not agree to it during the thaw itself; a field is judged after the ground dries, and plenty of quoted replacements in April are unnecessary by June",
+      "notes": "HomeGuide drain field data. The number everyone fears in March. Do not agree to it during the thaw itself; a field is judged after the ground dries, and plenty of quoted replacements in April are unnecessary by June",
       "updated": "2026-11-19"
     },
     {
@@ -38252,7 +38252,7 @@
       "cost": "$350–$600",
       "costLowUSD": 350,
       "costHighUSD": 600,
-      "notes": "Spring emergency rates in thaw season. Pumping during peak saturation is usually refused, and for good reason; expect the visit to start with an inspection, not a hose",
+      "notes": "Angi pumping data. Spring emergency rates in thaw season. Pumping during peak saturation is usually refused, and for good reason; expect the visit to start with an inspection, not a hose",
       "updated": "2026-11-19"
     },
     {
@@ -38266,7 +38266,7 @@
       "cost": "$2,000–$7,000",
       "costLowUSD": 2000,
       "costHighUSD": 7000,
-      "notes": "Depends on area and what the water touched. Porous material that soaked sewage, carpet and drywall especially, usually has to come out, and that is where the bill grows",
+      "notes": "HomeGuide sewage cleanup data. Depends on area and what the water touched. Porous material that soaked sewage, carpet and drywall especially, usually has to come out, and that is where the bill grows",
       "updated": "2026-11-19"
     },
     {
@@ -38280,7 +38280,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The inserts themselves are cheap plastic parts, often under $20 each. You are paying for the visit, the opening, and the careful adjustment so every outlet weirs over at the same height",
+      "notes": "Tuf-Tite part pricing plus the visit. The inserts themselves are cheap plastic parts, often under $20 each. You are paying for the visit, the opening, and the careful adjustment so every outlet weirs over at the same height",
       "updated": "2026-11-20"
     },
     {
@@ -38294,7 +38294,7 @@
       "cost": "$7,000–$20,000+",
       "costLowUSD": 7000,
       "costHighUSD": 20000,
-      "notes": "What you are trying not to buy. Only justified when testing shows the soil or the lines themselves can no longer absorb effluent, not when the split in the box was simply uneven",
+      "notes": "EPA conventional-system band is $5,000–$15,000; the higher table top allows engineered or mound work. What you are trying not to buy. Only justified when testing shows the soil or the lines themselves can no longer absorb effluent, not when the split in the box was simply uneven",
       "updated": "2026-11-20"
     },
     {
@@ -38308,7 +38308,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Mostly digging and time. Cheaper when the box has a riser or you already know where it is, more when the crew has to probe and hand-dig in roots or tight soil",
+      "notes": "Angi inspection and hourly figures with InspectAndTest. Mostly digging and time. Cheaper when the box has a riser or you already know where it is, more when the crew has to probe and hand-dig in roots or tight soil",
       "updated": "2026-11-20"
     },
     {
@@ -38318,11 +38318,11 @@
       "categoryName": "Water & Waste",
       "subcategory": "septic-system",
       "keyword": "septic distribution box problems",
-      "item": "Re-level the existing box on a fresh gravel bed",
+      "item": "Relevel the existing box on a fresh gravel bed",
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Fits a sound box that has settled or tilted. Price moves with depth, soil, and whether the inlet and outlet pipes have enough flex to survive the lift without re-plumbing",
+      "notes": "InspectAndTest resetting range. Fits a sound box that has settled or tilted. Price moves with depth, soil, and whether the inlet and outlet pipes have enough flex to survive the lift without replumbing",
       "updated": "2026-11-20"
     },
     {
@@ -38336,7 +38336,7 @@
       "cost": "$500–$1,500",
       "costLowUSD": 500,
       "costHighUSD": 1500,
-      "notes": "For a cracked, crushed, or rotted-out box. Plastic boxes sit at the low end, concrete and difficult access at the high end. Includes excavation, bedding, reconnecting the lines, and backfill",
+      "notes": "Angi replacement guide. For a cracked, crushed, or rotted-out box. Plastic boxes sit at the low end, concrete and difficult access at the high end. Includes excavation, bedding, reconnecting the lines, and backfill",
       "updated": "2026-11-20"
     },
     {
@@ -38350,7 +38350,7 @@
       "cost": "$150-$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Lids opened or ports checked, layers measured, field walked, no pumping and no load test; fine as a routine owner check-up, weak evidence in a home purchase",
+      "notes": "Angi and HomeGuide inspection bands. Lids opened or ports checked, layers measured, field walked, no pumping and no load test; fine as a routine owner check-up, weak evidence in a home purchase",
       "updated": "2026-11-19"
     },
     {
@@ -38364,7 +38364,7 @@
       "cost": "$150-$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Scope run from the house to the tank and out to the field; finds root masses, crushed or bellied pipe, and the breaks a surface inspection can only guess at",
+      "notes": "Angi and HomeGuide camera bands. Scope run from the house to the tank and out to the field; finds root masses, crushed or bellied pipe, and the breaks a surface inspection can only guess at",
       "updated": "2026-11-19"
     },
     {
@@ -38378,7 +38378,7 @@
       "cost": "$50-$250",
       "costLowUSD": 50,
       "costHighUSD": 250,
-      "notes": "Hand excavation when there are no risers; the permanent fix is risers brought to the surface, usually $300-$600 installed, paid once instead of digging at every visit",
+      "notes": "Angi and HomeGuide visit figures. Hand excavation when there are no risers; the permanent fix is risers brought to the surface, usually $300-$600 installed, paid once instead of digging at every visit",
       "updated": "2026-11-19"
     },
     {
@@ -38406,7 +38406,7 @@
       "cost": "$200-$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "A measured volume of water run through the system to prove the drainfield absorbs at a household rate; formal point-of-sale programs in states like Pennsylvania price it higher",
+      "notes": "No published national band; flagged in the methodology. A measured volume of water run through the system to prove the drainfield absorbs at a household rate; formal point-of-sale programs in states like Pennsylvania price it higher",
       "updated": "2026-11-19"
     },
     {
@@ -38420,7 +38420,7 @@
       "cost": "$5,000–$20,000",
       "costLowUSD": 5000,
       "costHighUSD": 20000,
-      "notes": "The bill the whole plan exists to avoid; not a holiday-weekend fix at any price",
+      "notes": "HomeGuide field and tank-and-field bands. The bill the whole plan exists to avoid; not a holiday-weekend fix at any price",
       "updated": "2026-11-19"
     },
     {
@@ -38434,7 +38434,7 @@
       "cost": "$50–$250",
       "costLowUSD": 50,
       "costHighUSD": 250,
-      "notes": "Cheap insurance if the filter has not been touched in years; often bundled with an inspection",
+      "notes": "Septic Tank Hub visit figure and HomeGuide replacement band. Cheap insurance if the filter has not been touched in years; often bundled with an inspection",
       "updated": "2026-11-19"
     },
     {
@@ -38448,7 +38448,7 @@
       "cost": "$450–$1,000",
       "costLowUSD": 450,
       "costHighUSD": 1000,
-      "notes": "The same pumping job with a 50 to 100 percent after-hours premium, before any repair or cleanup",
+      "notes": "Septic Tank Hub emergency premium. The same pumping job with a 50 to 100 percent after-hours premium, before any repair or cleanup",
       "updated": "2026-11-19"
     },
     {
@@ -38462,7 +38462,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Booked on a weekday, two to three weeks ahead; tells you whether a pump is even needed",
+      "notes": "HomeGuide inspection band. Booked on a weekday, two to three weeks ahead; tells you whether a pump is even needed",
       "updated": "2026-11-19"
     },
     {
@@ -38476,7 +38476,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "Most owners pay near $400–$450; larger tanks and buried lids with digging cost more",
+      "notes": "Angi pumping data. Most owners pay near $400–$450; larger tanks and buried lids with digging cost more",
       "updated": "2026-11-19"
     },
     {
@@ -38490,7 +38490,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "DIY, 30 seconds per drain; a spoonful of cooking oil floated on top slows evaporation for months",
+      "notes": "DIY, 30 seconds per drain; a spoonful of mineral oil floated on top slows evaporation for months",
       "updated": "2026-11-16"
     },
     {
@@ -38518,7 +38518,7 @@
       "cost": "$150–$350 pro",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "A plumber's roof job: clearing a blocked stack and fitting a filter if needed. The filter part runs $30–$80 (Studor carbon filter); a standard plumber clearing visit runs $147–$352 (Angi)",
+      "notes": "A plumber's roof job: clearing a blocked stack and fitting a filter if needed. The filter part runs $30–$80 (Studor is one brand of carbon vent filter; Septic Tank Hub covers roof-vent smell); a standard plumber clearing visit runs $147–$352 (Angi)",
       "updated": "2026-11-16"
     },
     {
@@ -38560,7 +38560,7 @@
       "cost": "$10,000–$20,000",
       "costLowUSD": 10000,
       "costHighUSD": 20000,
-      "notes": "For poor soil, small lots and sensitive areas; adds a mandatory service contract and electricity for life",
+      "notes": "For poor soil, small lots and sensitive areas; adds a mandatory service contract and electricity for life (Angi; HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -38574,7 +38574,7 @@
       "cost": "$4,000–$12,000",
       "costLowUSD": 4000,
       "costHighUSD": 12000,
-      "notes": "Plastic chambers replace gravel trenches; common where gravel is expensive or the field footprint must shrink",
+      "notes": "Plastic chambers replace gravel trenches; common where gravel is expensive or the field footprint must shrink (Angi; HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -38588,7 +38588,7 @@
       "cost": "$3,500–$12,500",
       "costLowUSD": 3500,
       "costHighUSD": 12500,
-      "notes": "Tank plus gravity drainfield on soil that passes a perc test; total project cost including the pre-digging soft costs below, which some quotes bundle and some bill separately; most homes land at $7,000–$12,000",
+      "notes": "Tank plus gravity drainfield on soil that passes a perc test; total project cost including the pre-digging soft costs below, which some quotes bundle and some bill separately; most homes land at $7,000–$12,000 (Angi; HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -38602,7 +38602,7 @@
       "cost": "$10,000–$25,000",
       "costLowUSD": 10000,
       "costHighUSD": 25000,
-      "notes": "Raised sand bed plus pump chamber for high water tables and shallow soil; the sand and trucking drive the price",
+      "notes": "Raised sand bed plus pump chamber for high water tables and shallow soil; the sand and trucking drive the price (Angi; HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -38686,7 +38686,7 @@
       "cost": "$3,000–$7,000",
       "costLowUSD": 3000,
       "costHighUSD": 7000,
-      "notes": "When the tank is cracked, rusted or collapsed but the drain field still works. The tank itself is a small part of the bill; excavation, pumping out and removing the old tank, and setting and connecting the new one are the rest",
+      "notes": "When the tank is cracked, rusted or collapsed but the drain field still works. The tank itself is a small part of the bill; excavation, pumping out and removing the old tank, and setting and connecting the new one are the rest (Angi; HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -38714,7 +38714,7 @@
       "cost": "$3,000–$20,000",
       "costLowUSD": 3000,
       "costHighUSD": 20000,
-      "notes": "The bill the whole restart plan exists to avoid or to uncover before you buy. Conventional field replacement sits at the low end and a mound or new-design field at the high end. Permits, soil type, and whether a new design is required move this figure the most",
+      "notes": "The bill the whole restart plan exists to avoid or to uncover before you buy. Conventional field replacement sits at the low end and a mound or new-design field at the high end. Permits, soil type, and whether a new design is required move this figure the most (HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -38756,7 +38756,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "Priced by gallons removed, access, and disposal fees. Dried, hardened solids can take longer to break up and push a visit toward the top of the range",
+      "notes": "Priced by gallons removed, access, and disposal fees. Dried, hardened solids can take longer to break up and push a visit toward the top of the range (Angi)",
       "updated": "2026-11-20"
     },
     {
@@ -38798,7 +38798,7 @@
       "cost": "$325–$700",
       "costLowUSD": 325,
       "costHighUSD": 700,
-      "notes": "The most common residential size; national average ≈ $428",
+      "notes": "The most common residential size; national average ≈ $428 (Angi)",
       "updated": "2026-11-16"
     },
     {
@@ -38812,7 +38812,7 @@
       "cost": "$450–$1,100",
       "costLowUSD": 450,
       "costHighUSD": 1100,
-      "notes": "Larger and two-compartment tanks take longer to empty",
+      "notes": "Larger and two-compartment tanks take longer to empty (Angi; HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -38826,7 +38826,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "Typical for a 1–2 bedroom home",
+      "notes": "Typical for a 1–2 bedroom home (Angi; HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -38854,7 +38854,7 @@
       "cost": "$150–$600",
       "costLowUSD": 150,
       "costHighUSD": 600,
-      "notes": "Snaking or jetting a blocked building sewer; camera inspection to find roots or a break usually adds $250–$500",
+      "notes": "Snaking or jetting a blocked building sewer; camera inspection to find roots or a break usually adds $250–$500 (Angi)",
       "updated": "2026-11-16"
     },
     {
@@ -38910,7 +38910,7 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "The fix when the tank is full, and the diagnostic that reveals most other causes while the lid is open",
+      "notes": "The fix when the tank is full, and the diagnostic that reveals most other causes while the lid is open (Angi)",
       "updated": "2026-11-16"
     },
     {
@@ -38994,7 +38994,7 @@
       "cost": "$850–$3,500",
       "costLowUSD": 850,
       "costHighUSD": 3500,
-      "notes": "Angi puts most replacements in this band with an average near $2,300; the quote should name the pump model, float arrangement, check valve, lid seal, and disposal of the old pump",
+      "notes": "Angi puts most replacements in this band with an average near $2,300; the quote should name the pump model, float arrangement, check valve, lid seal, and disposal of the old pump (Angi; Remodel Cost Hub cross-check)",
       "updated": "2026-12-02"
     },
     {
@@ -39008,7 +39008,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "Sometimes credited toward the job if you hire that company. Insist on the full video file and the footage counter readings, not a verbal summary",
+      "notes": "Sometimes credited toward the job if you hire that company. Insist on the full video file and the footage counter readings, not a verbal summary (HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -39036,7 +39036,7 @@
       "cost": "$50–$125/ft",
       "costLowUSD": 50,
       "costHighUSD": 125,
-      "notes": "Cheapest per foot on an open, shallow yard. Driveway, sidewalk, deep burial, rock, and restoration are billed on top and can double a short job",
+      "notes": "Cheapest per foot on an open, shallow yard. Driveway, sidewalk, deep burial, rock, and restoration are billed on top and can double a short job (Angi)",
       "updated": "2026-11-20"
     },
     {
@@ -39078,7 +39078,7 @@
       "cost": "$30–$100",
       "costLowUSD": 30,
       "costHighUSD": 100,
-      "notes": "Priced by drain size and brand: Oatey Drain Seal, 2 and 3 inch, about $31–$38; RectorSeal SureSeal, 2 to 4 inch, about $55–$100; push-in install, no tools, but not for drains that must pass grit or heavy flow",
+      "notes": "Priced by drain size and brand: Oatey Drain Seal, 2 and 3 inch, about $31–$38; RectorSeal SureSeal, 2 to 4 inch, about $55–$100; push-in install, no tools, but not for drains that must pass grit or heavy flow (Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -39092,7 +39092,7 @@
       "cost": "$3–$10",
       "costLowUSD": 3,
       "costHighUSD": 10,
-      "notes": "1 to 2 tablespoons per refill floats on the seal and buys months; one bottle lasts years",
+      "notes": "1 to 2 tablespoons per refill floats on the seal and buys months; one bottle lasts years (Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -39148,7 +39148,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "Should include the recorded video and a written location/depth report for any defect found",
+      "notes": "Should include the recorded video and a written location/depth report for any defect found (Angi; HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -39260,7 +39260,7 @@
       "cost": "$250–$600 test · $400–$1,500 repair",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Repair cost depends on access: an exposed basement vent is cheap, a vent cracked inside a finished wall is not",
+      "notes": "Repair cost depends on access: an exposed basement vent is cheap, a vent cracked inside a finished wall is not (Alpine Plumbing; OmniEstimate)",
       "updated": "2026-11-19"
     },
     {
@@ -39274,7 +39274,7 @@
       "cost": "$15–$40 insert DIY · $250–$600 primer fitted",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "An insert drops into the drain in minutes; a plumbed primer ties into a nearby supply line and is plumber work",
+      "notes": "An insert drops into the drain in minutes; a plumbed primer ties into a nearby supply line and is plumber work; brand-name barrier inserts can run $30–$100, above the basic insert band",
       "updated": "2026-11-19"
     },
     {
@@ -43628,7 +43628,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Includes draining a few gallons, swap, refill and leak check. HomeGuide's national band is $150–$350; Angi's is $200–$300. Checked November 2026.",
+      "notes": "Includes draining a few gallons, swap, refill and leak check. HomeGuide's national band is $150–$350; Angi's is $200–$300.",
       "updated": "2026-11-20"
     },
     {
@@ -43642,7 +43642,7 @@
       "cost": "$160–$200",
       "costLowUSD": 160,
       "costHighUSD": 200,
-      "notes": "Titanium impressed-current rod; needs a nearby outlet. Corro-Protec's standard model is $179.95. Checked November 2026.",
+      "notes": "Titanium impressed-current rod; needs a nearby outlet. Corro-Protec's standard model is $179.95.",
       "updated": "2026-11-20"
     },
     {
@@ -43656,7 +43656,7 @@
       "cost": "$300–$500",
       "costLowUSD": 300,
       "costHighUSD": 500,
-      "notes": "Higher if an outlet or a wye fitting must be added. Published installed figures run $275–$500; premium packages reach $699–$765. Checked November 2026.",
+      "notes": "Higher if an outlet or a wye fitting must be added. Published installed figures run $275–$500; premium packages reach $699–$765.",
       "updated": "2026-11-20"
     },
     {
@@ -43670,7 +43670,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Best done at the same visit as the rod swap, not a week later. A pro tank sanitize runs $150–$250; a standalone flush $75–$250. Checked November 2026.",
+      "notes": "Best done at the same visit as the rod swap, not a week later. A pro tank sanitize runs $150–$250; a standalone flush $75–$250.",
       "updated": "2026-11-20"
     },
     {
