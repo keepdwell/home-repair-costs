@@ -3,9 +3,9 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-16",
-  "guidesCovered": 655,
-  "rows": 3253,
+  "generatedAt": "2026-12-17",
+  "guidesCovered": 658,
+  "rows": 3268,
   "data": [
     {
       "guide": "Bedroom Has No Ceiling Light? Fix the Switched Outlet 4 Ways",
@@ -3350,7 +3350,7 @@
       "cost": "$25–$70",
       "costLowUSD": 25,
       "costHighUSD": 70,
-      "notes": "Buy the joule rating (2,000 or more), a lit protected indicator, and a connected-equipment warranty. A plain power strip offers none of the three",
+      "notes": "Buy the joule rating (2,000 or more), a lit protected indicator, and a connected-equipment warranty. A plain power strip offers none of the three. Source: HomeGuide, Angi, and Home Depot listings.",
       "updated": "2026-11-19"
     },
     {
@@ -3364,7 +3364,7 @@
       "cost": "$80–$250",
       "costLowUSD": 80,
       "costHighUSD": 250,
-      "notes": "Buys a clean shutdown instead of a hard power cut, and keeps the internet alive through short outages. Sized by the gear it carries",
+      "notes": "Buys a clean shutdown instead of a hard power cut, and keeps the internet alive through short outages. Sized by the gear it carries. Source: Abt, Home Depot, and Adorama listings.",
       "updated": "2026-11-19"
     },
     {
@@ -3378,7 +3378,7 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "Device plus roughly one to two hours of labor on a dedicated two-pole breaker. The quote should name the device model, its surge rating in kA, and whether a permit is included",
+      "notes": "Device plus roughly one to two hours of labor on a dedicated two-pole breaker. The quote should name the device model, its surge rating in kA, and whether a permit is included. Source: HomeGuide and Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -3392,7 +3392,7 @@
       "cost": "$100–$300",
       "costLowUSD": 100,
       "costHighUSD": 300,
-      "notes": "Panel-mounted units from the major panel brands. This is the parts price, and it is the only layer that reaches the hardwired loads a strip never touches",
+      "notes": "Panel-mounted units from the major panel brands. This is the parts price, and it is the only layer that reaches the hardwired loads a strip never touches. Source: HomeGuide and Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -15222,7 +15222,7 @@
       "cost": "$150–$320",
       "costLowUSD": 150,
       "costHighUSD": 320,
-      "notes": "Price follows size and stove model; a Condar Blaze King replacement (CC-100) is $238, and the largest Blaze King units run $391 to $475. Measure the old unit or order by stove model and part number",
+      "notes": "Price follows size and stove model; a Condar Blaze King replacement (CC-100) is $238, and the largest Blaze King units run $391 to $475. Measure the old unit or order by stove model and part number (Source: Condar and Midwest Hearth listings)",
       "updated": "2026-11-19"
     },
     {
@@ -15236,7 +15236,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Sweep plus a hands-on combustor, bypass and flue check; the right comparison if creosote has been building faster than usual",
+      "notes": "Sweep plus a hands-on combustor, bypass and flue check; the right comparison if creosote has been building faster than usual (Source: Angi chimney sweep guide)",
       "updated": "2026-11-19"
     },
     {
@@ -15250,7 +15250,7 @@
       "cost": "$35–$50",
       "costLowUSD": 35,
       "costHighUSD": 50,
-      "notes": "Expanding combustor gasket is $6–$20 and should be renewed with the part. A probe thermometer is about $29 if yours is missing or suspect",
+      "notes": "Expanding combustor gasket is $6–$20 and should be renewed with the part. A probe thermometer is about $29 if yours is missing or suspect (Source: Condar listings)",
       "updated": "2026-11-19"
     },
     {
@@ -15278,7 +15278,7 @@
       "cost": "$180–$400",
       "costLowUSD": 180,
       "costHighUSD": 400,
-      "notes": "Steel lights off faster and shrugs off thermal shock better; a comparable metal unit from Midwest Hearth is $289.95, and larger stoves cost more",
+      "notes": "Steel lights off faster and shrugs off thermal shock better; a comparable metal unit from Midwest Hearth is $289.95, and larger stoves cost more (Source: Midwest Hearth listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18054,6 +18054,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Range Hood Not Working? Bring Back Strong Suction Fast",
+      "guideUrl": "/heating-cooling/ventilation/range-hood-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "ventilation",
+      "keyword": "range hood not working",
+      "item": "Control board replaced by a technician",
+      "cost": "$200–$475",
+      "costLowUSD": 200,
+      "costHighUSD": 475,
+      "notes": "Part $50–$200 for a model-specific touch-control board, availability falling with age; estimated labor and service visit make up the rest; parts plus labor total $200–$475. Basis: KitchenWise part pricing and Fair Appliance Repair Service 2026 Sacramento totals, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Range Hood Not Working? Bring Back Strong Suction Fast",
+      "guideUrl": "/heating-cooling/ventilation/range-hood-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "ventilation",
+      "keyword": "range hood not working",
+      "item": "Fan motor replaced by a technician",
+      "cost": "$180–$400",
+      "costLowUSD": 180,
+      "costHighUSD": 400,
+      "notes": "Part $60–$200 for a typical hood motor, often sold with the blower wheel; estimated labor and service visit make up the rest; parts plus labor total $180–$400. Basis: KitchenWise part pricing and Fair Appliance Repair Service 2026 Sacramento totals, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Range Hood Not Working? Bring Back Strong Suction Fast",
+      "guideUrl": "/heating-cooling/ventilation/range-hood-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "ventilation",
+      "keyword": "range hood not working",
+      "item": "New basic under-cabinet hood, installed",
+      "cost": "$250–$900",
+      "costLowUSD": 250,
+      "costHighUSD": 900,
+      "notes": "Appliance $100–$400 for a basic under-cabinet hood; professional like-for-like installation adds an estimated $150–$500 labor; parts plus labor total $250–$900 by addition. Duct changes, a new circuit, island and high-CFM models cost more. Basis: KitchenWise 2026 replacement pricing, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Range Hood Not Working? Bring Back Strong Suction Fast",
+      "guideUrl": "/heating-cooling/ventilation/range-hood-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "ventilation",
+      "keyword": "range hood not working",
+      "item": "Run capacitor replaced by a technician",
+      "cost": "$120–$240",
+      "costLowUSD": 120,
+      "costHighUSD": 240,
+      "notes": "Part $10–$30 for a typical hood run capacitor matched by microfarad rating; estimated labor and service visit make up the rest; parts plus labor total $120–$240. Basis: KitchenWise part pricing and Fair Appliance Repair Service 2026 Sacramento totals, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Range Hood Not Working? Bring Back Strong Suction Fast",
+      "guideUrl": "/heating-cooling/ventilation/range-hood-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "ventilation",
+      "keyword": "range hood not working",
+      "item": "Speed switch replaced by a technician",
+      "cost": "$120–$220",
+      "costLowUSD": 120,
+      "costHighUSD": 220,
+      "notes": "Part $15–$50 for a mechanical rocker, slide, or push switch on typical under-cabinet and wall hoods; estimated labor and service visit make up the rest; parts plus labor total $120–$220. Basis: KitchenWise part pricing and Fair Appliance Repair Service 2026 Sacramento totals, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
       "guide": "Room Above the Garage Too Cold? The Fixes That Actually Work",
       "guideUrl": "/heating-cooling/insulation-weatherization/room-above-garage-too-cold/",
       "category": "heating-cooling",
@@ -18204,7 +18274,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Cleaning, combustion check, controls test, and layup done with you; the baseline visit most older boilers need anyway",
+      "notes": "Cleaning, combustion check, controls test, and layup done with you; the baseline visit most older boilers need anyway. Source: Angi and Corkd.",
       "updated": "2026-11-19"
     },
     {
@@ -18218,7 +18288,7 @@
       "cost": "$40–$90 per month",
       "costLowUSD": 40,
       "costHighUSD": 90,
-      "notes": "Varies hard with fuel, standby loss, and hot-water use; four to five warm months is the honest comparison figure",
+      "notes": "Varies hard with fuel, standby loss, and hot-water use; four to five warm months is the honest comparison figure. Source: EIA fuel price data.",
       "updated": "2026-11-19"
     },
     {
@@ -18232,7 +18302,7 @@
       "cost": "$1,400–$2,800",
       "costLowUSD": 1400,
       "costHighUSD": 2800,
-      "notes": "Gas or electric, on existing connections where possible; the option that lets a heating-only boiler go truly cold",
+      "notes": "Gas or electric, on existing connections where possible; the option that lets a heating-only boiler go truly cold. Source: Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -18260,7 +18330,7 @@
       "cost": "$500–$1,100",
       "costLowUSD": 500,
       "costHighUSD": 1100,
-      "notes": "Part plus labor on common cast-iron boilers; ask whether a separate water heater beats this on your boiler's age",
+      "notes": "Part plus labor on common cast-iron boilers; ask whether a separate water heater beats this on your boiler's age. Source: SupplyHouse listings.",
       "updated": "2026-11-19"
     },
     {
@@ -18274,7 +18344,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Pilot and burner cleaning, glass, gasket and vent check; booking in early fall beats the October rush",
+      "notes": "Pilot and burner cleaning, glass, gasket and vent check; booking in early fall beats the October rush. Source: Pro Grill.",
       "updated": "2026-11-19"
     },
     {
@@ -18288,7 +18358,7 @@
       "cost": "$75–$150",
       "costLowUSD": 75,
       "costHighUSD": 150,
-      "notes": "What you pay when a fall relight fails and you stop guessing; often credited toward the repair",
+      "notes": "What you pay when a fall relight fails and you stop guessing; often credited toward the repair. Source: EstimatorSuite and Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -18302,7 +18372,7 @@
       "cost": "$6–$14",
       "costLowUSD": 6,
       "costHighUSD": 14,
-      "notes": "Roughly 4 to 9 therms at typical residential rates; check your own bill's price per therm",
+      "notes": "Roughly 4 to 9 therms at typical residential rates; check your own bill's price per therm. Source: EIA residential gas prices.",
       "updated": "2026-11-19"
     },
     {
@@ -18316,7 +18386,7 @@
       "cost": "$13–$28",
       "costLowUSD": 13,
       "costHighUSD": 28,
-      "notes": "Same flame, pricier fuel: about 5 to 10 gallons a month depending on pilot size",
+      "notes": "Same flame, pricier fuel: about 5 to 10 gallons a month depending on pilot size. Source: EIA propane prices.",
       "updated": "2026-11-19"
     },
     {
@@ -18330,7 +18400,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Part is cheap; you are paying for access, testing in millivolts, and the gas-safety check after",
+      "notes": "Part is cheap; you are paying for access, testing in millivolts, and the gas-safety check after. Source: EstimatorSuite and Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -18344,7 +18414,7 @@
       "cost": "$25–$60 per vent",
       "costLowUSD": 25,
       "costHighUSD": 60,
-      "notes": "Replaces the plain vent with one that opens near 70°F and closes near 40°F. Swapping 8–10 vents runs $250–$600 in parts. Saves the twice-a-year chore, not the yearly check",
+      "notes": "Replaces the plain vent with one that opens near 70°F and closes near 40°F. Swapping 8–10 vents runs $250–$600 in parts. Saves the twice-a-year chore, not the yearly check. Source: Home Depot Master Flow listing.",
       "updated": "2026-11-19"
     },
     {
@@ -18358,7 +18428,7 @@
       "cost": "$40–$120",
       "costLowUSD": 40,
       "costHighUSD": 120,
-      "notes": "Two-inch XPS or foil-faced foam cut a half inch oversize and friction-fit from inside, or foam covers mounted outside. An hour or two with a tape and a knife",
+      "notes": "Two-inch XPS or foil-faced foam cut a half inch oversize and friction-fit from inside, or foam covers mounted outside. An hour or two with a tape and a knife. Source: The Roofing Brief foam board pricing.",
       "updated": "2026-11-19"
     },
     {
@@ -18372,7 +18442,7 @@
       "cost": "$5,000–$15,000",
       "costLowUSD": 5000,
       "costHighUSD": 15000,
-      "notes": "Roughly $5–$10 per square foot: sealed heavy liner, wall insulation, vents blocked, drainage fixed and a drying method included. Ends the open-or-close question for good",
+      "notes": "Roughly $5–$10 per square foot: sealed heavy liner, wall insulation, vents blocked, drainage fixed and a drying method included. Ends the open-or-close question for good. Source: Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -18386,7 +18456,7 @@
       "cost": "$50–$200",
       "costLowUSD": 50,
       "costHighUSD": 200,
-      "notes": "Foam sleeves on every supply line you can reach, plus a plug-in heat cable on the one run that hugs an outside wall. Works even with the vents open",
+      "notes": "Foam sleeves on every supply line you can reach, plus a plug-in heat cable on the one run that hugs an outside wall. Works even with the vents open. Source: Hail Home Repair.",
       "updated": "2026-11-19"
     },
     {
@@ -18400,7 +18470,7 @@
       "cost": "$300–$700",
       "costLowUSD": 300,
       "costHighUSD": 700,
-      "notes": "Handyman or plumber, about half a day. Worth it when access is miserable. The quote should state the vent count and the linear feet of pipe covered",
+      "notes": "Handyman or plumber, about half a day. Worth it when access is miserable. The quote should state the vent count and the linear feet of pipe covered. Source: Van Squads and Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -18414,7 +18484,7 @@
       "cost": "$90–$200",
       "costLowUSD": 90,
       "costHighUSD": 200,
-      "notes": "Coil cleaning, electrical compartment inspection, capacitor and contactor testing, and a written condition report you can hold the company to",
+      "notes": "Coil cleaning, electrical compartment inspection, capacitor and contactor testing, and a written condition report you can hold the company to. Source: Angi and HomeGuide.",
       "updated": "2026-11-19"
     },
     {
@@ -18428,7 +18498,7 @@
       "cost": "$20–$90",
       "costLowUSD": 20,
       "costHighUSD": 90,
-      "notes": "Only defensible on a dormant cooling-only unit, and only if you check under it monthly. Never plastic, never a tarp, never on a heat pump",
+      "notes": "Only defensible on a dormant cooling-only unit, and only if you check under it monthly. Never plastic, never a tarp, never on a heat pump. Source: retail cover listings.",
       "updated": "2026-11-19"
     },
     {
@@ -18442,7 +18512,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "A piece of 3/4-inch exterior plywood cut a couple of inches oversize, held down with bungees or a brick. The oldest method there is, and still the one several manufacturers describe",
+      "notes": "A piece of 3/4-inch exterior plywood cut a couple of inches oversize, held down with bungees or a brick. The oldest method there is, and still the one several manufacturers describe. Source: Home Depot project panel listing.",
       "updated": "2026-11-19"
     },
     {
@@ -18456,7 +18526,7 @@
       "cost": "$150–$900",
       "costLowUSD": 150,
       "costHighUSD": 900,
-      "notes": "Nest clean-out and chewed wiring at the low end; a control board shorted at first start-up at the high end. The repair the cover was supposed to prevent",
+      "notes": "Nest clean-out and chewed wiring at the low end; a control board shorted at first start-up at the high end. The repair the cover was supposed to prevent. Source: HomeGuide.",
       "updated": "2026-11-19"
     },
     {
@@ -18470,7 +18540,7 @@
       "cost": "$15–$70",
       "costLowUSD": 15,
       "costHighUSD": 70,
-      "notes": "Breathable mesh or fabric with straps. Measure the top's length and width before ordering: covers are sold by dimension, not by tonnage or brand",
+      "notes": "Breathable mesh or fabric with straps. Measure the top's length and width before ordering: covers are sold by dimension, not by tonnage or brand. Source: Home Depot and Amazon retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -18484,7 +18554,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Often done at the same visit or just before it, because the camera cannot judge tiles it cannot see through deposits",
+      "notes": "Often done at the same visit or just before it, because the camera cannot judge tiles it cannot see through deposits (Source: Angi chimney sweep guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18498,7 +18568,7 @@
       "cost": "$1,000–$3,000",
       "costLowUSD": 1000,
       "costHighUSD": 3000,
-      "notes": "For damage confined to a few tiles or one section; the camera report should name exactly which tiles and joints failed",
+      "notes": "For damage confined to a few tiles or one section; the camera report should name exactly which tiles and joints failed (Source: HomeGuide chimney liner and repair guides)",
       "updated": "2026-11-19"
     },
     {
@@ -18512,7 +18582,7 @@
       "cost": "$2,500–$7,000",
       "costLowUSD": 2500,
       "costHighUSD": 7000,
-      "notes": "The common fix when tiles are cracked along much of the flue; the quote should state liner grade, insulation, and warranty in writing",
+      "notes": "The common fix when tiles are cracked along much of the flue; the quote should state liner grade, insulation, and warranty in writing (Source: HomeGuide chimney liner guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18526,7 +18596,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "The inspection NFPA 211 calls for after a chimney fire: camera run of the full flue plus accessible attic, crawl space, and exterior checks, with a written report",
+      "notes": "The inspection NFPA 211 calls for after a chimney fire: camera run of the full flue plus accessible attic, crawl space, and exterior checks, with a written report (Source: Angi chimney inspection guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18540,7 +18610,7 @@
       "cost": "$150–$500",
       "costLowUSD": 150,
       "costHighUSD": 500,
-      "notes": "The parts heat warps most often; replacement is straightforward once the flue itself has been cleared for use",
+      "notes": "The parts heat warps most often; replacement is straightforward once the flue itself has been cleared for use (Source: HomeGuide chimney repair guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18554,7 +18624,7 @@
       "cost": "$6–$18",
       "costLowUSD": 6,
       "costHighUSD": 18,
-      "notes": "Sold by the roll or in cut lengths. The price is trivial; getting the size right is the whole job. Bring the old strip to match backing width and pile height",
+      "notes": "Sold by the roll or in cut lengths. The price is trivial; getting the size right is the whole job. Bring the old strip to match backing width and pile height (Source: Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18568,7 +18638,7 @@
       "cost": "$10–$35",
       "costLowUSD": 10,
       "costHighUSD": 35,
-      "notes": "Rollers are usually sold in pairs and are model-specific. Photograph the old ones and measure the wheel diameter before ordering",
+      "notes": "Rollers are usually sold in pairs and are model-specific. Photograph the old ones and measure the wheel diameter before ordering (Source: Home Depot Prime-Line listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18582,7 +18652,7 @@
       "cost": "$5–$15",
       "costLowUSD": 5,
       "costHighUSD": 15,
-      "notes": "Buys comfort while parts are on order. Rope caulk presses into the meeting-stile seam for the winter and peels out in spring",
+      "notes": "Buys comfort while parts are on order. Rope caulk presses into the meeting-stile seam for the winter and peels out in spring (Source: Home Depot Frost King and 3M listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18596,7 +18666,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Should include new pile, roller service or replacement, latch alignment and a draft retest before payment",
+      "notes": "Should include new pile, roller service or replacement, latch alignment and a draft retest before payment (Source: This Old House window repair guide based on Angi estimates)",
       "updated": "2026-11-19"
     },
     {
@@ -18610,7 +18680,7 @@
       "cost": "$40–$90",
       "costLowUSD": 40,
       "costHighUSD": 90,
-      "notes": "Seals the unused fireplace for tests and for a season; must be removed before that fireplace is ever lit, so hang its tag where you will see it",
+      "notes": "Seals the unused fireplace for tests and for a season; must be removed before that fireplace is ever lit, so hang its tag where you will see it (Source: retail listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18624,7 +18694,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Cleaning plus a look at dampers, crown, and caps; the right first paid step when the simple tests point away from a liner fault",
+      "notes": "Cleaning plus a look at dampers, crown, and caps; the right first paid step when the simple tests point away from a liner fault (Source: Angi chimney sweep guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18652,7 +18722,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "The only way to confirm or clear a cracked liner between flues; insist on seeing the footage and getting stills of any damage",
+      "notes": "The only way to confirm or clear a cracked liner between flues; insist on seeing the footage and getting stills of any damage (Source: HomeGuide chimney inspection guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18666,7 +18736,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Per flue, installed, including the cable down to the firebox; seals far tighter than a throat damper and keeps weather and animals out too",
+      "notes": "Per flue, installed, including the cable down to the firebox; seals far tighter than a throat damper and keeps weather and animals out too (Source: Angi chimney damper guide and Chimney Sweeps Hub)",
       "updated": "2026-11-19"
     },
     {
@@ -18694,7 +18764,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Clears creosote and checks everything reachable; the right first visit when the pattern points to pressure, not damage",
+      "notes": "Clears creosote and checks everything reachable; the right first visit when the pattern points to pressure, not damage (Source: Angi and HomeGuide chimney sweep guides)",
       "updated": "2026-11-19"
     },
     {
@@ -18708,7 +18778,7 @@
       "cost": "$3,500–$7,500",
       "costLowUSD": 3500,
       "costHighUSD": 7500,
-      "notes": "Unit, listed flue system, chase work, and finishing; the realistic figure when a 25-year-old firebox is cracked or parts are discontinued",
+      "notes": "Unit, listed flue system, chase work, and finishing; the realistic figure when a 25-year-old firebox is cracked or parts are discontinued (Source: HomeGuide fireplace installation guide and Builds and Buys)",
       "updated": "2026-11-19"
     },
     {
@@ -18722,7 +18792,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Camera run through the flue plus attic and chase access points; the visit you need when a breach is suspected",
+      "notes": "Camera run through the flue plus attic and chase access points; the visit you need when a breach is suspected (Source: HomeGuide chimney inspection guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18736,7 +18806,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Duct, damper, and termination feeding combustion air to the firebox; helps a starved fire, does not cure a breached one",
+      "notes": "Duct, damper, and termination feeding combustion air to the firebox; helps a starved fire, does not cure a breached one (Source: Engineer Fix make-up air guide)",
       "updated": "2026-11-19"
     },
     {
@@ -23024,6 +23094,76 @@
       "updated": "2026-11-20"
     },
     {
+      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "dryer not heating up",
+      "item": "Dryer vent repair by a professional",
+      "cost": "$75–$150",
+      "costLowUSD": 75,
+      "costHighUSD": 150,
+      "notes": "Parts vary by duct and hood condition; estimated labor is included in the typical vent repair total where no new long duct run is needed; parts plus labor total $75–$150. Brand and model do not set this price, vent length and access do. Basis: Angi 2026 dryer repair cost data, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "dryer not heating up",
+      "item": "Gas igniter or valve coils replaced by a technician",
+      "cost": "$100–$350",
+      "costLowUSD": 100,
+      "costHighUSD": 350,
+      "notes": "Igniter part about $30 and valve coils about $10 as materials; estimated labor $60–$150 per hour; gas heating parts replacement total $100–$350. Brand and model vary. Basis: Angi 2026 heating element and burner cost data, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "dryer not heating up",
+      "item": "Heating element replaced by a technician",
+      "cost": "$100–$350",
+      "costLowUSD": 100,
+      "costHighUSD": 350,
+      "notes": "Electric heating parts $90–$250 within the job; estimated labor $60–$150 per hour; parts plus labor total $100–$350. Applies across common brands such as Whirlpool, GE, LG, Samsung, Maytag and Speed Queen, model dependent. Basis: Angi 2026 heating element cost data, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "dryer not heating up",
+      "item": "Thermal fuse replaced by a technician",
+      "cost": "$80–$420",
+      "costLowUSD": 80,
+      "costHighUSD": 420,
+      "notes": "Part $5–$18 for many models; estimated labor $50–$100 per hour plus a $50–$80 service call within the total; parts plus labor total $80–$420 for a not-heating repair. Brand and model vary. Basis: Angi 2026 dryer repair cost data, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "dryer not heating up",
+      "item": "Thermostat replaced by a technician",
+      "cost": "$80–$420",
+      "costLowUSD": 80,
+      "costHighUSD": 420,
+      "notes": "Thermostat part $15–$60; estimated labor $50–$100 per hour plus service call; parts plus labor total sits inside the $80–$420 not-heating range when it is the failed part. Brand and model vary. Basis: Angi 2026 dryer repair cost data, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
       "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
@@ -24914,6 +25054,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Drive coupler, owner fitted",
+      "cost": "$5–$10",
+      "costLowUSD": 5,
+      "costHighUSD": 10,
+      "notes": "Parts only $5–$10 for a model-matched coupler; estimated labor $0 for an owner swap from inside the cavity; parts plus labor total $5–$10. A technician visit for the same part runs about $40–$80 total. Basis: RepairOrBin part pricing and Appliance Repair Fallbrook technician pricing, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Glass turntable plate, owner fitted",
+      "cost": "$15–$30",
+      "costLowUSD": 15,
+      "costHighUSD": 30,
+      "notes": "Parts only $15–$30 for a replacement glass tray in the cited range; estimated labor $0; parts plus labor total $15–$30. Measure diameter and center pattern and confirm by model number before ordering. Basis: RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "New countertop microwave",
+      "cost": "$100–$300",
+      "costLowUSD": 100,
+      "costHighUSD": 300,
+      "notes": "Appliance only, no installation labor; parts plus labor total $100–$300 for a countertop unit you set in place yourself. Over-the-range and built-in replacements cost more because fit, venting, and mounting enter the bill. Basis: Appliance Repair Fallbrook replacement range, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Roller ring or roller guide, owner fitted",
+      "cost": "$5–$15",
+      "costLowUSD": 5,
+      "costHighUSD": 15,
+      "notes": "Parts only $5–$15; estimated labor $0 for an owner swap with power disconnected; parts plus labor total $5–$15. Ring diameter and wheel count must match the model. Basis: RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
+      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Turntable motor replaced by a technician",
+      "cost": "$80–$150",
+      "costLowUSD": 80,
+      "costHighUSD": 150,
+      "notes": "Parts plus labor total $80–$150; motor part alone is commonly $10–$20 in the cited part pricing, with estimated labor and service visit making up the rest at $50–$100 per hour. Basis: Angi 2026 microwave repair cost guide and RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-16"
+    },
+    {
       "guide": "Microwave Sparking Inside? Stop Arcing Before It Burns",
       "guideUrl": "/homeowner-basics/built-in-systems/microwave-sparking-inside/",
       "category": "homeowner-basics",
@@ -25344,7 +25554,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Diagnosis and one or two units replaced. A whole interconnected set replaced in one visit runs more, but prices per unit fall because the trip is shared",
+      "notes": "Diagnosis and one or two units replaced. A whole interconnected set replaced in one visit runs more, but prices per unit fall because the trip is shared (Source: Angi and ThePricer)",
       "updated": "2026-11-19"
     },
     {
@@ -25358,7 +25568,7 @@
       "cost": "$30–$65",
       "costLowUSD": 30,
       "costHighUSD": 65,
-      "notes": "The unit itself, reusing the existing mounting bracket and wire harness with an adapter if the brand changed. Breaker off while you work",
+      "notes": "The unit itself, reusing the existing mounting bracket and wire harness with an adapter if the brand changed. Breaker off while you work (Source: Angi and Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -25372,7 +25582,7 @@
       "cost": "$15–$35",
       "costLowUSD": 15,
       "costHighUSD": 35,
-      "notes": "What you pay when the date on the back says the old unit is done. Photoelectric models sit at the top of this range",
+      "notes": "What you pay when the date on the back says the old unit is done. Photoelectric models sit at the top of this range (Source: Home Depot and Target listings)",
       "updated": "2026-11-19"
     },
     {
@@ -25386,7 +25596,7 @@
       "cost": "$3–$8",
       "costLowUSD": 3,
       "costHighUSD": 8,
-      "notes": "The fix for the classic once-a-minute chirp. Buy two: the alarm that chirps tonight has siblings the same age",
+      "notes": "The fix for the classic once-a-minute chirp. Buy two: the alarm that chirps tonight has siblings the same age (Source: Target and Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -25400,7 +25610,7 @@
       "cost": "$25–$55",
       "costLowUSD": 25,
       "costHighUSD": 55,
-      "notes": "No battery changes for its whole life, which also means no 3 a.m. low-battery chirp for a decade. The whole unit is replaced at end of life",
+      "notes": "No battery changes for its whole life, which also means no 3 a.m. low-battery chirp for a decade. The whole unit is replaced at end of life (Source: Home Depot and Target listings)",
       "updated": "2026-11-19"
     },
     {
@@ -30090,7 +30300,7 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "What a roofer charges to dry you in fast. Keep the receipt; insurers usually treat tarping as part of a covered claim",
+      "notes": "What a roofer charges to dry you in fast. Keep the receipt; insurers usually treat tarping as part of a covered claim. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -30104,7 +30314,7 @@
       "cost": "$800–$2,500",
       "costLowUSD": 800,
       "costHighUSD": 2500,
-      "notes": "When wind has creased or lifted a whole area, spot patches stop making sense. Get this quoted line by line before authorizing",
+      "notes": "When wind has creased or lifted a whole area, spot patches stop making sense. Get this quoted line by line before authorizing. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -30118,7 +30328,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Most roofers charge a minimum service call. Price rises with pitch, height and how brittle the surrounding shingles are",
+      "notes": "Most roofers charge a minimum service call. Price rises with pitch, height and how brittle the surrounding shingles are. Source: Angi and HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -30132,7 +30342,7 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "Priced by the linear foot of ridge. Mismatched cap color is common when the original line is discontinued",
+      "notes": "Priced by the linear foot of ridge. Mismatched cap color is common when the original line is discontinued. Source: Angi.",
       "updated": "2026-11-20"
     },
     {
@@ -30146,7 +30356,7 @@
       "cost": "$15–$30",
       "costLowUSD": 15,
       "costHighUSD": 30,
-      "notes": "For the stocking/channel trick on an existing dam. Calcium chloride only. Never rock salt on a roof",
+      "notes": "For the stocking/channel trick on an existing dam. Calcium chloride only. Never rock salt on a roof. Source: Home Depot retail listing.",
       "updated": "2026-11-19"
     },
     {
@@ -30160,7 +30370,7 @@
       "cost": "$200–$600",
       "costLowUSD": 200,
       "costHighUSD": 600,
-      "notes": "Crew clears the roof from ladders or the roof itself; price climbs with pitch, height and snow depth",
+      "notes": "Crew clears the roof from ladders or the roof itself; price climbs with pitch, height and snow depth. Source: Angi.",
       "updated": "2026-11-19"
     },
     {
@@ -30174,7 +30384,7 @@
       "cost": "$600–$1,800",
       "costLowUSD": 600,
       "costHighUSD": 1800,
-      "notes": "Often billed around $400–$600 an hour with a two-hour minimum; the fix once a dam is built and leaking",
+      "notes": "Often billed around $400–$600 an hour with a two-hour minimum; the fix once a dam is built and leaking. Source: Fixr.",
       "updated": "2026-11-19"
     },
     {
@@ -30188,7 +30398,7 @@
       "cost": "$50–$200",
       "costLowUSD": 50,
       "costHighUSD": 200,
-      "notes": "Rolls on the shingles instead of scraping; the kindest option for older roofs and longer reaches",
+      "notes": "Rolls on the shingles instead of scraping; the kindest option for older roofs and longer reaches. Source: Home Depot retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -30202,7 +30412,7 @@
       "cost": "$35–$90",
       "costLowUSD": 35,
       "costHighUSD": 90,
-      "notes": "The standard DIY tool; buy for reach first, blade width second",
+      "notes": "The standard DIY tool; buy for reach first, blade width second. Source: Home Depot retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -30216,7 +30426,7 @@
       "cost": "$60–$200",
       "costLowUSD": 60,
       "costHighUSD": 200,
-      "notes": "A 500 to 700 watt unit cycling in a cold basement, at typical residential rates. In a frosting basement much of that spend removes almost no water, which is the real argument against running one by habit",
+      "notes": "A 500 to 700 watt unit cycling in a cold basement, at typical residential rates. In a frosting basement much of that spend removes almost no water, which is the real argument against running one by habit. Source: EIA residential electricity prices.",
       "updated": "2026-11-19"
     },
     {
@@ -30230,7 +30440,7 @@
       "cost": "$12–$35",
       "costLowUSD": 12,
       "costHighUSD": 35,
-      "notes": "The two numbers this whole decision turns on. Put it where the dehumidifier sits, not beside the furnace, and read it for a week before spending anything else",
+      "notes": "The two numbers this whole decision turns on. Put it where the dehumidifier sits, not beside the furnace, and read it for a week before spending anything else. Source: Home Depot retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -30244,7 +30454,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Rated for operation into the low 40s with automatic defrost, or a desiccant model for colder spaces. Only worth buying after the measurements say a machine is justified at all",
+      "notes": "Rated for operation into the low 40s with automatic defrost, or a desiccant model for colder spaces. Only worth buying after the measurements say a machine is justified at all. Source: Home Depot retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -30258,7 +30468,7 @@
       "cost": "$25–$150",
       "costLowUSD": 25,
       "costHighUSD": 150,
-      "notes": "Where most winter dampness actually comes from. A dryer venting into the basement adds gallons of water a week to the air, and no machine outruns a source like that for long",
+      "notes": "Where most winter dampness actually comes from. A dryer venting into the basement adds gallons of water a week to the air, and no machine outruns a source like that for long. Source: Home Depot retail listings.",
       "updated": "2026-11-19"
     },
     {
@@ -30272,7 +30482,7 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "For dampness that survives the source fixes. Should include moisture readings in the wall and floor and a stated opinion on whether the water is vapor, seepage, or a plumbing leak",
+      "notes": "For dampness that survives the source fixes. Should include moisture readings in the wall and floor and a stated opinion on whether the water is vapor, seepage, or a plumbing leak. Source: HomeAdvisor and BasementMoisture.com.",
       "updated": "2026-11-19"
     },
     {
@@ -39288,7 +39498,7 @@
       "cost": "$600–$1,800",
       "costLowUSD": 600,
       "costHighUSD": 1800,
-      "notes": "Includes opening and patching the wall from the back side where possible. Tile-side access, plaster walls, or a valve body that is corroded into the piping push it higher",
+      "notes": "Includes opening and patching the wall from the back side where possible. Tile-side access, plaster walls, or a valve body that is corroded into the piping push it higher. Source: Plumbing by the Book and Total Home Cost.",
       "updated": "2026-11-20"
     },
     {
@@ -39302,7 +39512,7 @@
       "cost": "$25–$150",
       "costLowUSD": 25,
       "costHighUSD": 150,
-      "notes": "A standard head is at the low end, a large rain head at the high end. Only worth it after the valve tests clear the head itself",
+      "notes": "A standard head is at the low end, a large rain head at the high end. Only worth it after the valve tests clear the head itself. Source: Home Depot and Accio listings.",
       "updated": "2026-11-20"
     },
     {
@@ -39316,7 +39526,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Mostly labor and the service fee. Higher if the cartridge is seized, the stops do not work, or access is through a tight closet wall",
+      "notes": "Mostly labor and the service fee. Higher if the cartridge is seized, the stops do not work, or access is through a tight closet wall. Source: Angi and ThePricer.",
       "updated": "2026-11-20"
     },
     {
@@ -39330,7 +39540,7 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Brand decides the price: common Moen, Delta and Kohler cartridges sit in this band. A $12 cartridge puller pays for itself if the old one is stuck",
+      "notes": "Brand decides the price: common Moen, Delta and Kohler cartridges sit in this band. A $12 cartridge puller pays for itself if the old one is stuck. Source: Angi and Home Depot listings.",
       "updated": "2026-11-20"
     },
     {
@@ -39344,7 +39554,7 @@
       "cost": "$5–$20",
       "costLowUSD": 5,
       "costHighUSD": 20,
-      "notes": "Washers, bibb screws and O-rings are a few dollars; add a seat wrench and replacement seats if the brass seats are grooved",
+      "notes": "Washers, bibb screws and O-rings are a few dollars; add a seat wrench and replacement seats if the brass seats are grooved. Source: Home Depot Danco listings.",
       "updated": "2026-11-20"
     },
     {
@@ -39358,7 +39568,7 @@
       "cost": "$5–$75",
       "costLowUSD": 5,
       "costHighUSD": 75,
-      "notes": "Vinegar and a brush cost almost nothing; a basic replacement head runs $25–$75 and needs no wall work",
+      "notes": "Vinegar and a brush cost almost nothing; a basic replacement head runs $25–$75 and needs no wall work (Source: Home Depot listings)",
       "updated": "2026-11-20"
     },
     {
@@ -39372,7 +39582,7 @@
       "cost": "$12–$18",
       "costLowUSD": 12,
       "costHighUSD": 18,
-      "notes": "Reusable for every pressure question in the house; a lazy-hand model records the highest overnight reading",
+      "notes": "Reusable for every pressure question in the house; a lazy-hand model records the highest overnight reading (Source: Home Depot listings)",
       "updated": "2026-11-20"
     },
     {
@@ -39386,7 +39596,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "For a failing regulator on the main; price moves with access, pipe size, and whether a bypass or gauge port is fitted",
+      "notes": "For a failing regulator on the main; price moves with access, pipe size, and whether a bypass or gauge port is fitted (Source: HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -39400,7 +39610,7 @@
       "cost": "$180–$350",
       "costLowUSD": 180,
       "costHighUSD": 350,
-      "notes": "The cartridge itself is often $35–$85; the bill rises if the old cartridge is seized or the valve is an uncommon model",
+      "notes": "The cartridge itself is often $35–$85; the bill rises if the old cartridge is seized or the valve is an uncommon model (Source: Angi and HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -39414,7 +39624,7 @@
       "cost": "$20–$55",
       "costLowUSD": 20,
       "costHighUSD": 55,
-      "notes": "Price depends on slip-on versus threaded spout; match the stub-out length and diameter before you buy",
+      "notes": "Price depends on slip-on versus threaded spout; match the stub-out length and diameter before you buy (Source: Home Depot listings)",
       "updated": "2026-11-20"
     },
     {
@@ -39428,7 +39638,7 @@
       "cost": "$30–$75",
       "costLowUSD": 30,
       "costHighUSD": 75,
-      "notes": "Total coliform and E. coli through a state-certified lab; your health department can name one",
+      "notes": "Total coliform and E. coli through a state-certified lab; your health department can name one (Source: Ward Labs fee schedule and state-certified lab panels)",
       "updated": "2026-11-19"
     },
     {
@@ -39442,7 +39652,7 @@
       "cost": "$125–$300",
       "costLowUSD": 125,
       "costHighUSD": 300,
-      "notes": "One diagnostic visit: expect the plumber to repeat the cup test, check the heater and look for a dead leg before quoting any pipe work",
+      "notes": "One diagnostic visit: expect the plumber to repeat the cup test, check the heater and look for a dead leg before quoting any pipe work (Source: Angi plumbing repair guide)",
       "updated": "2026-11-19"
     },
     {
@@ -39456,7 +39666,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "The single most common cure in owner reports; a smooth-bore metal or silicone hose resists regrowth better than a ribbed plastic one",
+      "notes": "The single most common cure in owner reports; a smooth-bore metal or silicone hose resists regrowth better than a ribbed plastic one (Source: Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -39470,7 +39680,7 @@
       "cost": "$25–$120",
       "costLowUSD": 25,
       "costHighUSD": 120,
-      "notes": "Basic fixed heads sit at the low end; handheld kits with hose included run $40–$90 and solve both parts at once",
+      "notes": "Basic fixed heads sit at the low end; handheld kits with hose included run $40–$90 and solve both parts at once (Source: Home Depot listings and Angi)",
       "updated": "2026-11-19"
     },
     {
@@ -39484,7 +39694,7 @@
       "cost": "$0–$10",
       "costLowUSD": 0,
       "costHighUSD": 10,
-      "notes": "Uses what most kitchens already hold; add a stiff brush and a bucket if you need them",
+      "notes": "Uses what most kitchens already hold; add a stiff brush and a bucket if you need them (Source: grocery and hardware store prices in the methodology)",
       "updated": "2026-11-19"
     },
     {
@@ -39498,7 +39708,7 @@
       "cost": "$1,000–$5,000",
       "costLowUSD": 1000,
       "costHighUSD": 5000,
-      "notes": "Localized work on a field whose soil still works: a distribution box, one lateral, or soil fracturing",
+      "notes": "Localized work on a field whose soil still works: a distribution box, one lateral, or soil fracturing (Source: HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -39512,7 +39722,7 @@
       "cost": "$5,000–$15,000",
       "costLowUSD": 5000,
       "costHighUSD": 15000,
-      "notes": "Full field replacement; HomeGuide's average is $7,900. The bill the other rows exist to avoid",
+      "notes": "Full field replacement; HomeGuide's average is $7,900. The bill the other rows exist to avoid (Source: HomeGuide and EPA conventional band)",
       "updated": "2026-11-16"
     },
     {
@@ -39526,7 +39736,7 @@
       "cost": "$50–$150",
       "costLowUSD": 50,
       "costHighUSD": 150,
-      "notes": "Often included in a pump-out; a clogged filter mimics a full tank almost perfectly",
+      "notes": "Often included in a pump-out; a clogged filter mimics a full tank almost perfectly (Source: Moncks Corner Septic Service)",
       "updated": "2026-11-16"
     },
     {
@@ -39540,7 +39750,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The visit that settles full tank vs clog vs field; often credited toward the pump-out if you proceed",
+      "notes": "The visit that settles full tank vs clog vs field; often credited toward the pump-out if you proceed (Source: HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -39554,7 +39764,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Snaking a blocked building sewer; hydro-jetting a stubborn line runs $350–$600. The fix if the tank measures fine but drains back up",
+      "notes": "Snaking a blocked building sewer; hydro-jetting a stubborn line runs $350–$600. The fix if the tank measures fine but drains back up (Source: Angi drain cleaning guide)",
       "updated": "2026-11-16"
     },
     {
@@ -39582,7 +39792,7 @@
       "cost": "$973–$2,822",
       "costLowUSD": 973,
       "costHighUSD": 2822,
-      "notes": "Angi's 2026 average across 1,339 real jobs was $1,897. Shallow jet pumps land at the low end ($400–$1,000); deep submersibles run $1,500–$5,000+",
+      "notes": "Angi's 2026 average across 1,339 real jobs was $1,897. Shallow jet pumps land at the low end ($400–$1,000); deep submersibles run $1,500–$5,000+ (Source: Angi and HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -39596,7 +39806,7 @@
       "cost": "$120–$300",
       "costLowUSD": 120,
       "costHighUSD": 300,
-      "notes": "The part is $20–$50; the rest is the visit. Above ground, pump stays in the well, usually under an hour",
+      "notes": "The part is $20–$50; the rest is the visit. Above ground, pump stays in the well, usually under an hour (Source: Angi well pump repair guide)",
       "updated": "2026-11-16"
     },
     {
@@ -39610,7 +39820,7 @@
       "cost": "$300–$1,500",
       "costLowUSD": 300,
       "costHighUSD": 1500,
-      "notes": "Angi puts a typical tank swap near $500; HomeGuide's installed range runs $800–$1,500 for larger tanks. The fix for most short cycling",
+      "notes": "Angi puts a typical tank swap near $500; HomeGuide's installed range runs $800–$1,500 for larger tanks. The fix for most short cycling (Source: Angi and HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -39624,7 +39834,7 @@
       "cost": "$800–$1,600",
       "costLowUSD": 800,
       "costHighUSD": 1600,
-      "notes": "Pulling and re-setting the pump alone runs $300–$600 in labor before any part is touched, which is why motor-only repairs on old pumps rarely win the math",
+      "notes": "Pulling and re-setting the pump alone runs $300–$600 in labor before any part is touched, which is why motor-only repairs on old pumps rarely win the math (Source: Angi well pump repair guide and The Well Guide)",
       "updated": "2026-11-16"
     },
     {
@@ -39638,7 +39848,7 @@
       "cost": "$100–$500",
       "costLowUSD": 100,
       "costHighUSD": 500,
-      "notes": "Capacitor alone around $100–$150 fitted; a whole control box $200–$500. The classic fix for a pump that hums but won't start",
+      "notes": "Capacitor alone around $100–$150 fitted; a whole control box $200–$500. The classic fix for a pump that hums but won't start (Source: Angi well pump repair guide and The Well Guide)",
       "updated": "2026-11-16"
     },
     {
@@ -43684,7 +43894,7 @@
       "cost": "$90–$175",
       "costLowUSD": 90,
       "costHighUSD": 175,
-      "notes": "Only needed if the measured tap temperature will not follow the dial, which points at a thermostat or gas control fault rather than a settings question",
+      "notes": "Only needed if the measured tap temperature will not follow the dial, which points at a thermostat or gas control fault rather than a settings question. Source: Angi, HomeAdvisor, and Modernize.",
       "updated": "2026-11-19"
     },
     {
@@ -43698,7 +43908,7 @@
       "cost": "$0–$15",
       "costLowUSD": 0,
       "costHighUSD": 15,
-      "notes": "Free if you own a kitchen or meat thermometer. This is the whole job for most households: one small bump, measured, not guessed",
+      "notes": "Free if you own a kitchen or meat thermometer. This is the whole job for most households: one small bump, measured, not guessed. Source: ThermoPro retail listing.",
       "updated": "2026-11-19"
     },
     {
@@ -43712,7 +43922,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Foam sleeves. Often buys back more delivered temperature on a long winter pipe run than five degrees on the dial, and costs no scald risk",
+      "notes": "Foam sleeves. Often buys back more delivered temperature on a long winter pipe run than five degrees on the dial, and costs no scald risk. Source: retail foam sleeve listings.",
       "updated": "2026-11-19"
     },
     {
@@ -43726,7 +43936,7 @@
       "cost": "$25–$45",
       "costLowUSD": 25,
       "costHighUSD": 45,
-      "notes": "Worth it on an older tank in an unheated garage or basement, where winter standby loss is worst. Keep it clear of the burner, flue, and controls on a gas heater",
+      "notes": "Worth it on an older tank in an unheated garage or basement, where winter standby loss is worst. Keep it clear of the burner, flue, and controls on a gas heater. Source: Frost King retail listing.",
       "updated": "2026-11-19"
     },
     {
@@ -43740,7 +43950,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "The valve itself is $80–$200; the rest is one to two hours of plumber labor. Store at 140°F, deliver 120°F, and gain usable capacity. The quote must include verifying the delivered temperature at the nearest tap",
+      "notes": "The valve itself is $80–$200; the rest is one to two hours of plumber labor. Store at 140°F, deliver 120°F, and gain usable capacity. The quote must include verifying the delivered temperature at the nearest tap. Source: FixCost.",
       "updated": "2026-11-19"
     },
     {
