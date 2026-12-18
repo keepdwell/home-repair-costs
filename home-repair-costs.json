@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "guidesCovered": 658,
   "rows": 3268,
   "data": [
@@ -3402,11 +3402,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "breaker-panel",
       "keyword": "soffit outlet",
-      "item": "Add one soffit outlet, open attic access",
+      "item": "Add one soffit outlet, open attic access (Source: contractor network eave-outlet band; Angi and HomeGuide)",
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Short cable run from an attic junction or nearby circuit, switched from indoors",
+      "notes": "Short cable run from an attic junction or nearby circuit, switched from indoors. Source: contractor network eave-outlet band, checked against Angi and HomeGuide outdoor-outlet figures.",
       "updated": "2026-11-20"
     },
     {
@@ -3416,11 +3416,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "breaker-panel",
       "keyword": "soffit outlet",
-      "item": "Add one soffit outlet, poor or no attic access",
+      "item": "Add one soffit outlet, poor or no attic access (Source: Angi dedicated-circuit and labor figures)",
       "cost": "$450–$800",
       "costLowUSD": 450,
       "costHighUSD": 800,
-      "notes": "Low-slope roofs, vaulted ceilings and finished eaves push fishing time up fast",
+      "notes": "Low-slope roofs, vaulted ceilings and finished eaves push fishing time up fast. Source: Angi 2026 dedicated-circuit and labor figures, with the access caveat in the methodology.",
       "updated": "2026-11-20"
     },
     {
@@ -3430,11 +3430,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "breaker-panel",
       "keyword": "soffit outlet",
-      "item": "Each extra outlet on the same visit",
+      "item": "Each extra outlet on the same visit (Source: Angi outlet-installation guide)",
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "The run is already open; corners and peaks added together cost far less each",
+      "notes": "The run is already open; corners and peaks added together cost far less each. Source: Angi 2026 outlet-installation guide.",
       "updated": "2026-11-20"
     },
     {
@@ -3444,11 +3444,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "breaker-panel",
       "keyword": "soffit outlet",
-      "item": "Electrician visit to trace a dead eave outlet",
+      "item": "Electrician visit to trace a dead eave outlet (Source: Angi 2026 outlet guides)",
       "cost": "$125–$250",
       "costLowUSD": 125,
       "costHighUSD": 250,
-      "notes": "Worth it only after the free hunt fails; most visits end at a hidden switch or GFCI",
+      "notes": "Worth it only after the free hunt fails; most visits end at a hidden switch or GFCI. Source: Angi 2026 outdoor-outlet and outlet-installation guides.",
       "updated": "2026-11-20"
     },
     {
@@ -3458,11 +3458,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "breaker-panel",
       "keyword": "soffit outlet",
-      "item": "Timer or smart switch control added",
+      "item": "Timer or smart switch control added (Source: Angi switch installation; Home Depot timer listing)",
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Astronomic timer or smart switch swapped for the plain wall switch, parts and labor",
+      "notes": "Astronomic timer or smart switch swapped for the plain wall switch, parts and labor. Source: Angi switch-installation figures; Home Depot Intermatic ST01 listing.",
       "updated": "2026-11-20"
     },
     {
@@ -18816,11 +18816,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "snow blowing into attic through ridge vent",
-      "item": "Baffled, filtered ridge vent replacement (typical 30–40 ft ridge, installed)",
+      "item": "Baffled, filtered ridge vent replacement, typical 30-40 ft ridge, installed (Source: DLV Roofing 2026 guide)",
       "cost": "$500–$1,500",
       "costLowUSD": 500,
       "costHighUSD": 1500,
-      "notes": "Cap shingles off, old vent out, new vent and end plugs in, new caps on. Product name and net free area should be on the quote, not just 'new ridge vent'",
+      "notes": "Cap shingles off, old vent out, new vent and end plugs in, new caps on. Product name and net free area should be on the quote, not just 'new ridge vent'. Source: DLV Roofing 2026 ridge vent installation guide.",
       "updated": "2026-11-19"
     },
     {
@@ -18830,11 +18830,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "snow blowing into attic through ridge vent",
-      "item": "Ceiling drywall stain repair below a melted drift",
+      "item": "Ceiling drywall stain repair below a melted drift (Source: Angi 2026 cost data)",
       "cost": "$150–$600",
       "costLowUSD": 150,
       "costHighUSD": 600,
-      "notes": "The cost of waiting. A drift scooped out in time rarely reaches the drywall at all",
+      "notes": "The cost of waiting. A drift scooped out in time rarely reaches the drywall at all. Source: Angi 2026 cost data.",
       "updated": "2026-11-19"
     },
     {
@@ -18844,11 +18844,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "snow blowing into attic through ridge vent",
-      "item": "DIY snow removal and inspection (an hour or two)",
+      "item": "DIY snow removal and inspection, an hour or two (Source: Home Depot retail supplies)",
       "cost": "$0–$30",
       "costLowUSD": 0,
       "costHighUSD": 30,
-      "notes": "A bin, a dustpan, a flashlight, and a dust mask. This is the whole job for a dusting or a first small drift",
+      "notes": "A bin, a dustpan, a flashlight, and a dust mask. This is the whole job for a dusting or a first small drift. Source: Home Depot retail supplies.",
       "updated": "2026-11-19"
     },
     {
@@ -18858,11 +18858,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "snow blowing into attic through ridge vent",
-      "item": "Roofer inspection and diagnosis visit",
+      "item": "Roofer inspection and diagnosis visit (Source: Angi 2026 cost data)",
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Should identify the vent profile, check end plugs and slot width, and put the finding in writing. Ask whether the fee applies toward the replacement work",
+      "notes": "Should identify the vent profile, check end plugs and slot width, and put the finding in writing. Ask whether the fee applies toward the replacement work. Source: Angi 2026 cost data.",
       "updated": "2026-11-19"
     },
     {
@@ -18872,11 +18872,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "snow blowing into attic through ridge vent",
-      "item": "Wet insulation removal and replacement (affected strip only)",
+      "item": "Wet insulation removal and replacement, affected strip only (Source: HomeGuide per-square-foot rate)",
       "cost": "$250–$800",
       "costLowUSD": 250,
       "costHighUSD": 800,
-      "notes": "Only for insulation that stayed soaked, matted down, or grew mold. Damp insulation that dries in place does not need this line item",
+      "notes": "Only for insulation that stayed soaked, matted down, or grew mold. Damp insulation that dries in place does not need this line item. Source: HomeGuide per-square-foot removal and replacement rate.",
       "updated": "2026-11-19"
     },
     {
@@ -18918,7 +18918,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Annual baseline under NFPA 211; sweep is triggered at 1/8 inch of sooty buildup or any glaze",
+      "notes": "Annual baseline under NFPA 211; sweep is triggered at 1/8 inch of sooty buildup or any glaze (Sources: Angi and HomeGuide via KeystoneProGuide; NFPA 211 for the baseline)",
       "updated": "2026-11-19"
     },
     {
@@ -18932,7 +18932,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Worth it when exterior soot is heavy, shiny, or new, or the burning history is unknown",
+      "notes": "Worth it when exterior soot is heavy, shiny, or new, or the burning history is unknown (Sources: Angi and HomeGuide via KeystoneProGuide)",
       "updated": "2026-11-19"
     },
     {
@@ -18946,7 +18946,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Stainless lasts longest; raising a cap that sits too low is often part of this visit",
+      "notes": "Stainless lasts longest; raising a cap that sits too low is often part of this visit (Source: HomeGuide chimney cap cost guide)",
       "updated": "2026-11-19"
     },
     {
@@ -18960,7 +18960,7 @@
       "cost": "About $65",
       "costLowUSD": 65,
       "costHighUSD": 65,
-      "notes": "360 kWh. Run the same month on the 750W low setting and it is about $32; a 400W personal heater is about $17",
+      "notes": "360 kWh at the EIA average rate (Source: EIA). Run the same month on the 750W low setting and it is about $32; a 400W personal heater is about $17",
       "updated": "2026-11-19"
     },
     {
@@ -18974,7 +18974,7 @@
       "cost": "$15–$35",
       "costLowUSD": 15,
       "costHighUSD": 35,
-      "notes": "Measures your heater's real draw and how much its thermostat cycles. Many public libraries lend them free",
+      "notes": "Measures your heater's real draw and how much its thermostat cycles. Many public libraries lend them free (Source: current retailer listings)",
       "updated": "2026-11-19"
     },
     {
@@ -18988,7 +18988,7 @@
       "cost": "$200–$700",
       "costLowUSD": 200,
       "costHighUSD": 700,
-      "notes": "Standard audit with a blower-door test and a written list of fixes ranked by payback. Basic walk-throughs run $100–$200; many utilities offer a subsidized or free version, so ask before you book privately",
+      "notes": "Standard audit with a blower-door test and a written list of fixes ranked by payback. Basic walk-throughs run $100–$200; many utilities offer a subsidized or free version, so ask before you book privately (Source: Angi 2026 standard-audit figure)",
       "updated": "2026-11-19"
     },
     {
@@ -19016,7 +19016,7 @@
       "cost": "About $0.27",
       "costLowUSD": 0.27,
       "costHighUSD": 0.27,
-      "notes": "At the EIA U.S. average residential price of roughly 18¢/kWh. The same hour is about 19¢ in the cheapest states and about 70¢ in Hawaii",
+      "notes": "At the EIA U.S. average residential price of roughly 18¢/kWh (Source: EIA). At North Dakota 12.62¢/kWh the hour is about 19¢, and at Hawaii 46.64¢/kWh it is about 70¢",
       "updated": "2026-11-19"
     },
     {
@@ -19030,7 +19030,7 @@
       "cost": "$3,000–$6,360",
       "costLowUSD": 3000,
       "costHighUSD": 6360,
-      "notes": "Foam alone at the median band, before old insulation removal, masking, thermal barrier work, or the contractor minimum. Open-cell at a deeper fill for similar R often lands in a similar total band",
+      "notes": "Foam alone at the median band, before old insulation removal, masking, thermal barrier work, or the contractor minimum. Open-cell at a deeper fill for similar R often lands in a similar total band (Sources: ArmorThane attic deck pricing and HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -19044,7 +19044,7 @@
       "cost": "$1.00–$2.12",
       "costLowUSD": 1,
       "costHighUSD": 2.12,
-      "notes": "Median band across published guides. About R-6.5 per inch aged, rigid, and a vapor retarder at roughly 2 inches. Difficult access and small jobs price at the top or above it",
+      "notes": "Median band across published guides. About R-6.5 per inch aged, rigid, and a vapor retarder at roughly 2 inches. Difficult access and small jobs price at the top or above it (Source: ArmorThane median across published guides)",
       "updated": "2026-11-20"
     },
     {
@@ -19058,7 +19058,7 @@
       "cost": "$1,454–$4,337 typical; $4,000–$9,000+ full scope",
       "costLowUSD": 1454,
       "costHighUSD": 4337,
-      "notes": "The typical band reflects mostly partial jobs. Removal of old insulation, mold work, and a separate vapor or ignition barrier, where code requires one, all bill on top",
+      "notes": "The typical band reflects mostly partial jobs. Removal of old insulation, mold work, and a separate vapor or ignition barrier, where code requires one, all bill on top (Source: Angi 2026 spray foam cost guide)",
       "updated": "2026-11-20"
     },
     {
@@ -19072,7 +19072,7 @@
       "cost": "$0.44–$0.73",
       "costLowUSD": 0.44,
       "costHighUSD": 0.73,
-      "notes": "Median band across published guides. About R-3.7 per inch, so you buy more inches for the same R-value. Wider local quotes run to about $1.00 or more per board foot",
+      "notes": "Median band across published guides. About R-3.7 per inch, so you buy more inches for the same R-value. Wider local quotes run to about $1.00 or more per board foot (Source: ArmorThane median across published guides)",
       "updated": "2026-11-20"
     },
     {
@@ -19086,7 +19086,7 @@
       "cost": "$400–$1,500",
       "costLowUSD": 400,
       "costHighUSD": 1500,
-      "notes": "The small job behind the low published averages. Price turns on perimeter length, joist depth sprayed, and how much stored clutter and wiring the crew must work around",
+      "notes": "The small job behind the low published averages. Price turns on perimeter length, joist depth sprayed, and how much stored clutter and wiring the crew must work around (Sources: I Am Home rim joist guide and HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -19100,7 +19100,7 @@
       "cost": "$8–$15",
       "costLowUSD": 8,
       "costHighUSD": 15,
-      "notes": "Works for a few days to about two weeks per treatment. A symptom fix, not a cure",
+      "notes": "Works for a few days to about two weeks per treatment. A symptom fix, not a cure (Source: ACL Staticide listings)",
       "updated": "2026-11-19"
     },
     {
@@ -19114,7 +19114,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "One for the bedroom, one for the living room. The two rooms rarely match",
+      "notes": "One for the bedroom, one for the living room. The two rooms rarely match (Sources: Angi and Amazon ThermoPro listings)",
       "updated": "2026-11-19"
     },
     {
@@ -19128,7 +19128,7 @@
       "cost": "$125–$300",
       "costLowUSD": 125,
       "costHighUSD": 300,
-      "notes": "For a shock that might be a wiring fault: grounding, receptacle and leakage testing",
+      "notes": "For a shock that might be a wiring fault: grounding, receptacle and leakage testing (Source: Angi 2026 electrician cost guide)",
       "updated": "2026-11-19"
     },
     {
@@ -19142,7 +19142,7 @@
       "cost": "$60–$180",
       "costLowUSD": 60,
       "costHighUSD": 180,
-      "notes": "Fixes the worst room, usually the bedroom. Add $15–$30 a season for wicks",
+      "notes": "Fixes the worst room, usually the bedroom. Add $15–$30 a season for wicks (Sources: AIRCARE retailer listings and Angi pad costs)",
       "updated": "2026-11-19"
     },
     {
@@ -19156,7 +19156,7 @@
       "cost": "$450–$950",
       "costLowUSD": 450,
       "costHighUSD": 950,
-      "notes": "Bypass or fan-powered unit on the furnace. Steam models run $1,500–$2,800 installed",
+      "notes": "Bypass or fan-powered unit on the furnace. Steam models run $1,500–$2,800 installed (Source: Angi 2026 humidifier cost guide)",
       "updated": "2026-11-19"
     },
     {
@@ -19170,7 +19170,7 @@
       "cost": "$450–$900",
       "costLowUSD": 450,
       "costHighUSD": 900,
-      "notes": "Feeder unit itself is roughly $350–$550 for common electronic models (a Hydrolevel VXT-24 lists at $385); rest is labor, piping changes, and testing the low water cutoff with it. Combination feeder-and-cutoff units run higher",
+      "notes": "Feeder unit itself is roughly $350–$550 for common electronic models (a Hydrolevel VXT-24 lists at $385); rest is labor, piping changes, and testing the low water cutoff with it. Combination feeder-and-cutoff units run higher (Hydrolevel and SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19184,7 +19184,7 @@
       "cost": "$175–$350",
       "costLowUSD": 175,
       "costHighUSD": 350,
-      "notes": "What you pay if a technician does the drain, checks the cutoff and feeder operation, and confirms the level holds; this is the visit to buy if you do not trust your own drain valve",
+      "notes": "What you pay if a technician does the drain, checks the cutoff and feeder operation, and confirms the level holds; this is the visit to buy if you do not trust your own drain valve (Angi 2026 labor bands)",
       "updated": "2026-11-19"
     },
     {
@@ -19198,7 +19198,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "New glass, washers, and gauge cocks, plus clearing clogged tappings so the glass reads true again; cheap insurance compared with running a boiler blind",
+      "notes": "New glass, washers, and gauge cocks, plus clearing clogged tappings so the glass reads true again; cheap insurance compared with running a boiler blind (unverified planning range; no published guide found, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19212,7 +19212,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Should end with the cause named, feeder, coil, or overfill, and a written price for the repair; steam specialists charge more than general plumbers",
+      "notes": "Should end with the cause named, feeder, coil, or overfill, and a written price for the repair; steam specialists charge more than general plumbers (Angi 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19226,7 +19226,7 @@
       "cost": "$1,200–$2,500",
       "costLowUSD": 1200,
       "costHighUSD": 2500,
-      "notes": "Coil and gasket plus several hours of labor on a boiler that must cool, drain, and be refilled; badly corroded coil bolts can push it higher, and some owners put the money toward an indirect water heater instead",
+      "notes": "Coil and gasket plus several hours of labor on a boiler that must cool, drain, and be refilled; badly corroded coil bolts can push it higher, and some owners put the money toward an indirect water heater instead (Angi 2026; Home HVAC Guide coil average)",
       "updated": "2026-11-19"
     },
     {
@@ -19240,7 +19240,7 @@
       "cost": "$800–$2,500",
       "costLowUSD": 800,
       "costHighUSD": 2500,
-      "notes": "Depends on length and floor access; rerouting the return above the floor in copper or steel often beats digging and patching concrete",
+      "notes": "Depends on length and floor access; rerouting the return above the floor in copper or steel often beats digging and patching concrete (unverified planning range; no published guide found, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19254,7 +19254,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Per vent; main vents on the big pipes cost more, $40–$120. Buy the vent size your system uses, not the cheapest one on the shelf",
+      "notes": "Per vent; main vents on the big pipes cost more, $40–$120. Buy the vent size your system uses, not the cheapest one on the shelf (retailer listings; Angi and HomeGuide 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19268,7 +19268,7 @@
       "cost": "$6,500–$12,000",
       "costLowUSD": 6500,
       "costHighUSD": 12000,
-      "notes": "Only the right answer when the flood test proves a hole in the sections; proper near-boiler piping and skimming are part of a real quote, not extras",
+      "notes": "Only the right answer when the flood test proves a hole in the sections; proper near-boiler piping and skimming are part of a real quote, not extras (HomeGuide boiler replacement guide and Angi steam boiler guide, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19282,7 +19282,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Should include the flood test or a clear reason it was not needed, plus a named leak location in writing before any repair quote",
+      "notes": "Should include the flood test or a clear reason it was not needed, plus a named leak location in writing before any repair quote (Angi boiler repair guide, September 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19296,7 +19296,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Repacking is the cheap end; a full valve replacement needs the system drained down and lands higher, per valve",
+      "notes": "Repacking is the cheap end; a full valve replacement needs the system drained down and lands higher, per valve (Angi and HomeGuide 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19310,7 +19310,7 @@
       "cost": "$350–$800",
       "costLowUSD": 350,
       "costHighUSD": 800,
-      "notes": "Only when months of surging water have fouled the float chamber or probe, or the feeder itself is overfeeding. Price swings with brand and piping",
+      "notes": "Only when months of surging water have fouled the float chamber or probe, or the feeder itself is overfeeding. Price swings with brand and piping (PickHVAC 2026; Long Island cut-off pricing)",
       "updated": "2026-11-19"
     },
     {
@@ -19324,7 +19324,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "Strips tell you whether the water chemistry is part of the problem. A clean glass and clean gauge valves tell you whether the bounce you see is the bounce you have",
+      "notes": "Strips tell you whether the water chemistry is part of the problem. A clean glass and clean gauge valves tell you whether the bounce you see is the bounce you have (retail strip pricing, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19338,7 +19338,7 @@
       "cost": "$900–$2,500",
       "costLowUSD": 900,
       "costHighUSD": 2500,
-      "notes": "The fix when a newer boiler surges because the piping above it is undersized or missing the rise the manual specifies. The quote should reference the manufacturer's piping diagram by page",
+      "notes": "The fix when a newer boiler surges because the piping above it is undersized or missing the rise the manual specifies. The quote should reference the manufacturer's piping diagram by page (Modernize near-boiler piping range, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19352,7 +19352,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "The standard fix for oily, foaming water. The boiler simmers while the surface layer is drawn off to a drain until the discharge runs clear, then the level is reset",
+      "notes": "The standard fix for oily, foaming water. The boiler simmers while the surface layer is drawn off to a drain until the discharge runs clear, then the level is reset (Long Island steam price list; Homewyse, January 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19366,7 +19366,7 @@
       "cost": "$450–$850",
       "costLowUSD": 450,
       "costHighUSD": 850,
-      "notes": "For water that is dirty all the way through, not just filmed on top. Includes the fresh fill and the short steaming-out period that drives off dissolved gases",
+      "notes": "For water that is dirty all the way through, not just filmed on top. Includes the fresh fill and the short steaming-out period that drives off dissolved gases (HomeGuide flush and descaling range, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19408,7 +19408,7 @@
       "cost": "$225–$450",
       "costLowUSD": 225,
       "costHighUSD": 450,
-      "notes": "Labor, the vent, and a cycle test; rises if the old vent snaps, piping needs moving, or pressure and water checks are added",
+      "notes": "Labor, the vent, and a cycle test; rises if the old vent snaps, piping needs moving, or pressure and water checks are added (Angi boiler repair guide, September 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19422,7 +19422,7 @@
       "cost": "$70–$160",
       "costLowUSD": 70,
       "costHighUSD": 160,
-      "notes": "Tee, short nipples and a second vent so two vents share one riser; the tapping size limits how much air the pair can actually move",
+      "notes": "Tee, short nipples and a second vent so two vents share one riser; the tapping size limits how much air the pair can actually move (SupplyHouse and Home Depot listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19436,7 +19436,7 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "The visit to book when a new vent failed early; should end with measured pressure, a clear pigtail, and a named cause in writing",
+      "notes": "The visit to book when a new vent failed early; should end with measured pressure, a clear pigtail, and a named cause in writing (Angi boiler repair guide, September 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19450,7 +19450,7 @@
       "cost": "$40–$110",
       "costLowUSD": 40,
       "costHighUSD": 110,
-      "notes": "Per vent, part only; long mains often need two, and fitting on old threaded pipe is where the labor hides",
+      "notes": "Per vent, part only; long mains often need two, and fitting on old threaded pipe is where the labor hides (SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19464,7 +19464,7 @@
       "cost": "$12–$35",
       "costLowUSD": 12,
       "costHighUSD": 35,
-      "notes": "Gorton, Hoffman and Maid-O-Mist vents in the common sizes; adjustable models cost a little more and let you slow or speed a room",
+      "notes": "Gorton, Hoffman and Maid-O-Mist vents in the common sizes; adjustable models cost a little more and let you slow or speed a room (SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19478,7 +19478,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "One to three hours of slow skimming; more if the skim port is seized or missing and an alternate tapping must be opened",
+      "notes": "One to three hours of slow skimming; more if the skim port is seized or missing and an alternate tapping must be opened (Havertown and Heating Repair Long Island pricing)",
       "updated": "2026-11-19"
     },
     {
@@ -19492,7 +19492,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Should include pressure and pressuretrol check, pigtail check, water condition, and a venting assessment, with findings in writing",
+      "notes": "Should include pressure and pressuretrol check, pigtail check, water condition, and a venting assessment, with findings in writing (United Plumbing Greenwich diagnostic pricing)",
       "updated": "2026-11-19"
     },
     {
@@ -19506,7 +19506,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Per trap, parts and labor; an element-only rebuild on a serviceable trap body sits at the low end",
+      "notes": "Per trap, parts and labor; an element-only rebuild on a serviceable trap body sits at the low end (ProShvacNYC and ABBCO trap pricing)",
       "updated": "2026-11-19"
     },
     {
@@ -19534,7 +19534,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "The fix behind many whistling houses; price rises if the pressuretrol itself has failed and needs replacement",
+      "notes": "The fix behind many whistling houses; price rises if the pressuretrol itself has failed and needs replacement (Angi 2026; Connecticut contractor price table)",
       "updated": "2026-11-19"
     },
     {
@@ -19548,7 +19548,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Gorton, Hoffman or Maid-O-Mist in the common 1/8-inch sizes; adjustable vents cost a little more and help with balancing",
+      "notes": "Gorton, Hoffman or Maid-O-Mist in the common 1/8-inch sizes; adjustable vents cost a little more and help with balancing (SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19562,7 +19562,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Should include pressure readings, pigtail check, water level and condition, and a named cause, not just a new vent sale",
+      "notes": "Should include pressure readings, pigtail check, water level and condition, and a named cause, not just a new vent sale (Angi boiler service guide, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -19576,7 +19576,7 @@
       "cost": "$5–$10",
       "costLowUSD": 5,
       "costHighUSD": 10,
-      "notes": "A bottle of white vinegar and an hour; worth one try on a vent that is clogged rather than mechanically dead",
+      "notes": "A bottle of white vinegar and an hour; worth one try on a vent that is clogged rather than mechanically dead (Home Depot vinegar pricing)",
       "updated": "2026-11-19"
     },
     {
@@ -19590,7 +19590,7 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Replacement vinyl or bulb insert for a worn threshold is at the low end; a full adjustable threshold at the high end",
+      "notes": "Replacement vinyl or bulb insert for a worn threshold is at the low end; a full adjustable threshold at the high end (Home Depot listings, November 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19604,7 +19604,7 @@
       "cost": "$12–$40",
       "costLowUSD": 12,
       "costHighUSD": 40,
-      "notes": "Screw-on or slide-in bottom seal for the primary door. Match the existing kerf or rail before buying",
+      "notes": "Screw-on or slide-in bottom seal for the primary door. Match the existing kerf or rail before buying (Home Depot listings, November 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19618,7 +19618,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "One visit, all four seals plus closer adjustment, if you would rather hand the whole list over",
+      "notes": "One visit, all four seals plus closer adjustment, if you would rather hand the whole list over (Angi handyman guide, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19632,7 +19632,7 @@
       "cost": "$300–$900",
       "costLowUSD": 300,
       "costHighUSD": 900,
-      "notes": "Mid-range full-view or retractable-screen models installed. Only worth it once the primary door seals; a new storm door over a leaky primary door frosts exactly like the old one",
+      "notes": "Mid-range full-view or retractable-screen models installed. Only worth it once the primary door seals; a new storm door over a leaky primary door frosts exactly like the old one (Angi storm door installation guide, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19646,7 +19646,7 @@
       "cost": "$10–$35",
       "costLowUSD": 10,
       "costHighUSD": 35,
-      "notes": "Enough for one door. The single highest-value fix on this page; most frost problems shrink the first night after fitting it",
+      "notes": "Enough for one door. The single highest-value fix on this page; most frost problems shrink the first night after fitting it (Home Depot listings, November 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19660,7 +19660,7 @@
       "cost": "$90–$250 per window",
       "costLowUSD": 90,
       "costHighUSD": 250,
-      "notes": "Panel plus screws and caulk. The cheapest real storm you can buy; clear glass, no low-E coating",
+      "notes": "Panel plus screws and caulk. The cheapest real storm you can buy; clear glass, no low-E coating (Angi storm window guide, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19674,7 +19674,7 @@
       "cost": "$250–$500 per window",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "The DOE-tested configuration. Low-E glass, measured and fitted by the installer, weep holes checked",
+      "notes": "The DOE-tested configuration. Low-E glass, measured and fitted by the installer, weep holes checked (Angi 2026; HomeGuide hurricane window guide, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19685,10 +19685,10 @@
       "subcategory": "insulation-weatherization",
       "keyword": "storm windows cost",
       "item": "Full replacement window, double-pane, installed (for comparison)",
-      "cost": "$450–$1,200 per window",
-      "costLowUSD": 450,
-      "costHighUSD": 1200,
-      "notes": "The alternative you are pricing against. Makes sense when the sash or frame itself has failed, not before",
+      "cost": "$500–$1,500 per window",
+      "costLowUSD": 500,
+      "costHighUSD": 1500,
+      "notes": "The alternative you are pricing against, from a basic insert window toward a full-frame job. Makes sense when the sash or frame itself has failed, not before (HomeGuide window replacement guide, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19702,7 +19702,7 @@
       "cost": "$100–$400 per window",
       "costLowUSD": 100,
       "costHighUSD": 400,
-      "notes": "Compression or magnetic fit, no exterior ladder work. Premium low-E glass inserts sit at the top of the range",
+      "notes": "Compression or magnetic fit, no exterior ladder work. Premium low-E glass inserts sit at the top of the range (HomeGuide 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -19716,7 +19716,7 @@
       "cost": "$3,000–$6,500 total",
       "costLowUSD": 3000,
       "costHighUSD": 6500,
-      "notes": "Compare like with like: full replacement of the same openings typically runs three to five times this figure",
+      "notes": "Compare like with like: full replacement of the same openings typically runs three to five times this figure (HomeGuide 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -21536,7 +21536,7 @@
       "cost": "$50–$170",
       "costLowUSD": 50,
       "costHighUSD": 170,
-      "notes": "The big vent at the end of the main. A Gorton No. 1 runs about $48–$51 and a No. 2 about $169. If yours is small, clogged or missing, the radiators above it pay for it in noise and slow heat",
+      "notes": "The big vent at the end of the main. A Gorton No. 1 runs about $48–$51 and a No. 2 about $169. If yours is small, clogged or missing, the radiators above it pay for it in noise and slow heat (SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -21550,7 +21550,7 @@
       "cost": "$12–$45",
       "costLowUSD": 12,
       "costHighUSD": 45,
-      "notes": "The part unscrews by hand. Match the size letter or number stamped on the old vent (Gorton and Maid-O'-Mist use 4, 5, 6, C, D); an adjustable vent costs more and lets you slow the venting down, which sometimes is the whole fix",
+      "notes": "The part unscrews by hand. Match the size letter or number stamped on the old vent (Gorton and Maid-O'-Mist use 4, 5, 6, C, D); an adjustable vent costs more and lets you slow the venting down, which sometimes is the whole fix (SupplyHouse listings, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -21564,7 +21564,7 @@
       "cost": "$400–$1,200",
       "costLowUSD": 400,
       "costHighUSD": 1200,
-      "notes": "Pro work in the basement: new hangers, sometimes a cut-out section and re-thread. Price rides on access and length; a sag you can reach from a step ladder sits at the low end",
+      "notes": "Pro work in the basement: new hangers, sometimes a cut-out section and re-thread. Price rides on access and length; a sag you can reach from a step ladder sits at the low end (Angi pipe replacement guide, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -21578,7 +21578,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Diagnosis plus the adjustments in one visit: vent swaps, pressuretrol set down to 1–2 psi, water level checked, pitch checked with a level. Ask for a steam man, not a general HVAC tech",
+      "notes": "Diagnosis plus the adjustments in one visit: vent swaps, pressuretrol set down to 1–2 psi, water level checked, pitch checked with a level. Ask for a steam man, not a general HVAC tech (Angi boiler repair guide, 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -21592,7 +21592,7 @@
       "cost": "Under $10",
       "costLowUSD": 10,
       "costHighUSD": 10,
-      "notes": "A pack of cedar shims or two furniture glides under the far feet. The cheapest fix on this page, and the one that cures the most banging radiators",
+      "notes": "A pack of cedar shims or two furniture glides under the far feet. The cheapest fix on this page, and the one that cures the most banging radiators (Home Depot shim bundle, November 2026)",
       "updated": "2026-11-19"
     },
     {
@@ -25620,11 +25620,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower auger not turning",
-      "item": "Auger drive belt (part only)",
+      "item": "Auger drive belt, part only (Source: manufacturer-part listings)",
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Parts only, matched by part number to your model, never to the old belt, which may itself be wrong. Labor (est.): $75–$140 at typical small-engine shop rates, so $90–$180 fitted. Basis: manufacturer-part listings and typical shop rates, checked November 2026",
+      "notes": "Parts only, matched by part number to your model, never to the old belt, which may itself be wrong. Labor (est.): $75–$140 at typical small-engine shop rates, so $90–$180 fitted. Basis: manufacturer-part listings and typical shop rates, checked November 2026. Source: manufacturer-part listings; typical shop rates.",
       "updated": "2026-11-24"
     },
     {
@@ -25634,11 +25634,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower auger not turning",
-      "item": "Auger engagement cable (part only)",
+      "item": "Auger engagement cable, part only (Source: AppliancePartsPros)",
       "cost": "$15–$35",
       "costLowUSD": 15,
       "costHighUSD": 35,
-      "notes": "Parts only. Genuine MTD cable 946-0897 lists at $27.95 (AppliancePartsPros, checked November 2026) and fits 142 MTD-built models: Troy-Bilt, Craftsman, White Outdoor and others; other brands' cables fall in the same band. Labor (est.): adjustment or replacement is shop work; at typical shop rates expect roughly $40–$90, so $55–$125 fitted. A stretched cable is far commoner than a snapped one",
+      "notes": "Parts only. Genuine MTD cable 946-0897 lists at $27.95 (AppliancePartsPros, checked November 2026) and fits 142 MTD-built models: Troy-Bilt, Craftsman, White Outdoor and others; other brands' cables fall in the same band. Labor (est.): adjustment or replacement follows the manual procedure or goes to a shop; at typical shop rates expect roughly $40–$90, so $55–$125 fitted. A stretched cable is far more common than a snapped one. Source: AppliancePartsPros for the part; typical shop rates for labor.",
       "updated": "2026-11-24"
     },
     {
@@ -25648,11 +25648,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower auger not turning",
-      "item": "Auger gearbox replacement (shop)",
+      "item": "Auger gearbox replacement, shop (Source: AppliancePartsPros)",
       "cost": "$460–$600",
       "costLowUSD": 460,
       "costHighUSD": 600,
-      "notes": "Parts plus labor. Parts: for MTD-built machines, the Troy-Bilt 31AE6S73063 assembly (MTD part 918-0414B) lists at $364.25, parts only, at AppliancePartsPros (re-checked 24 November 2026; listed out of stock then, shipping in 4–14 days); assemblies for other models run to roughly $490. Labor (est.): $100–$220 at typical shop rates. Brand and model move this figure more than any other in the table",
+      "notes": "Parts plus labor. Parts: for MTD-built machines, the Troy-Bilt 31AE6S73063 assembly (MTD part 918-0414B) lists at $364.25, parts only, at AppliancePartsPros (re-checked 24 November 2026; listed out of stock then, shipping in 4–14 days); assemblies for other models run to roughly $490. Labor (est.): $100–$220 at typical shop rates. Brand and model move this figure more than any other in the table. Source: AppliancePartsPros for the named assembly; typical shop rates for labor.",
       "updated": "2026-11-24"
     },
     {
@@ -25662,11 +25662,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower auger not turning",
-      "item": "Shear pins (parts)",
+      "item": "Shear pins, parts (Source: Ariens store and Runnings)",
       "cost": "$5–$20",
       "costLowUSD": 5,
       "costHighUSD": 20,
-      "notes": "Parts only, for a pair or multi-pack matched to your model. Labor: none if you fit them yourself by your manual's procedure; a shop fitting them typically bills $40–$90 all-in, its minimum labor charge, not the part. Buy by model number, never by size alone. Basis: Ariens' own store lists OEM shear bolt kits at $11.44 to $20.52 and single bolts at $2.99; Arnold MTD four-piece sets run $8.99 to $10.99 at Runnings; checked November 2026",
+      "notes": "Parts only, for a pair or multi-pack matched to your model. Labor: none if you fit them yourself by your manual's procedure; a shop fitting them typically bills $40–$90 all-in, its minimum labor charge, not the part. Buy by model number, never by size alone. Basis: Ariens' own store lists OEM shear bolt kits at $11.44 to $20.52 and single bolts at $2.99; Arnold MTD four-piece sets run $8.99 to $10.99 at Runnings; checked November 2026. Source: Ariens store and Runnings.",
       "updated": "2026-11-24"
     },
     {
@@ -25676,11 +25676,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower auger not turning",
-      "item": "Shop diagnosis (bench check)",
+      "item": "Shop diagnosis, bench check (Source: typical independent shop charges)",
       "cost": "$40–$90",
       "costLowUSD": 40,
       "costHighUSD": 90,
-      "notes": "Labor only; no parts. What you are buying is certainty about the gearbox before you pay gearbox money. Before you hand the machine over, ask whether the fee is credited toward the repair if you go ahead with them: some shops credit it in full, some in part, some not at all, and it is a fair question to settle first. Basis: typical independent small-engine shop charges, November 2026",
+      "notes": "Labor only; no parts. What you are buying is certainty about the gearbox before you pay gearbox money. Before you hand the machine over, ask whether the fee is credited toward the repair if you go ahead with them: some shops credit it in full, some in part, some not at all, and it is a fair question to settle first. Basis: typical independent small-engine shop charges, November 2026. Source: typical independent small-engine shop charges.",
       "updated": "2026-11-24"
     },
     {
@@ -25690,11 +25690,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower chute keeps clogging",
-      "item": "Auger or impeller belt, fitted at a shop",
+      "item": "Auger or impeller belt, fitted at a shop (Source: Ariens store, Home Depot, and Zoro parts prices; shop rates)",
       "cost": "$90–$180",
       "costLowUSD": 90,
       "costHighUSD": 180,
-      "notes": "Installed total: belt $15–$40 + labor. Fits most residential two-stage machines, Ariens and Toro models included; a shop that finds both belts worn quotes the pair higher",
+      "notes": "Installed total: belt $15–$40 + labor. Fits most residential two-stage machines, Ariens and Toro models included; a shop that finds both belts worn quotes the pair higher. Source: Ariens store, Home Depot, and Zoro parts prices; shop rates.",
       "updated": "2026-11-30"
     },
     {
@@ -25704,11 +25704,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower chute keeps clogging",
-      "item": "Impeller kit, fitted at a shop",
+      "item": "Impeller kit, fitted at a shop (Source: universal impeller kit listings)",
       "cost": "$85–$150",
       "costLowUSD": 85,
       "costHighUSD": 150,
-      "notes": "Installed total: universal rubber-paddle kit $18–$35 + labor. Kit listings at $34.95 and $34.18, November 2026; fitting is bench work near the impeller, so it stays a shop job",
+      "notes": "Installed total: universal rubber-paddle kit $18–$35 + labor. Kit listings at $34.95 and $34.18, November 2026; fitting is bench work near the impeller, so it follows the manual procedure or stays a shop job. Source: universal impeller kit listings; shop rates.",
       "updated": "2026-11-30"
     },
     {
@@ -25718,11 +25718,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower chute keeps clogging",
-      "item": "Non-stick spray and a replacement clean-out tool (DIY)",
+      "item": "Non-stick spray and a replacement clean-out tool, DIY (Source: Ariens store and retail listings)",
       "cost": "$15–$30",
       "costLowUSD": 15,
       "costHighUSD": 30,
-      "notes": "Parts only. A can of silicone or snow-rated spray plus a universal clean-out tool if yours is missing. Ariens Snow-Jet and Fluid Film list in this band, November 2026",
+      "notes": "Parts only. A can of silicone or snow-rated spray plus a universal clean-out tool if yours is missing. Ariens Snow-Jet and Fluid Film list in this band, November 2026. Source: Ariens store and retail listings.",
       "updated": "2026-11-30"
     },
     {
@@ -25732,11 +25732,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower chute keeps clogging",
-      "item": "Shop diagnostic visit (belt, impeller gap, and paddle inspection)",
+      "item": "Shop diagnostic visit, belt, impeller gap, and paddle inspection (Source: shop rate pages)",
       "cost": "$65–$110",
       "costLowUSD": 65,
       "costHighUSD": 110,
-      "notes": "Labor only, about 1 hour on site. Shop rates of $65–$110 an hour, November 2026; the fee is often credited toward a repair done the same visit, so ask before you book",
+      "notes": "Labor only, about 1 hour on site. Shop rates of $65–$110 an hour, November 2026; the fee is often credited toward a repair done the same visit, so ask before you book. Source: shop rate pages.",
       "updated": "2026-11-30"
     },
     {
@@ -25746,11 +25746,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower chute keeps clogging",
-      "item": "Single-stage paddle and scraper set, fitted at a shop",
+      "item": "Single-stage paddle and scraper set, fitted at a shop (Source: Toro paddle kit listing; shop rates)",
       "cost": "$120–$200",
       "costLowUSD": 120,
       "costHighUSD": 200,
-      "notes": "Installed total: paddle and scraper kit $45–$65 + labor. Toro CCR paddle and scraper kit lists at $60.99, November 2026; the rest is labor to strip and refit the auger",
+      "notes": "Installed total: paddle and scraper kit $45–$65 + labor. Toro CCR paddle and scraper kit lists at $60.99, November 2026; the rest is labor to strip and refit the auger. Source: Toro paddle kit listing; shop rates.",
       "updated": "2026-11-30"
     },
     {
@@ -25760,11 +25760,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower only runs on choke",
-      "item": "Bowl drop and jet clean (DIY)",
+      "item": "Bowl drop and jet clean, DIY (Source: AutoZone cleaner and bowl gasket listings)",
       "cost": "$10–$20",
       "costLowUSD": 10,
       "costHighUSD": 20,
-      "notes": "A can of carburetor cleaner and a bowl gasket or O-ring. Under an hour the first time, twenty minutes once you have done it once",
+      "notes": "A can of carburetor cleaner and a bowl gasket or O-ring. Under an hour the first time, twenty minutes once you have done it once. Source: AutoZone cleaner and bowl gasket listings.",
       "updated": "2026-11-19"
     },
     {
@@ -25774,11 +25774,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower only runs on choke",
-      "item": "Carburetor clean and rebuild (shop)",
+      "item": "Carburetor clean and rebuild, shop (Source: ToolBench and VehicleCodex shop pricing)",
       "cost": "$120–$220",
       "costLowUSD": 120,
       "costHighUSD": 220,
-      "notes": "Full teardown, soak or ultrasonic bath, rebuild kit with needle and gaskets. Ask whether the price includes a test run under load in real snow conditions, meaning at working throttle",
+      "notes": "Full teardown, soak or ultrasonic bath, rebuild kit with needle and gaskets. Ask whether the price includes a test run under load in real snow conditions, meaning at working throttle. Source: ToolBench and VehicleCodex shop pricing.",
       "updated": "2026-11-19"
     },
     {
@@ -25788,11 +25788,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower only runs on choke",
-      "item": "Fuel drain, fresh gas and stabilizer (DIY)",
+      "item": "Fuel drain, fresh gas and stabilizer, DIY (Source: AAA gasoline price; Home Depot stabilizer listing)",
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "A gallon or two of fresh fuel and a bottle of stabilizer. The old gas goes to a household hazardous-waste drop, not the storm drain or the fence line",
+      "notes": "A gallon or two of fresh fuel and a bottle of stabilizer. The old gas goes to a household hazardous-waste drop, not the storm drain or the fence line. Source: AAA gasoline price; Home Depot stabilizer listing.",
       "updated": "2026-11-19"
     },
     {
@@ -25802,11 +25802,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower only runs on choke",
-      "item": "Replacement carburetor, fitted (shop)",
+      "item": "Replacement carburetor, fitted, shop (Source: Engine Oil Journal and VehicleCodex pricing)",
       "cost": "$180–$320",
       "costLowUSD": 180,
       "costHighUSD": 320,
-      "notes": "Part plus roughly an hour of labor and setup. Shops often quote this instead of cleaning a badly varnished unit, and on an older machine it is frequently the smarter money",
+      "notes": "Part plus roughly an hour of labor and setup. Shops often quote this instead of cleaning a badly varnished unit, and on an older machine it is frequently the smarter money. Source: Engine Oil Journal and VehicleCodex pricing.",
       "updated": "2026-11-19"
     },
     {
@@ -25816,11 +25816,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower only runs on choke",
-      "item": "Replacement carburetor, part only (DIY fit)",
+      "item": "Replacement carburetor, part only, DIY fit (Source: OakTen and Zoro carburetor listings)",
       "cost": "$15–$70",
       "costLowUSD": 15,
       "costHighUSD": 70,
-      "notes": "Aftermarket carburetors for common Briggs & Stratton, Tecumseh and LCT engines are cheap enough that on many machines the part costs less than an hour of shop labor",
+      "notes": "Aftermarket carburetors for common Briggs & Stratton, Tecumseh and LCT engines are cheap enough that on many machines the part costs less than an hour of shop labor. Source: OakTen and Zoro carburetor listings.",
       "updated": "2026-11-19"
     },
     {
@@ -25900,11 +25900,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower repair cost",
-      "item": "Carburetor clean and rebuild",
+      "item": "Carburetor clean and rebuild (Source: Toolbench and KitQuarter repair pricing)",
       "cost": "$120–$220",
       "costLowUSD": 120,
       "costHighUSD": 220,
-      "notes": "The most common snow-season bill. A replacement carburetor fitted runs $180–$320 and shops often prefer it on badly varnished units because the result is guaranteed",
+      "notes": "The most common snow-season bill. A replacement carburetor fitted runs $180–$320 and shops often prefer it on badly varnished units because the result is guaranteed. Source: Toolbench and KitQuarter repair pricing.",
       "updated": "2026-11-20"
     },
     {
@@ -25914,11 +25914,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower repair cost",
-      "item": "Drive or auger belt, fitted",
+      "item": "Drive or auger belt, fitted (Source: Home Depot and Zoro parts prices; shop rate pages)",
       "cost": "$90–$180",
       "costLowUSD": 90,
       "costHighUSD": 180,
-      "notes": "Belt itself is $15–$40. Price assumes one belt; a shop that finds both belts worn will quote $140–$240 for the pair, which is usually worth doing while the cover is off",
+      "notes": "Belt itself is $15–$40. Price assumes one belt; a shop that finds both belts worn will quote $140–$240 for the pair, which is usually worth doing while the cover is off. Source: Home Depot and Zoro parts prices; shop rate pages.",
       "updated": "2026-11-20"
     },
     {
@@ -25928,11 +25928,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower repair cost",
-      "item": "Friction disc replacement",
+      "item": "Friction disc replacement (Source: Ariens store and Zoro parts prices; shop rate pages)",
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "The rubber-rimmed drive disc itself is $20–$50. The rest is labor to split the machine and stand it on its housing. The classic fix when the engine runs but the wheels will not pull",
+      "notes": "The rubber-rimmed drive disc itself is $20–$50. The rest is labor to split the machine and stand it in the manual's service position on its housing, with fuel shut off or drained as directed so fuel and oil do not spill. The classic fix when the engine runs but the wheels will not pull. Source: Ariens store and Zoro parts prices; shop rate pages.",
       "updated": "2026-11-20"
     },
     {
@@ -25942,11 +25942,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower repair cost",
-      "item": "Preseason tune-up",
+      "item": "Preseason tune-up (Source: Theisen Service Center and West Michigan Small Engine Repair rate pages)",
       "cost": "$90–$160",
       "costLowUSD": 90,
       "costHighUSD": 160,
-      "notes": "Oil change, new plug, fuel system check, belt and cable inspection, shear pin and scraper check. Mobile services charge $120–$200 because they come to your garage",
+      "notes": "Oil change, new plug, fuel system check, belt and cable inspection, shear pin and scraper check. Mobile services charge $120–$200 because they come to your garage. Source: Theisen Service Center and West Michigan Small Engine Repair rate pages.",
       "updated": "2026-11-20"
     },
     {
@@ -25956,11 +25956,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower repair cost",
-      "item": "Shear pins, fitted at a shop",
+      "item": "Shear pins, fitted at a shop (Source: Ariens store parts prices; shop rate pages)",
       "cost": "$40–$90",
       "costLowUSD": 40,
       "costHighUSD": 90,
-      "notes": "The pins themselves are $5–$15 a pair. You are paying the shop minimum, which is why owners do this one themselves from the manual, with a spare pin from the parts drawer",
+      "notes": "The pins themselves are $5–$15 a pair. You are paying the shop minimum, which is why owners do this one themselves from the manual, with a spare pin from the parts drawer. Source: Ariens store parts prices; shop rate pages.",
       "updated": "2026-11-20"
     },
     {
@@ -25974,7 +25974,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Parts plus roughly an hour of labor and a test run. The shop visit most owners actually need, and the one that ends the guessing",
+      "notes": "Parts plus roughly an hour of labor and a test run. The shop visit most owners actually need, and the one that ends the guessing. Source: typical US parts-and-labor ranges.",
       "updated": "2026-11-23"
     },
     {
@@ -25988,7 +25988,7 @@
       "cost": "$20–$45",
       "costLowUSD": 20,
       "costHighUSD": 45,
-      "notes": "Match the part number to your model, not to the old belt, which may itself be the wrong one. The auger belt comes off first on most machines",
+      "notes": "Match the part number to your model, not to the old belt, which may itself be the wrong one. The auger belt comes off first on most machines. Source: typical US parts-and-labor ranges.",
       "updated": "2026-11-23"
     },
     {
@@ -26002,7 +26002,7 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Ring alone on many machines, the whole wheel assembly on others. A ring worn thin is the usual reason wheels turn in the air but not under load",
+      "notes": "Ring alone on many machines, the whole wheel assembly on others. A ring worn thin is the usual reason wheels turn in the air but not under load. Source: typical US parts-and-labor ranges.",
       "updated": "2026-11-23"
     },
     {
@@ -26012,11 +26012,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't move",
-      "item": "Traction cable adjustment",
+      "item": "Traction cable adjustment (Source: Ariens and Toro operator manuals)",
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Read against the manual's two checks: wheels lock before the lever reaches the bar, free spin at rest. The commonest cause and the cheapest fix in the whole drive system",
+      "notes": "Read against the manual's two checks: wheels lock before the lever reaches the bar, free spin at rest. The most common cause and the cheapest fix in the whole drive system. Source: Ariens and Toro operator manuals for the checks.",
       "updated": "2026-11-23"
     },
     {
@@ -26030,7 +26030,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "Stripped gears, seized shafts, or a leaking gearbox. On a machine worth less than $500, price this against a replacement before approving it",
+      "notes": "Minor seal or input-key work, where parts are sold separately, sits near the low end; stripped gears, seized shafts, a leaking gearbox, or a full assembly sits higher. On a machine worth less than $500, price this against a replacement before approving it. Source: typical US parts-and-labor ranges.",
       "updated": "2026-11-23"
     },
     {
@@ -26040,11 +26040,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't start",
-      "item": "Carburetor clean and rebuild (shop)",
+      "item": "Carburetor clean and rebuild, shop (Source: OnOtto, VehicleCodex, Modern Mower, and KitQuarter pricing)",
       "cost": "$120–$220",
       "costLowUSD": 120,
       "costHighUSD": 220,
-      "notes": "Cleaning, a rebuild kit's gaskets and needle, float level checked. The most common snow-season shop job; ask whether the price covers a test run under load",
+      "notes": "Cleaning, a rebuild kit's gaskets and needle, float level checked. The most common snow-season shop job; ask whether the price covers a test run under load. Source: OnOtto, VehicleCodex, Modern Mower, and KitQuarter pricing.",
       "updated": "2026-11-19"
     },
     {
@@ -26054,11 +26054,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't start",
-      "item": "Electric starter replacement (shop)",
+      "item": "Electric starter replacement, shop (Source: eReplacementParts starter parts pricing)",
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Starter motor plus roughly an hour of labor. Before you approve it, confirm the cord, the outlet and the starter button were tested; those fail more often than the motor does",
+      "notes": "Starter motor plus roughly an hour of labor. Before you approve it, confirm the cord, the outlet and the starter button were tested; those fail more often than the motor does. Source: eReplacementParts starter parts pricing.",
       "updated": "2026-11-19"
     },
     {
@@ -26068,11 +26068,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't start",
-      "item": "Fuel drain, flush and fresh stabilized gas (DIY)",
+      "item": "Fuel drain, flush and fresh stabilized gas, DIY (Source: Home Depot STA-BIL listing)",
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "A gallon or two of fresh fuel, a bottle of stabilizer, and a new inline filter if your machine has one. The old gas goes to a household hazardous-waste drop, not the storm drain",
+      "notes": "A gallon or two of fresh fuel, a bottle of stabilizer, and a new inline filter if your machine has one. The old gas goes to a household hazardous-waste drop, not the storm drain. Source: Home Depot STA-BIL listing.",
       "updated": "2026-11-19"
     },
     {
@@ -26082,11 +26082,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't start",
-      "item": "Replacement carburetor, fitted (shop)",
+      "item": "Replacement carburetor, fitted, shop (Source: Dykes Motors, Briggs and Stratton Store, and eReplacementParts)",
       "cost": "$180–$320",
       "costLowUSD": 180,
       "costHighUSD": 320,
-      "notes": "The carburetor itself is often only $40–$90; the rest is labor. Shops frequently quote replacement instead of cleaning a badly varnished unit, and on an older machine it can be the smarter money",
+      "notes": "The carburetor itself is often only $40–$90; the rest is labor. Shops frequently quote replacement instead of cleaning a badly varnished unit, and on an older machine it can be the smarter money. Source: Dykes Motors, Briggs and Stratton Store, and eReplacementParts.",
       "updated": "2026-11-19"
     },
     {
@@ -26096,11 +26096,11 @@
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "snow blower won't start",
-      "item": "Spark plug (part only, DIY)",
+      "item": "Spark plug, part only, DIY (Source: Home Depot Briggs and Stratton plug listing)",
       "cost": "$5–$10",
       "costLowUSD": 5,
       "costHighUSD": 10,
-      "notes": "Match the plug number in your manual; Champion RJ19LM and NGK BPR6ES are the common ones. Gap the new plug to 0.030 in before it goes in",
+      "notes": "Match the plug number in your manual; Champion RJ19LM and NGK BPR6ES are the common ones. Gap the new plug to 0.030 in before it goes in. Source: Home Depot Briggs and Stratton plug listing.",
       "updated": "2026-11-19"
     },
     {
@@ -26572,11 +26572,11 @@
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Full service visit with walkway and steps handwork",
+      "item": "Full service visit with walkway and steps handwork (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
       "cost": "$65–$150 per visit",
       "costLowUSD": 65,
       "costHighUSD": 150,
-      "notes": "Handwork is the difference. Confirm whether salting is included or billed per application, commonly $15–$40 extra",
+      "notes": "Handwork is the difference. Confirm whether salting is included or billed per application, commonly $15–$40 extra. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
       "updated": "2026-11-20"
     },
     {
@@ -26586,11 +26586,11 @@
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Plow visit, standard driveway, driveway only",
+      "item": "Plow visit, standard driveway, driveway only (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
       "cost": "$45–$85 per visit",
       "costLowUSD": 45,
       "costHighUSD": 85,
-      "notes": "Per-push pricing. Trigger depth and driveway length move you inside the range; steep, curved, or gravel drives sit at the top",
+      "notes": "Per-push pricing. Trigger depth and driveway length move you inside the range; steep, curved, or gravel drives sit at the top. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
       "updated": "2026-11-20"
     },
     {
@@ -26600,11 +26600,11 @@
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Roof snow removal by a crew",
+      "item": "Roof snow removal by a crew (Source: Angi roof snow guide; Fixr ice dam figures)",
       "cost": "$250–$600 per visit",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Priced separately from driveway work, often per hour for a crew. Ice dam steaming is a different service at $400–$600 per hour",
+      "notes": "Priced separately from driveway work, often per hour for a crew. Ice dam steaming is a different service at $400–$600 per hour. Source: Angi 2026 roof snow removal guide; Fixr ice dam removal figures.",
       "updated": "2026-11-20"
     },
     {
@@ -26614,11 +26614,11 @@
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Seasonal contract, heavy-snow or long rural driveway",
+      "item": "Seasonal contract, heavy-snow or long rural driveway (Source: Angi and Lawn Love ranges; custom quotes)",
       "cost": "$800–$1,400+ per season",
       "costLowUSD": 800,
       "costHighUSD": 1400,
-      "notes": "Longer routes, more time per pass, and more visits. Custom-quoted; no published national range covers the longest drives. Get the cap, overage rate, and windrow policy in writing",
+      "notes": "Longer routes, more time per pass, and more visits. Custom-quoted; no published national range covers the longest drives. Get the cap, overage rate, and windrow policy in writing. Source: Angi and Lawn Love seasonal ranges as the published floor; the long-drive figure itself is custom-quoted.",
       "updated": "2026-11-20"
     },
     {
@@ -26628,11 +26628,11 @@
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Seasonal contract, moderate-snow market",
+      "item": "Seasonal contract, moderate-snow market (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
       "cost": "$350–$750 per season",
       "costLowUSD": 350,
       "costHighUSD": 750,
-      "notes": "Usually Nov to Apr with a stated trigger and a visit cap or per-visit overage. Divide by your per-visit quote to find break-even visits",
+      "notes": "Usually Nov to Apr with a stated trigger and a visit cap or per-visit overage. Divide by your per-visit quote to find break-even visits. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
       "updated": "2026-11-20"
     },
     {
@@ -30562,11 +30562,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "snow sliding off metal roof gutters",
-      "item": "Bar or rail snow retention (one row)",
+      "item": "Bar or rail snow retention, one row (Source: S-5 ColorGard listing; RoofPitch comparison)",
       "cost": "$7–$20 per linear foot of assembly, plus labor",
       "costLowUSD": 7,
       "costHighUSD": 20,
-      "notes": "S-5 lists ColorGard product at about $7 to $12 per foot; two-row and heavy-load layouts, clamps, and installation push a full eave well above the single-row product price",
+      "notes": "S-5 lists ColorGard product at about $7 to $12 per foot; two-row and heavy-load layouts, clamps, and installation push a full eave well above the single-row product price. Source: S-5 ColorGard product listing; RoofPitch comparison.",
       "updated": "2026-11-19"
     },
     {
@@ -30576,11 +30576,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "snow sliding off metal roof gutters",
-      "item": "No-gutter ground drainage, per side",
+      "item": "No-gutter ground drainage, per side (Source: HomeGuide French drain cost guide)",
       "cost": "$400–$1,800 DIY to pro",
       "costLowUSD": 400,
       "costHighUSD": 1800,
-      "notes": "Lined stone bed with a drain pipe to daylight at least 5 feet from the foundation, splash protection on the wall, and grading. Dry well or longer drain run costs more",
+      "notes": "Lined stone bed with a drain pipe to daylight at least 5 feet from the foundation, splash protection on the wall, and grading. Dry well or longer drain run costs more. Source: HomeGuide French drain cost guide.",
       "updated": "2026-11-19"
     },
     {
@@ -30590,11 +30590,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "snow sliding off metal roof gutters",
-      "item": "Pad-style snow guards, installed",
+      "item": "Pad-style snow guards, installed (Source: RoofPitch snow guard cost comparison)",
       "cost": "$8–$25 per guard installed",
       "costLowUSD": 8,
       "costHighUSD": 25,
-      "notes": "Polycarbonate or metal pads in a staggered full-slope pattern. A typical eave needs dozens, not six over the door, so get the total count in writing",
+      "notes": "Polycarbonate or metal pads in a staggered full-slope pattern. A typical eave needs dozens, not six over the door, so get the total count in writing. Source: RoofPitch 2026 snow guard and snow rail cost comparison.",
       "updated": "2026-11-19"
     },
     {
@@ -30604,11 +30604,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "snow sliding off metal roof gutters",
-      "item": "Rehang gutter below the roof plane",
+      "item": "Rehang gutter below the roof plane (Source: Angi gutter repair guide)",
       "cost": "$250–$700 per run",
       "costLowUSD": 250,
       "costHighUSD": 700,
-      "notes": "New hangers, fascia brackets or a lowered mounting board, resealing and re-pitching an existing sound gutter. New 6-inch gutter costs more",
+      "notes": "New hangers, fascia brackets or a lowered mounting board, resealing and re-pitching an existing sound gutter. New 6-inch gutter costs more. Source: Angi gutter repair guide.",
       "updated": "2026-11-19"
     },
     {
@@ -30618,11 +30618,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "gutters",
       "keyword": "snow sliding off metal roof gutters",
-      "item": "Repair a torn-off gutter run and fascia",
+      "item": "Repair a torn-off gutter run and fascia (Source: Angi gutter repair guide; GutterGuardLabs)",
       "cost": "$450–$1,400 per side",
       "costLowUSD": 450,
       "costHighUSD": 1400,
-      "notes": "Gutter section, hangers, and downspout repair at the low end; add fascia board replacement, soffit patching, and paint when the slide took the board with it",
+      "notes": "Gutter section, hangers, and downspout repair at the low end; add fascia board replacement, soffit patching, and paint when the slide took the board with it. Source: Angi gutter repair guide; GutterGuardLabs sagging-gutter cost page.",
       "updated": "2026-11-19"
     },
     {
@@ -30678,7 +30678,7 @@
       "cost": "$1–$4 per sq ft",
       "costLowUSD": 1,
       "costHighUSD": 4,
-      "notes": "Materials only: vinyl panels $12–$18 per 12-ft panel, plus channels and fasteners; vented profiles cost more. Checked November 2026",
+      "notes": "Materials only: vinyl panels $12–$18 per 12-ft panel, plus channels and fasteners; vented profiles cost more. Checked November 2026 (Source: soffit material calculator panel listings)",
       "updated": "2026-11-20"
     },
     {
@@ -30692,7 +30692,7 @@
       "cost": "$2–$5 per sq ft",
       "costLowUSD": 2,
       "costHighUSD": 5,
-      "notes": "Materials only: aluminum panels $18–$25 per 12-ft panel, plus channels and fasteners. Installed aluminum runs $3–$5 per sq ft, so materials top out lower. Checked November 2026",
+      "notes": "Materials only: aluminum panels $18–$25 per 12-ft panel, plus channels and fasteners. Installed aluminum runs $3–$5 per sq ft, so materials top out lower. Checked November 2026 (Source: soffit material calculator panel listings)",
       "updated": "2026-11-20"
     },
     {
@@ -30706,7 +30706,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Depends on run length, conduit access, and whether dry cable can be pulled through",
+      "notes": "Depends on run length, conduit access, and whether dry cable can be pulled through (Sources: Gus Solar repair pages and ConsumerAffairs)",
       "updated": "2026-11-20"
     },
     {
@@ -30720,7 +30720,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Covers string-by-string megohmmeter testing; remote or two-story roofs sit at the high end",
+      "notes": "Covers string-by-string megohmmeter testing; remote or two-story roofs sit at the high end (Sources: NorCal Solar Repair and Second Chance Solar NJ)",
       "updated": "2026-11-20"
     },
     {
@@ -30734,7 +30734,7 @@
       "cost": "$1,800–$3,200",
       "costLowUSD": 1800,
       "costHighUSD": 3200,
-      "notes": "Parts plus labor out of warranty; most wet-only faults are not this",
+      "notes": "Parts plus labor out of warranty; most wet-only faults are not this (Sources: SolarReviews and OpenRead)",
       "updated": "2026-11-20"
     },
     {
@@ -30748,7 +30748,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Per fault location; price rises if several connectors share the same low spot",
+      "notes": "Per fault location; price rises if several connectors share the same low spot (Sources: Gus Solar repair pages and SolarPanelsNetwork)",
       "updated": "2026-11-20"
     },
     {
@@ -30762,7 +30762,7 @@
       "cost": "$300–$750",
       "costLowUSD": 300,
       "costHighUSD": 750,
-      "notes": "Reseal is cheaper; a failed box often means replacing the panel itself",
+      "notes": "Reseal is cheaper; a failed box often means replacing the panel itself (Sources: SolarPanelsNetwork and ConsumerAffairs)",
       "updated": "2026-11-20"
     },
     {
@@ -30776,7 +30776,7 @@
       "cost": "$60–$180",
       "costLowUSD": 60,
       "costHighUSD": 180,
-      "notes": "A submersible utility pump runs $60–$120 to buy and less to rent. This removes the water in front of you; it fixes nothing about why it came",
+      "notes": "A submersible utility pump runs $60–$120 to buy and less to rent. This removes the water in front of you; it fixes nothing about why it came (Source: Home Depot Superior Pump listings)",
       "updated": "2026-11-19"
     },
     {
@@ -30790,7 +30790,7 @@
       "cost": "$30–$350",
       "costLowUSD": 30,
       "costHighUSD": 350,
-      "notes": "Extensions, a load of soil, and a shovel. The cheapest line in the table and, for surface-water cases, the one that ends the problem",
+      "notes": "Extensions, a load of soil, and a shovel. The cheapest line in the table and, for surface-water cases, the one that ends the problem (Source: October 2026 supplier price logs for topsoil and delivery)",
       "updated": "2026-11-19"
     },
     {
@@ -30804,7 +30804,7 @@
       "cost": "$5,000–$15,000",
       "costLowUSD": 5000,
       "costHighUSD": 15000,
-      "notes": "Sealed heavy liner, closed vents, wall insulation, dehumidifier. A moisture-control system, not a drainage system: it goes in after bulk water is handled, never instead of handling it",
+      "notes": "Sealed heavy liner, closed vents, wall insulation, dehumidifier. A moisture-control system, not a drainage system: it goes in after bulk water is handled, never instead of handling it (Source: Angi 2026 crawl space encapsulation guide)",
       "updated": "2026-11-19"
     },
     {
@@ -30818,7 +30818,7 @@
       "cost": "$3,000–$6,500",
       "costLowUSD": 3000,
       "costHighUSD": 6500,
-      "notes": "Perforated drain at the footing, a lined pit at the low corner, pump, check valve, and a discharge line carried well away from the house. The right spend for proven groundwater, the wrong one for a downspout problem",
+      "notes": "Perforated drain at the footing, a lined pit at the low corner, pump, check valve, and a discharge line carried well away from the house. The right spend for proven groundwater, the wrong one for a downspout problem (Source: HomeGuide 2026 French drain guide)",
       "updated": "2026-11-19"
     },
     {
@@ -30832,7 +30832,7 @@
       "cost": "$250–$750",
       "costLowUSD": 250,
       "costHighUSD": 750,
-      "notes": "A drain-line or supply-line repair under the floor. Ask for the leak's location in writing; you will want it if water ever returns",
+      "notes": "A drain-line or supply-line repair under the floor. Ask for the leak's location in writing; you will want it if water ever returns (Source: Angi 2026 plumbing repair guide)",
       "updated": "2026-11-19"
     },
     {
@@ -30846,7 +30846,7 @@
       "cost": "$250–$650",
       "costLowUSD": 250,
       "costHighUSD": 650,
-      "notes": "Depends on whether the vent pipe exists and only needs connecting, or must be run new",
+      "notes": "Depends on whether the vent pipe exists and only needs connecting, or must be run new (ABS Pipes parts pricing, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -30860,7 +30860,7 @@
       "cost": "$30–$90",
       "costLowUSD": 30,
       "costHighUSD": 90,
-      "notes": "Radon-style split lids with pipe grommets cost more; a plain gasketed lid is at the low end",
+      "notes": "Radon-style split lids with pipe grommets cost more; a plain gasketed lid is at the low end (DG Floors sump cover guide; Jackel listing)",
       "updated": "2026-11-20"
     },
     {
@@ -30874,7 +30874,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Camera inspection of the drain or tile lines is usually quoted as an add-on",
+      "notes": "Camera inspection of the drain or tile lines is usually quoted as an add-on (ABS Pipes diagnostic and smoke-test pricing, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -30888,7 +30888,7 @@
       "cost": "$1,800–$4,500",
       "costLowUSD": 1800,
       "costHighUSD": 4500,
-      "notes": "For a washer or bathroom wrongly draining to a plain sump; includes basin, sewage pump, sealed lid, vent and discharge tie-in",
+      "notes": "For a washer or bathroom wrongly draining to a plain sump; includes basin, sewage pump, sealed lid, vent and discharge tie-in (HomeGuide, The Plumbing Brief and ABS Pipes, 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -30902,7 +30902,7 @@
       "cost": "$5–$40",
       "costLowUSD": 5,
       "costHighUSD": 40,
-      "notes": "A mechanical trap seal for a floor drain costs more than a bottle of mineral oil, and lasts longer",
+      "notes": "A mechanical trap seal for a floor drain costs more than a bottle of mineral oil, and lasts longer (retail trap-supply pricing, November 2026)",
       "updated": "2026-11-20"
     },
     {
@@ -30930,7 +30930,7 @@
       "cost": "$120–$250 part · $300–$600 installed",
       "costLowUSD": 120,
       "costHighUSD": 250,
-      "notes": "Cast-iron models cost more than plastic or aluminum. A 1/2 hp pump or a tight pit that needs repiping pushes the installed price up; pro-swap quotes that include a new valve and fittings can reach $450–$900 (ShunTool)",
+      "notes": "Cast-iron models cost more than plastic or aluminum. A 1/2 hp pump or a tight pit that needs repiping pushes the installed price up; pro-swap quotes that include a new valve and fittings can reach $450–$900 (ShunTool) (Angi and ShunTool)",
       "updated": "2026-11-20"
     },
     {
@@ -30944,7 +30944,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Covers the visit, the diagnosis, and a simple fix such as a weep hole or valve swap in most markets. Emergency or after-hours calls cost more",
+      "notes": "Covers the visit, the diagnosis, and a simple fix such as a weep hole or valve swap in most markets. Emergency or after-hours calls cost more (ShunTool)",
       "updated": "2026-11-20"
     },
     {
@@ -30958,7 +30958,7 @@
       "cost": "$15–$40 part · $150–$300 installed",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Quiet spring-loaded valves cost more than basic flapper valves. Installed price depends on whether the line has unions or must be cut out and re-glued",
+      "notes": "Quiet spring-loaded valves cost more than basic flapper valves. Installed price depends on whether the line has unions or must be cut out and re-glued (ShunTool check-valve guide)",
       "updated": "2026-11-20"
     },
     {
@@ -30972,7 +30972,7 @@
       "cost": "$600–$1,200",
       "costLowUSD": 600,
       "costHighUSD": 1200,
-      "notes": "Second pump, controller and battery box; the deep-cycle battery itself is sometimes priced separately at $100–$250",
+      "notes": "Second pump, controller and battery box; the deep-cycle battery itself is sometimes priced separately at $100–$250 (Angi, HomeGuide and Fixr)",
       "updated": "2026-11-20"
     },
     {
@@ -30986,7 +30986,7 @@
       "cost": "$1,800–$3,200",
       "costLowUSD": 1800,
       "costHighUSD": 3200,
-      "notes": "Adds piping through the wall, exterior run and burial; long or frozen-climate discharge runs cost most",
+      "notes": "Adds piping through the wall, exterior run and burial; long or frozen-climate discharge runs cost most (Angi, HomeGuide and Fixr)",
       "updated": "2026-11-20"
     },
     {
@@ -31000,7 +31000,7 @@
       "cost": "$1,400–$2,500",
       "costLowUSD": 1400,
       "costHighUSD": 2500,
-      "notes": "Slab cutting, basin, gravel, concrete patch and pump; centered near $1,925 for a typical basement",
+      "notes": "Slab cutting, basin, gravel, concrete patch and pump; centered near $1,925 for a typical basement (Angi, HomeGuide and Fixr)",
       "updated": "2026-11-20"
     },
     {
@@ -31014,7 +31014,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Pump, check valve and an hour or two of labor; a 1/2 HP cast-iron submersible sits at the top of the band",
+      "notes": "Pump, check valve and an hour or two of labor; a 1/2 HP cast-iron submersible sits at the top of the band (Angi, HomeGuide and Fixr)",
       "updated": "2026-11-20"
     },
     {
@@ -31028,7 +31028,7 @@
       "cost": "$1,200–$2,500",
       "costLowUSD": 1200,
       "costHighUSD": 2500,
-      "notes": "No battery to maintain, but needs strong city water pressure and usually a backflow preventer in the price",
+      "notes": "No battery to maintain, but needs strong city water pressure and usually a backflow preventer in the price (Angi, HomeGuide and Fixr)",
       "updated": "2026-11-20"
     },
     {
@@ -31042,7 +31042,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "The add-on that matters most: storms that fill pits are the storms that cut power. Add-on-during-replacement scope: a standalone new battery-backup system runs higher (HomeGuide $600–$2,000+)",
+      "notes": "The add-on that matters most: storms that fill pits are the storms that cut power. Add-on-during-replacement scope: a standalone new battery-backup system runs higher, at $600–$1,200 in the installation cost guide and $600–$2,000+ in HomeGuide (The Basement Guide)",
       "updated": "2026-11-16"
     },
     {
@@ -31056,7 +31056,7 @@
       "cost": "$15–$45",
       "costLowUSD": 15,
       "costHighUSD": 45,
-      "notes": "Quiet/spring check valves cost more; a failed one causes endless short cycling",
+      "notes": "Quiet/spring check valves cost more; a failed one causes endless short cycling (Home Depot listings)",
       "updated": "2026-11-16"
     },
     {
@@ -31070,7 +31070,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "After-hours or mid-storm emergency callouts commonly run $250–$450 before any parts",
+      "notes": "After-hours or mid-storm emergency callouts commonly run $250–$450 before any parts (Housecall Pro)",
       "updated": "2026-11-16"
     },
     {
@@ -31084,7 +31084,7 @@
       "cost": "$20–$60",
       "costLowUSD": 20,
       "costHighUSD": 60,
-      "notes": "Universal piggyback float switches fit most pumps; the single most common sump repair there is",
+      "notes": "Universal piggyback float switches fit most pumps; the single most common sump repair there is (Home Depot listings)",
       "updated": "2026-11-16"
     },
     {
@@ -31112,7 +31112,7 @@
       "cost": "$300–$700",
       "costLowUSD": 300,
       "costHighUSD": 700,
-      "notes": "The battery is sold separately on many kits and is half the cost. This is the item that turns a mid-thaw power failure from a flood into an inconvenience",
+      "notes": "The battery is sold separately on many kits and is half the cost. This is the item that turns a mid-thaw power failure from a flood into an inconvenience (Angi battery backup guide and retail listings)",
       "updated": "2026-11-19"
     },
     {
@@ -31126,7 +31126,7 @@
       "cost": "$15–$45",
       "costLowUSD": 15,
       "costHighUSD": 45,
-      "notes": "The flapper type is cheapest; quiet spring-loaded valves cost more and end the shutoff bang. A failed valve is the most common cause of frantic short cycling",
+      "notes": "The flapper type is cheapest; quiet spring-loaded valves cost more and end the shutoff bang. A failed valve is the most common cause of frantic short cycling (retail listings)",
       "updated": "2026-11-19"
     },
     {
@@ -31140,7 +31140,7 @@
       "cost": "$20–$65",
       "costLowUSD": 20,
       "costHighUSD": 65,
-      "notes": "Plugs in between the pump and the outlet, no wiring. Fixes both stuck-on and never-on floats, and converts most pumps to a wider pumping range",
+      "notes": "Plugs in between the pump and the outlet, no wiring. Fixes both stuck-on and never-on floats, and converts most pumps to a wider pumping range (retail listings)",
       "updated": "2026-11-19"
     },
     {
@@ -31154,7 +31154,7 @@
       "cost": "$550–$1,250",
       "costLowUSD": 550,
       "costHighUSD": 1250,
-      "notes": "A 1/3 to 1/2 hp cast-iron pump is $150–$400 of that. The rest is labor, pipe work and the check valve that should be renewed while the pipe is open",
+      "notes": "A 1/3 to 1/2 hp cast-iron pump is $150–$400 of that. The rest is labor, pipe work and the check valve that should be renewed while the pipe is open (Angi and HomeGuide)",
       "updated": "2026-11-19"
     },
     {
@@ -31168,7 +31168,7 @@
       "cost": "$800–$1,800",
       "costLowUSD": 800,
       "costHighUSD": 1800,
-      "notes": "Basin work is the expensive half. Enlarging the existing basin, not cutting a new pit through concrete. Worth pricing when your cycle log proves the inflow, not the pump, is the problem every thaw",
+      "notes": "Basin work is the expensive half. Enlarging the existing basin, not cutting a new pit through concrete, which is the $1,400–$2,500 scope in the installation cost guide. Worth pricing when your cycle log proves the inflow, not the pump, is the problem every thaw (Angi and HomeGuide installation guides)",
       "updated": "2026-11-19"
     },
     {
@@ -39862,7 +39862,7 @@
       "cost": "$350–$800",
       "costLowUSD": 350,
       "costHighUSD": 800,
-      "notes": "PVB replacement fitted; reduced-pressure assemblies run higher, often $800–$1,400. One freeze can cost more than five years of blowouts",
+      "notes": "PVB replacement fitted; reduced-pressure assemblies run higher, often $800–$1,400. One freeze can cost more than five years of blowouts (Source: ABS Pipes backflow preventer cost guide)",
       "updated": "2026-11-20"
     },
     {
@@ -39876,7 +39876,7 @@
       "cost": "$160–$300",
       "costLowUSD": 160,
       "costHighUSD": 300,
-      "notes": "Drip zones, pump systems and acreage push toward the top. Late-season and weekend calls add a premium",
+      "notes": "Drip zones, pump systems and acreage push toward the top. Late-season and weekend calls add a premium (Sources: Angi, HomeGuide, and LawnStarter 2026 winterization guides)",
       "updated": "2026-11-20"
     },
     {
@@ -39890,7 +39890,7 @@
       "cost": "$110–$200",
       "costLowUSD": 110,
       "costHighUSD": 200,
-      "notes": "The most common suburban bill. Per-zone pricing past the included zones is typically $8–$18 per zone",
+      "notes": "The most common suburban bill. Per-zone pricing past the included zones is typically $8–$18 per zone (Sources: Angi, HomeGuide, and LawnStarter 2026 winterization guides)",
       "updated": "2026-11-20"
     },
     {
@@ -39904,7 +39904,7 @@
       "cost": "$75–$150",
       "costLowUSD": 75,
       "costHighUSD": 150,
-      "notes": "Mostly the service minimum. Ask whether backflow draining and controller shutdown are included or billed as extras",
+      "notes": "Mostly the service minimum. Ask whether backflow draining and controller shutdown are included or billed as extras (Sources: Angi, HomeGuide, and LawnStarter 2026 winterization guides)",
       "updated": "2026-11-20"
     },
     {
@@ -39918,7 +39918,7 @@
       "cost": "$75–$175",
       "costLowUSD": 75,
       "costHighUSD": 175,
-      "notes": "Slow pressurizing, backflow check, zone-by-zone head and leak check, minor head adjustments. Repairs found are extra",
+      "notes": "Slow pressurizing, backflow check, zone-by-zone head and leak check, minor head adjustments. Repairs found are extra (Sources: Angi, HomeGuide, and LawnStarter 2026 winterization guides)",
       "updated": "2026-11-20"
     },
     {
@@ -43964,7 +43964,7 @@
       "cost": "$250–$650",
       "costLowUSD": 250,
       "costHighUSD": 650,
-      "notes": "The permanent fix when gravity slope cannot be made to work. The pump itself is $50–$150 of that figure",
+      "notes": "The permanent fix when gravity slope cannot be made to work. Source pump-install bands run $250–$400; rerouting the drain is what carries this row to $650. The pump itself is $50–$150 of that figure (ProFindr and TanklessWaterHeaterInstallationCost.com)",
       "updated": "2026-11-20"
     },
     {
@@ -43978,7 +43978,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "A pack of pH strips is $8–$15 and outlasts the heater. This is the diagnostic kit, and half the time it is also the whole fix",
+      "notes": "A pack of pH strips is $8–$15 and outlasts the heater. This is the diagnostic kit, and half the time it is also the whole fix (retailer listings)",
       "updated": "2026-11-20"
     },
     {
@@ -43992,7 +43992,7 @@
       "cost": "$25–$60",
       "costLowUSD": 25,
       "costHighUSD": 60,
-      "notes": "A bag of limestone or marble media for a refillable canister. Price turns on canister size; one bag often covers two refills",
+      "notes": "A bag of limestone or marble media for a refillable canister. Price turns on canister size; one bag often covers two refills (TanklessWaterHeaterInstallationCost.com)",
       "updated": "2026-11-20"
     },
     {
@@ -44006,7 +44006,7 @@
       "cost": "$60–$150",
       "costLowUSD": 60,
       "costHighUSD": 150,
-      "notes": "Sealed cartridges are brand parts and priced like it. Swapping one is still owner-level work on most models",
+      "notes": "Sealed cartridges are brand parts and priced like it. Swapping one is still owner-level work on most models (ProFindr)",
       "updated": "2026-11-20"
     },
     {
@@ -44020,7 +44020,7 @@
       "cost": "$180–$350",
       "costLowUSD": 180,
       "costHighUSD": 350,
-      "notes": "Diagnostic fee plus the clear and the media. Ask whether the visit includes a pH test of the outflow and a line flush, in writing",
+      "notes": "Diagnostic fee plus the clear and the media. Ask whether the visit includes a pH test of the outflow and a line flush, in writing (Royalty Plumbing and Heating Help)",
       "updated": "2026-11-20"
     },
     {
@@ -44034,7 +44034,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "Moves the water uphill to an indoor drain in short runs instead of one long slow gravity run to the cold. The pump itself is $80–$200 of that figure",
+      "notes": "Moves the water uphill to an indoor drain in short runs instead of one long slow gravity run to the cold. Longer runs and rerouting push the same job toward $650, as the clogged-drain guide bands it. The pump itself is $80–$200 of that figure (ProFindr and TanklessWaterHeaterInstallationCost.com)",
       "updated": "2026-11-19"
     },
     {
@@ -44048,7 +44048,7 @@
       "cost": "$100–$200",
       "costLowUSD": 100,
       "costHighUSD": 200,
-      "notes": "Worth it when the code survives a clear drain line, because the cause is then the vent, a sensor, or the exchanger. Ask whether the fee applies toward the repair",
+      "notes": "Worth it when the code survives a clear drain line, because the cause is then the vent, a sensor, or the exchanger. Ask whether the fee applies toward the repair (Angi)",
       "updated": "2026-11-19"
     },
     {
@@ -44062,7 +44062,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Warm water, towels, foam pipe insulation, and an hour of your time. This is the fix most owners need today; the reroute below is the fix that ends it",
+      "notes": "Warm water, towels, foam pipe insulation, and an hour of your time. This is the fix most owners need today; the reroute below is the fix that ends it (Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -44076,7 +44076,7 @@
       "cost": "$350–$800",
       "costLowUSD": 350,
       "costHighUSD": 800,
-      "notes": "The permanent fix. Price turns on distance to the drain and whether a neutralizer cartridge is added, which many codes require before condensate enters household plumbing",
+      "notes": "The permanent fix. Price turns on distance to the drain and whether a neutralizer cartridge is added, which many codes require before condensate enters household plumbing (ProFindr)",
       "updated": "2026-11-19"
     },
     {
@@ -44090,7 +44090,7 @@
       "cost": "$30–$80",
       "costLowUSD": 30,
       "costHighUSD": 80,
-      "notes": "Only where the heater's manual and local code allow a heat source on the line. Rinnai's manual calls for condensate lines in freezing areas to be wrapped with an approved supplemental heat source",
+      "notes": "Only where the heater's manual and local code allow a heat source on the line. Rinnai's manual calls for condensate lines in freezing areas to be wrapped with an approved supplemental heat source (Home Depot listings)",
       "updated": "2026-11-19"
     },
     {
@@ -44104,7 +44104,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "DIY kit and vinegar or descaler runs far less per year",
+      "notes": "DIY kit and vinegar or descaler runs far less per year (Angi and HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -44118,7 +44118,7 @@
       "cost": "$2,200–$3,500",
       "costLowUSD": 2200,
       "costHighUSD": 3500,
-      "notes": "Existing gas, vent and drain already suit the new unit",
+      "notes": "Existing gas, vent and drain already suit the new unit (Angi and HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -44132,7 +44132,7 @@
       "cost": "$2,500–$6,500",
       "costLowUSD": 2500,
       "costHighUSD": 6500,
-      "notes": "Panel and circuit work can cost more than the unit",
+      "notes": "Panel and circuit work can cost more than the unit (HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -44146,7 +44146,7 @@
       "cost": "$3,200–$5,600",
       "costLowUSD": 3200,
       "costHighUSD": 5600,
-      "notes": "Adds gas upsizing, new venting and condensate drain",
+      "notes": "Adds gas upsizing, new venting and condensate drain (HomeGuide)",
       "updated": "2026-11-20"
     },
     {
@@ -44314,7 +44314,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "For the scale-overheat cause; needs isolation/service valves fitted",
+      "notes": "For the scale-overheat cause; needs isolation/service valves fitted (OnOtto)",
       "updated": "2026-11-16"
     },
     {
@@ -44328,7 +44328,7 @@
       "cost": "$180–$350",
       "costLowUSD": 180,
       "costHighUSD": 350,
-      "notes": "Part plus labor; only after the screen and fixtures are proven clean",
+      "notes": "Part plus labor; only after the screen and fixtures are proven clean (Angi and HeaterScout)",
       "updated": "2026-11-16"
     },
     {
@@ -44356,7 +44356,7 @@
       "cost": "$500–$1,500",
       "costLowUSD": 500,
       "costHighUSD": 1500,
-      "notes": "Parts and labor. Often the point where full unit replacement ($2,500–$5,500 installed) enters the conversation",
+      "notes": "Parts and labor. Often the point where full unit replacement ($2,500–$4,500 installed, Angi) enters the conversation",
       "updated": "2026-11-16"
     },
     {
@@ -44370,7 +44370,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Usually includes a general inspection and error-history read",
+      "notes": "Usually includes a general inspection and error-history read (Angi)",
       "updated": "2026-11-16"
     },
     {
@@ -44398,7 +44398,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Ask whether the fee is credited toward the repair before you book. Angi lists full system diagnostics at $100–$250; HomeGuide lists minimum call-out fees of $50–$200. The gate notes in this guide are what keep it to one visit",
+      "notes": "Ask whether the fee is credited toward the repair before you book. Angi lists full system diagnostics at $100–$250; HomeGuide lists minimum call-out fees of $50–$200. The gate notes in this guide are what keep it to one visit (Angi and HomeGuide)",
       "updated": "2026-11-16"
     },
     {
@@ -44426,7 +44426,7 @@
       "cost": "$200–$700",
       "costLowUSD": 200,
       "costHighUSD": 700,
-      "notes": "Angi lists valve or pipe repair at $200–$500; Total Tankless lists a gas valve assembly at $400–$700. A gas-safety part: pro-only work",
+      "notes": "Angi lists valve or pipe repair at $200–$500; Total Tankless lists a gas valve assembly at $400–$700. A gas-safety part: pro-only work (Angi and Total Tankless)",
       "updated": "2026-11-16"
     },
     {
@@ -44440,7 +44440,7 @@
       "cost": "$200–$400",
       "costLowUSD": 200,
       "costHighUSD": 400,
-      "notes": "Total Tankless lists an igniter or flame sensor at $200–$400; Angi lists ignition or burner repair at $200–$800. The finding when you hear clicking but the burner never lights, or lights and dies",
+      "notes": "Total Tankless lists an igniter or flame sensor at $200–$400; Angi lists ignition or burner repair at $200–$800. The finding when you hear clicking but the burner never lights, or lights and dies (Total Tankless and Angi)",
       "updated": "2026-11-16"
     },
     {
