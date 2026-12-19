@@ -3,9 +3,9 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-18",
-  "guidesCovered": 658,
-  "rows": 3268,
+  "generatedAt": "2026-12-19",
+  "guidesCovered": 661,
+  "rows": 3283,
   "data": [
     {
       "guide": "Bedroom Has No Ceiling Light? Fix the Switched Outlet 4 Ways",
@@ -5998,6 +5998,76 @@
       "costHighUSD": 400,
       "notes": "Must be the same 30 PSI rating as the old valve; ask for the discharge pipe to be checked and run to within a few inches of the floor",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "boiler pilot light keeps going out",
+      "item": "Chimney flue cleaning and draft correction",
+      "cost": "$175–$400",
+      "costLowUSD": 175,
+      "costHighUSD": 400,
+      "notes": "Parts are minimal unless a cap or liner repair is needed; estimated labor covers cleaning, blockage removal, and draft checking; parts plus labor total $175–$400. Brand and model do not set this price, chimney height and access do. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "boiler pilot light keeps going out",
+      "item": "Gas control valve replaced by a technician",
+      "cost": "$400–$750",
+      "costLowUSD": 400,
+      "costHighUSD": 750,
+      "notes": "Part varies widely by valve model and is the largest share; estimated labor includes manifold pressure setting and leak testing; parts plus labor total $400–$750 or more. Applies to standing pilot boilers such as Weil-McLain EG and PEG with Honeywell or Robertshaw valves. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "boiler pilot light keeps going out",
+      "item": "Pilot cleaning and safety inspection by a technician",
+      "cost": "$125–$225",
+      "costLowUSD": 125,
+      "costHighUSD": 225,
+      "notes": "Parts $0–$15 for cleaning supplies; estimated labor makes up the rest of the visit; parts plus labor total $125–$225. Applies to standing pilot cast iron boilers such as Weil-McLain EG and PEG series, model dependent. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "boiler pilot light keeps going out",
+      "item": "Thermocouple replaced by a technician",
+      "cost": "$150–$250",
+      "costLowUSD": 150,
+      "costHighUSD": 250,
+      "notes": "Part $8–$30 for a universal thermocouple; estimated labor and service call make up most of the total; parts plus labor total $150–$250. Applies across common standing pilot boilers with Honeywell VR8200 or VR8300 style valves, model dependent. Basis: Angi 2026 boiler repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "boiler pilot light keeps going out",
+      "item": "Thermopile replaced by a technician",
+      "cost": "$200–$350",
+      "costLowUSD": 200,
+      "costHighUSD": 350,
+      "notes": "Part $35–$65 for a millivolt thermopile generator; estimated labor covers testing under load and replacement; parts plus labor total $200–$350. Applies to millivolt boilers without a 24 volt transformer, brand and model dependent. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "updated": "2026-12-18"
     },
     {
       "guide": "Boiler Relief Valve Leaking? The Valve Is the Messenger",
@@ -19730,7 +19800,7 @@
       "cost": "$25–$50 per year",
       "costLowUSD": 25,
       "costHighUSD": 50,
-      "notes": "Varies by utility and program. Xcel Energy has paid a $40 annual credit in some territories; other programs pay a monthly discount during the cooling season instead. This is what you give up when you unenroll",
+      "notes": "Varies by utility and program. Xcel Energy has paid a $40 annual credit in some territories; other programs pay a monthly discount during the cooling season instead. This is what you give up when you unenroll. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -19744,7 +19814,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Utilities install and maintain the switch free through their contractor. Some programs pay a one-time enrollment incentive, for example $50 in PG&E's SmartAC program",
+      "notes": "Utilities install and maintain the switch free through their contractor. Some programs pay a one-time enrollment incentive, for example $50 in PG&E's SmartAC program. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -19758,7 +19828,7 @@
       "cost": "$89–$199",
       "costLowUSD": 89,
       "costHighUSD": 199,
-      "notes": "The wasted-trip cost this guide helps you avoid. Techs regularly arrive to find a healthy system in the middle of a utility cycling event, and the diagnostic fee still applies",
+      "notes": "The wasted-trip cost this guide helps you avoid. Techs regularly arrive to find a healthy system in the middle of a utility cycling event, and the diagnostic fee still applies. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -19772,7 +19842,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Removal is normally done free by the utility or its contractor after you unenroll by phone or online. Ask whether removal needs an appointment and whether anyone needs to be home for yard access",
+      "notes": "Removal is normally done free by the utility or its contractor after you unenroll by phone or online. Ask whether removal needs an appointment and whether anyone needs to be home for yard access. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -19786,7 +19856,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Only relevant if your no-cooling problem turns out not to be the switch. Priced as a typical single-part outdoor-unit repair including the service call",
+      "notes": "Only relevant if your no-cooling problem turns out not to be the switch. Priced as a typical single-part outdoor-unit repair including the service call; the underlying HomeGuide and Angi figures for this part are not printed in this guide, so treat the band as unverified against a named source figure. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -19800,7 +19870,7 @@
       "cost": "$5–$10",
       "costLowUSD": 5,
       "costHighUSD": 10,
-      "notes": "One of the most common fixes in this guide. Buy the pack; if the first replacement blows, the rest are diagnostic evidence, not spares to burn through",
+      "notes": "One of the most common fixes in this guide. Buy the pack; if the first replacement blows, the rest are diagnostic evidence, not spares to burn through. (Source: Home Depot and National Hardware Group retail listings.)",
       "updated": "2026-11-19"
     },
     {
@@ -19814,7 +19884,7 @@
       "cost": "$120–$250",
       "costLowUSD": 120,
       "costHighUSD": 250,
-      "notes": "Clearing the clog is the cheap half. A failed float switch itself is a small part; the price is the visit and the drain work around it",
+      "notes": "Clearing the clog is the cheap half. A failed float switch itself is a small part; the price is the visit and the drain work around it. (Source: published contractor pricing for condensate work; the float switch pricing in the sources runs higher, so treat the low end as drain clearing only.)",
       "updated": "2026-11-19"
     },
     {
@@ -19828,7 +19898,7 @@
       "cost": "$300–$700",
       "costLowUSD": 300,
       "costHighUSD": 700,
-      "notes": "Boards for common furnaces sit mid-range; variable-speed and communicating systems go higher. On a furnace past 15 years, ask whether the board money belongs toward replacement instead",
+      "notes": "Boards for common furnaces sit mid-range; variable-speed and communicating systems go higher. On a furnace past 15 years, ask whether the board money belongs toward replacement instead. (Source: Angi's furnace repair cost guide and published contractor pricing for control boards.)",
       "updated": "2026-11-19"
     },
     {
@@ -19842,7 +19912,7 @@
       "cost": "$75–$150",
       "costLowUSD": 75,
       "costHighUSD": 150,
-      "notes": "What it costs to have the chain traced with a meter. Many companies credit the fee toward the repair if you approve the work on the same visit",
+      "notes": "What it costs to have the chain traced with a meter. Many companies credit the fee toward the repair if you approve the work on the same visit. (Source: published contractor pricing for diagnostics, per the methodology note.)",
       "updated": "2026-11-19"
     },
     {
@@ -19856,7 +19926,7 @@
       "cost": "$100–$350",
       "costLowUSD": 100,
       "costHighUSD": 350,
-      "notes": "The part itself runs $20–$50. You are paying for the diagnosis that proves it, and for wiring the new one in without cooking the board",
+      "notes": "The part itself runs $20–$50. You are paying for the diagnosis that proves it, and for wiring the new one in without cooking the board. (Source: Angi lists $100 to $175 fitted and other contractor guides $150 to $350, per the methodology note.)",
       "updated": "2026-11-19"
     },
     {
@@ -19870,7 +19940,7 @@
       "cost": "$25–$50",
       "costLowUSD": 25,
       "costHighUSD": 50,
-      "notes": "Often included in the box; fixes power-stealing reboots and dropped calls",
+      "notes": "Often included in the box; fixes power-stealing reboots and dropped calls. (Source: Nest Power Connector, ecobee Power Extender Kit, Honeywell adapter, and Venstar Add-A-Wire retail prices.)",
       "updated": "2026-11-19"
     },
     {
@@ -19884,7 +19954,7 @@
       "cost": "$60–$250",
       "costLowUSD": 60,
       "costHighUSD": 250,
-      "notes": "The cost of skipping the pre-buy check; keep the receipt and the box",
+      "notes": "The cost of skipping the pre-buy check; keep the receipt and the box. (Source: programmable and mainstream smart thermostat retail bands in the methodology caveat.)",
       "updated": "2026-11-19"
     },
     {
@@ -19898,7 +19968,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Depends on access; cheap in an open basement, dear through finished walls",
+      "notes": "Depends on access; cheap in an open basement, dear through finished walls. (Source: the Fixr new-wiring band.)",
       "updated": "2026-11-19"
     },
     {
@@ -19912,7 +19982,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Tech wires, configures stages and lockouts, and verifies both modes",
+      "notes": "Tech wires, configures stages and lockouts, and verifies both modes. (Source: Angi 2026 professional thermostat installation range and flat installation fee.)",
       "updated": "2026-11-19"
     },
     {
@@ -19926,7 +19996,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "The most common outcome; an hour of menu work, no parts",
+      "notes": "The most common outcome; an hour of menu work, no parts. (No parts; the visit figure is unverified.)",
       "updated": "2026-11-19"
     },
     {
@@ -19936,11 +20006,11 @@
       "categoryName": "Heating & Cooling",
       "subcategory": "furnace",
       "keyword": "thermostat not reaching set temperature",
-      "item": "Flame sensor or ignitor replacement",
+      "item": "Flame sensor or igniter replacement",
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The classic runs-then-quits repair; the parts are cheap and most of the bill is labor",
+      "notes": "The classic runs-then-quits repair; the parts are cheap and most of the bill is labor. (Source: Angi's 2026 furnace repair by-part table.)",
       "updated": "2026-11-19"
     },
     {
@@ -19954,7 +20024,7 @@
       "cost": "$200–$800",
       "costLowUSD": 200,
       "costHighUSD": 800,
-      "notes": "Runs from a failed relay or sequencer up to a control board; get the failed part named in writing",
+      "notes": "Runs from a failed relay or sequencer up to a control board; get the failed part named in writing. (Source: HVAC contractor heat-strip pricing, per the methodology note.)",
       "updated": "2026-11-19"
     },
     {
@@ -19968,7 +20038,7 @@
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Usually credited toward the repair if you go ahead; cold-snap and after-hours calls run higher",
+      "notes": "Usually credited toward the repair if you go ahead; cold-snap and after-hours calls run higher. (Source: HomeGuide's service-call figures.)",
       "updated": "2026-11-19"
     },
     {
@@ -19982,7 +20052,7 @@
       "cost": "$185–$600",
       "costLowUSD": 185,
       "costHighUSD": 600,
-      "notes": "Smart models sit at the high end; the price should include correct setup for your system type and staging",
+      "notes": "Smart models sit at the high end; the price should include correct setup for your system type and staging. (Source: Fixr's thermostat installation guide.)",
       "updated": "2026-11-19"
     },
     {
@@ -19996,7 +20066,7 @@
       "cost": "$5–$15",
       "costLowUSD": 5,
       "costHighUSD": 15,
-      "notes": "The tape test costs nothing if you already own a thermometer you trust; putty is a few dollars and never hardens",
+      "notes": "The tape test costs nothing if you already own a thermometer you trust; putty is a few dollars and never hardens. (Retail putty pricing; unverified as a sourced row.)",
       "updated": "2026-11-19"
     },
     {
@@ -20010,7 +20080,7 @@
       "cost": "$25–$250",
       "costLowUSD": 25,
       "costHighUSD": 250,
-      "notes": "Basic programmable models at the low end, smart models at the high end; your time is the rest of the bill",
+      "notes": "Basic programmable models at the low end, smart models at the high end; your time is the rest of the bill. (Source: Angi's thermostat installation guide and Fixr's thermostat installation pricing for the model bands.)",
       "updated": "2026-11-19"
     },
     {
@@ -20024,7 +20094,7 @@
       "cost": "$40–$100",
       "costLowUSD": 40,
       "costHighUSD": 100,
-      "notes": "One sensor; ecobee sensors are often sold in two-packs. Fixes a bad location without moving any wires",
+      "notes": "One sensor; ecobee sensors are often sold in two-packs. Fixes a bad location without moving any wires. (Source: retailer listings for Nest and ecobee room sensors.)",
       "updated": "2026-11-19"
     },
     {
@@ -20038,7 +20108,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Short move on the same wall at the low end; a new wire run through finished walls pushes it up",
+      "notes": "Short move on the same wall at the low end; a new wire run through finished walls pushes it up. (Source: Angi's thermostat installation guide and Fixr's thermostat installation pricing.)",
       "updated": "2026-11-19"
     },
     {
@@ -20052,7 +20122,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Should include correct installer setup for your system type, staging, and sensor placement advice",
+      "notes": "Should include correct installer setup for your system type, staging, and sensor placement advice. (Source: Angi's thermostat installation guide and Fixr's thermostat installation pricing.)",
       "updated": "2026-11-19"
     },
     {
@@ -20066,7 +20136,7 @@
       "cost": "$300–$800",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "Per return, fitted; helps closed-door upstairs rooms that have supply air but no way for air to get back to the furnace",
+      "notes": "Per return, fitted; helps closed-door upstairs rooms that have supply air but no way for air to get back to the furnace. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20077,10 +20147,10 @@
       "subcategory": "furnace",
       "keyword": "upstairs hotter than downstairs winter",
       "item": "Balancing by hand, dampers and registers, DIY",
-      "cost": "$0",
+      "cost": "$0–$30",
       "costLowUSD": 0,
-      "costHighUSD": 0,
-      "notes": "A thermometer or two, painter's tape and a marker for damper positions, and 24 hours between each adjustment to let the house settle",
+      "costHighUSD": 30,
+      "notes": "Free if you own the basics; up to about $30 if you must buy a thermometer or two, painter's tape and a marker for damper positions. Allow 24 hours between each adjustment to let the house settle. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20094,7 +20164,7 @@
       "cost": "$600–$1,200",
       "costLowUSD": 600,
       "costHighUSD": 1200,
-      "notes": "Mastic and metal tape on accessible joints in basement, attic or crawlspace; aerosol whole-system sealing costs more but reaches hidden leaks",
+      "notes": "Mastic and metal tape on accessible joints in basement, attic or crawlspace; aerosol whole-system sealing costs more but reaches hidden leaks. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20108,7 +20178,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Airflow readings at registers, damper adjustment, and a static-pressure check; ask for the readings and final damper positions in writing",
+      "notes": "Airflow readings at registers, damper adjustment, and a static-pressure check; ask for the readings and final damper positions in writing. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20122,7 +20192,7 @@
       "cost": "$1,500–$4,000",
       "costLowUSD": 1500,
       "costHighUSD": 4000,
-      "notes": "Motorized dampers, zone panel, second thermostat and bypass or dump strategy where needed; larger or three-zone systems run higher",
+      "notes": "Motorized dampers, zone panel, second thermostat and bypass or dump strategy where needed; larger or three-zone systems run higher. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20136,7 +20206,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Burner and ODS pilot cleaned, logs reset to the diagram, flame and shutdown checked. The visit that prevents most odor complaints",
+      "notes": "Burner and ODS pilot cleaned, logs reset to the diagram, flame and shutdown checked. The visit that prevents most odor complaints. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20150,7 +20220,7 @@
       "cost": "$150–$600",
       "costLowUSD": 150,
       "costHighUSD": 600,
-      "notes": "The usual fix when a valve seeps with the fireplace off. Includes leak testing every joint that was opened",
+      "notes": "The usual fix when a valve seeps with the fireplace off. Includes leak testing every joint that was opened. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20164,7 +20234,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Utility leak response to make the house safe is often free; a licensed fitter's follow-up leak search, pressure test and written finding is the paid part. Ask which you are booking",
+      "notes": "Utility leak response to make the house safe is often free; a licensed fitter's follow-up leak search, pressure test and written finding is the paid part. Ask which you are booking. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20178,7 +20248,7 @@
       "cost": "$225–$350",
       "costLowUSD": 225,
       "costHighUSD": 350,
-      "notes": "Part plus labor and a full test burn. Dusty pilots can often be cleaned instead; a pilot that will not hold after cleaning is the replacement case",
+      "notes": "Part plus labor and a full test burn. Dusty pilots can often be cleaned instead; a pilot that will not hold after cleaning is the replacement case. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20192,7 +20262,7 @@
       "cost": "$300–$700",
       "costLowUSD": 300,
       "costHighUSD": 700,
-      "notes": "Logs are model specific and sold as a matched set. A cracked fiber log is not patched and not swapped for a similar looking log from another set",
+      "notes": "Logs are model specific and sold as a matched set. A cracked fiber log is not patched and not swapped for a similar looking log from another set. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20206,7 +20276,7 @@
       "cost": "$900–$1,800",
       "costLowUSD": 900,
       "costHighUSD": 1800,
-      "notes": "Furnace to outside termination, typical residential length; the comparison number when several joints have failed on one old run",
+      "notes": "Furnace to outside termination, typical residential length; the comparison number when several joints have failed on one old run. Source: PickHVAC.",
       "updated": "2026-11-19"
     },
     {
@@ -20220,7 +20290,7 @@
       "cost": "$125–$225",
       "costLowUSD": 125,
       "costHighUSD": 225,
-      "notes": "Should end with the leaking joint named, a slope check of the whole run, and a written repair price; ask when you book",
+      "notes": "Should end with the leaking joint named, a slope check of the whole run, and a written repair price; ask when you book. Source: Angi and HomeGuide.",
       "updated": "2026-11-19"
     },
     {
@@ -20234,7 +20304,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "One accessible elbow or coupling, new fitting and pipe stub included; hidden in-wall joints cost more because of opening and patching",
+      "notes": "One accessible elbow or coupling, new fitting and pipe stub included; hidden in-wall joints cost more because of opening and patching. Assumption: parts and labor for one accessible joint, against wider flue replacement bands of $400 to $800 and $500 to $1,100 cited in the methodology. Source: PickHVAC and HomeGuide.",
       "updated": "2026-11-19"
     },
     {
@@ -20248,7 +20318,7 @@
       "cost": "$20–$45",
       "costLowUSD": 20,
       "costHighUSD": 45,
-      "notes": "What the materials cost for one joint; the small number is exactly why guessing with tape first makes no sense",
+      "notes": "What the materials cost for one joint; the small number is exactly why guessing with tape first makes no sense. Source: 2026 retail listings named in the methodology.",
       "updated": "2026-11-19"
     },
     {
@@ -20262,7 +20332,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "New hangers, corrected quarter-inch-per-foot slope, and any joints the sag stressed, opened and rebuilt",
+      "notes": "New hangers, corrected quarter-inch-per-foot slope, and any joints the sag stressed, opened and rebuilt. Assumption: parts and labor for re-pitching one run, against wider flue replacement bands of $400 to $800 and $500 to $1,100 cited in the methodology. Source: PickHVAC.",
       "updated": "2026-11-19"
     },
     {
@@ -23374,6 +23444,146 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Freezer Cold but Fridge Warm? Restore Cooling Fast",
+      "guideUrl": "/homeowner-basics/getting-started/refrigerator-not-cooling-but-freezer-works/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "refrigerator not cooling but freezer works",
+      "item": "Control board replaced by a technician",
+      "cost": "$200–$500",
+      "costLowUSD": 200,
+      "costHighUSD": 500,
+      "notes": "Board part is the larger share and varies by model; estimated labor $50–$150 per hour; parts plus labor total $200–$500. Brand and model vary, with premium boards at the high end. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Freezer Cold but Fridge Warm? Restore Cooling Fast",
+      "guideUrl": "/homeowner-basics/getting-started/refrigerator-not-cooling-but-freezer-works/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "refrigerator not cooling but freezer works",
+      "item": "Defrost heater replaced by a technician",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Heater part varies by model and sits inside the total; estimated labor $50–$150 per hour; parts plus labor total $100–$250. Brand and model vary, and a failed sensor or drain may add work. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Freezer Cold but Fridge Warm? Restore Cooling Fast",
+      "guideUrl": "/homeowner-basics/getting-started/refrigerator-not-cooling-but-freezer-works/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "refrigerator not cooling but freezer works",
+      "item": "Door gasket replaced by a technician",
+      "cost": "$75–$200",
+      "costLowUSD": 75,
+      "costHighUSD": 200,
+      "notes": "Gasket part varies by door size and model; estimated labor $50–$150 per hour where fitting is charged by time; parts plus labor total $75–$200. Brand and model vary. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Freezer Cold but Fridge Warm? Restore Cooling Fast",
+      "guideUrl": "/homeowner-basics/getting-started/refrigerator-not-cooling-but-freezer-works/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "refrigerator not cooling but freezer works",
+      "item": "Evaporator fan motor replaced by a technician",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Parts portion varies by brand and model and sits inside the total; estimated labor $50–$150 per hour; parts plus labor total $100–$250. Applies across common Whirlpool, GE, Samsung, LG and Frigidaire models, model dependent. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Freezer Cold but Fridge Warm? Restore Cooling Fast",
+      "guideUrl": "/homeowner-basics/getting-started/refrigerator-not-cooling-but-freezer-works/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "refrigerator not cooling but freezer works",
+      "item": "Thermostat or thermistor replaced by a technician",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Sensor or thermostat part varies by model and sits inside the total; estimated labor $50–$150 per hour; parts plus labor total $100–$250. Brand and model vary. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "refrigerator leaking water inside",
+      "item": "Defrost drain cleared and flow tested by a technician",
+      "cost": "$150–$260",
+      "costLowUSD": 150,
+      "costHighUSD": 260,
+      "notes": "Parts usually $0 to $30 for a drain tube or duckbill piece; estimated labor $40 to $120 per hour plus diagnostic time within the total; parts plus labor total $150 to $260. Applies across Samsung, LG, GE, Whirlpool and Frigidaire models, access dependent. Basis: Angi 2026 refrigerator repair cost data and published drain cleaning ranges, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "refrigerator leaking water inside",
+      "item": "Defrost heater replaced by a technician",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Heater part varies by model and sits inside the installed total; estimated labor $40 to $120 per hour; parts plus labor total $100 to $250 when the heater alone failed. Sensor or control faults beside it change the bill. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "refrigerator leaking water inside",
+      "item": "Door gasket replaced by a technician",
+      "cost": "$75–$200",
+      "costLowUSD": 75,
+      "costHighUSD": 200,
+      "notes": "Gasket part about $30 to $50 for many models; estimated labor $40 to $120 per hour within the total; parts plus labor total $75 to $200. Brand and model set the exact gasket shape and price. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "refrigerator leaking water inside",
+      "item": "Ice maker repair by a technician",
+      "cost": "$100–$300",
+      "costLowUSD": 100,
+      "costHighUSD": 300,
+      "notes": "Parts vary from a fill tube to a module by brand and model; estimated labor $40 to $120 per hour within the total; parts plus labor total $100 to $300. A full ice maker assembly can cost more. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
+      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "refrigerator leaking water inside",
+      "item": "Water inlet valve replaced by a technician",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Valve part varies by brand and model and sits inside the installed total; estimated labor $40 to $120 per hour; parts plus labor total $100 to $250 for common models. French door and built-in access can raise the quote. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
+      "updated": "2026-12-18"
+    },
+    {
       "guide": "Front Door Sticks in Winter? Read the Rub Marks First",
       "guideUrl": "/homeowner-basics/walls-and-trim/front-door-sticks-in-winter/",
       "category": "homeowner-basics",
@@ -26114,7 +26324,7 @@
       "cost": "$120-$500",
       "costLowUSD": 120,
       "costHighUSD": 500,
-      "notes": "Parts plus labor total. Basis: Angi washing machine repair costs, checked December 2026. A second source, Axis, puts the gasket part at $70-$150 and labor at $150-$200 for a $220-$350 total, inside the Angi range.",
+      "notes": "Parts plus labor total. Basis: Angi washing machine repair costs, checked December 2026. A second source, Axis, puts the gasket part at $70-$150 and labor at $150-$200 for a $220-$350 total, inside the Angi range. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-12-04"
     },
     {
@@ -26128,7 +26338,7 @@
       "cost": "$150-$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Parts plus labor total if filter cleaning reveals a failed pump rather than a simple clog. Cleaning an accessible filter yourself is $0 labor apart from your own time. Basis: Angi washing machine repair costs, checked December 2026.",
+      "notes": "Parts plus labor total if filter cleaning reveals a failed pump rather than a simple clog. Cleaning an accessible filter yourself is $0 labor apart from your own time. Basis: Angi washing machine repair costs, checked December 2026. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-12-04"
     },
     {
@@ -26142,7 +26352,7 @@
       "cost": "$65-$125",
       "costLowUSD": 65,
       "costHighUSD": 125,
-      "notes": "Labor for the visit and diagnosis, with parts extra unless the written quote says otherwise. Basis: Yelp washing machine repair cost guidance, checked December 2026. Ask whether the fee applies to the repair before booking.",
+      "notes": "Labor for the visit and diagnosis, with parts extra unless the written quote says otherwise. Basis: Yelp washing machine repair cost guidance, checked December 2026. Ask whether the fee applies to the repair before booking. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-12-04"
     },
     {
@@ -26156,7 +26366,7 @@
       "cost": "$22.99",
       "costLowUSD": 22.99,
       "costHighUSD": 22.99,
-      "notes": "Parts only, labor $0 for running the clean cycle yourself, so the total is the pack price. That works out to about $1.92 per tablet. Basis: Whirlpool affresh 12-count listing, checked December 2026.",
+      "notes": "Parts only, labor $0 for running the clean cycle yourself, so the total is the pack price. That works out to about $1.92 per tablet. Basis: Whirlpool affresh 12-count listing, checked December 2026. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-12-04"
     },
     {
@@ -31182,7 +31392,7 @@
       "cost": "$4–$7 per sq ft",
       "costLowUSD": 4,
       "costHighUSD": 7,
-      "notes": "The benchmark roof; expect to buy it twice inside a 50-year window, plus a second tear-off bill",
+      "notes": "The benchmark roof; expect to buy it twice inside a 50-year window, plus a second tear-off bill Source: Angi 2026 architectural shingle guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31196,7 +31406,7 @@
       "cost": "$9–$20 per sq ft",
       "costLowUSD": 9,
       "costHighUSD": 20,
-      "notes": "Only after the frame passes a weight check; tile outlives its underlayment, which needs renewal mid-life",
+      "notes": "Only after the frame passes a weight check; tile outlives its underlayment, which needs renewal mid-life Source: Angi roof tile guide and MortarMath tile figures.",
       "updated": "2026-11-20"
     },
     {
@@ -31210,7 +31420,7 @@
       "cost": "$15–$30 per sq ft",
       "costLowUSD": 15,
       "costHighUSD": 30,
-      "notes": "The most expensive roof to buy and one of the cheapest per year; needs a slate-experienced crew, not a general roofer",
+      "notes": "The most expensive roof to buy and one of the cheapest per year; needs a slate-experienced crew, not a general roofer Source: Angi roof tile guide slate figures.",
       "updated": "2026-11-20"
     },
     {
@@ -31224,7 +31434,7 @@
       "cost": "$10–$16 per sq ft",
       "costLowUSD": 10,
       "costHighUSD": 16,
-      "notes": "Hidden clips, no exposed screws; price moves with gauge, panel width and roof complexity",
+      "notes": "Hidden clips, no exposed screws; price moves with gauge, panel width and roof complexity Source: Angi standing seam metal guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31238,7 +31448,7 @@
       "cost": "$300–$800",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "The gate fee before tile or slate on any house not originally built for a heavy roof",
+      "notes": "The gate fee before tile or slate on any house not originally built for a heavy roof Source: HomeGuide structural engineer pricing.",
       "updated": "2026-11-20"
     },
     {
@@ -31252,7 +31462,7 @@
       "cost": "$1,200–$2,500",
       "costLowUSD": 1200,
       "costHighUSD": 2500,
-      "notes": "Hand digging in open lawn sits low; runs under patios, driveways or deep lines sit high. DIY materials alone run $150–$350",
+      "notes": "Hand digging in open lawn sits low; runs under patios, driveways or deep lines sit high. DIY materials alone run $150–$350, a retailer-listing estimate with no named retailer source in Sources, so treat it as unverified. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31266,7 +31476,7 @@
       "cost": "$25–$60",
       "costLowUSD": 25,
       "costHighUSD": 60,
-      "notes": "One-time tool cost. Clears loose leaf and silt plugs near either end; useless on roots or a crushed section",
+      "notes": "One-time tool cost from current retailer listings; no named retailer source is listed in Sources, so treat the band as unverified. Clears loose leaf and silt plugs near either end; useless on roots or a crushed section. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31277,10 +31487,10 @@
       "subcategory": "gutters",
       "keyword": "underground downspout clogged",
       "item": "Pressure-washer jetter attachment (buy) or drain machine rental",
-      "cost": "$80–$180 buy; $50–$80 per day rental",
+      "cost": "$80–$180 buy; $30–$80 per day rental",
       "costLowUSD": 80,
       "costHighUSD": 180,
-      "notes": "Jetter hose in 25, 50 and 100 ft lengths. Rental augers run larger cable but can chew soft corrugated pipe if forced",
+      "notes": "Jetter hose in 25, 50 and 100 ft lengths. Rental augers run larger cable but can chew soft corrugated pipe if forced. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31294,7 +31504,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "Price moves with length and access. Should include a recording or marked locations and depths for any defect found",
+      "notes": "Price moves with length and access. Should include a recording or marked locations and depths for any defect found. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31308,7 +31518,7 @@
       "cost": "$350–$600",
       "costLowUSD": 350,
       "costHighUSD": 600,
-      "notes": "Per line, typical residential range. Only worth paying after a camera confirms the pipe is intact and the plug is clearable",
+      "notes": "Per line, typical residential range. Only worth paying after a camera confirms the pipe is intact and the plug is clearable. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -31322,7 +31532,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "For the fan that currently dumps into the attic or a soffit. Fixes the bare patch over the bathroom and the attic frost that usually comes with it",
+      "notes": "For the fan that currently dumps into the attic or a soffit. Fixes the bare patch over the bathroom and the attic frost that usually comes with it. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31336,7 +31546,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Material for a typical attic plus a free or cheap blower rental with purchase. A weekend for two people, and seal the ceiling first or you are insulating a leak",
+      "notes": "Material for a typical attic plus a free or cheap blower rental with purchase, scaled from the HomeGuide DIY materials figure in the methodology caveat; no named retailer source is listed, so treat the total as an unverified retailer estimate. A weekend for two people, and seal the ceiling first or you are insulating a leak. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31350,7 +31560,7 @@
       "cost": "$1,500–$3,500",
       "costLowUSD": 1500,
       "costHighUSD": 3500,
-      "notes": "Priced per square foot of attic; ask whether air sealing of the main bypasses is included or billed separately, because the two jobs belong together",
+      "notes": "Priced per square foot of attic; ask whether air sealing of the main bypasses is included or billed separately, because the two jobs belong together. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31364,7 +31574,7 @@
       "cost": "$40–$150",
       "costLowUSD": 40,
       "costHighUSD": 150,
-      "notes": "Covers the typical bypass kit for one attic: top plates, plumbing and wiring holes, the hatch, and one bath fan duct. The cheapest heat you will ever buy back",
+      "notes": "Covers the typical bypass kit for one attic: top plates, plumbing and wiring holes, the hatch, and one bath fan duct. The cheapest heat you will ever buy back. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31378,7 +31588,7 @@
       "cost": "$300–$500",
       "costLowUSD": 300,
       "costHighUSD": 500,
-      "notes": "The auditor depressurizes the house and walks the attic with a thermal camera, turning your snow pattern into a measured leak list. Many utilities subsidize this down to $100 or less",
+      "notes": "The auditor depressurizes the house and walks the attic with a thermal camera, turning your snow pattern into a measured leak list. Many utilities subsidize this down to $100 or less; check your own utility, because that subsidy figure is unverified for any specific service area. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31392,7 +31602,7 @@
       "cost": "$200–$600",
       "costLowUSD": 200,
       "costHighUSD": 600,
-      "notes": "The storms that fill the pit are the storms that cut the power; a pump without backup is a fair-weather system. This is the backup unit; the battery ($100–$400) is usually separate, and a professionally installed system runs $600–$2,000+",
+      "notes": "The storms that fill the pit are the storms that cut the power; a pump without backup is a fair-weather system. This is the backup unit; the battery ($100–$400) is usually separate, and a professionally installed system runs $600–$2,000+. Source: HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -31406,7 +31616,7 @@
       "cost": "$50–$600",
       "costLowUSD": 50,
       "costHighUSD": 600,
-      "notes": "Always first: a surprising share of 'groundwater' problems are roof water dumped at the foundation. Extensions run $5–$25 each, and spot grading corrections are mostly your labor and soil; full professional regrading runs $500–$3,000 and up",
+      "notes": "Always first: a surprising share of 'groundwater' problems are roof water dumped at the foundation. Extensions run $5–$25 each, and spot grading corrections are mostly your labor and soil; full professional regrading runs $500–$3,000 and up. Source: unverified for grading and gutter work, with no grading or gutter source in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -31420,7 +31630,7 @@
       "cost": "$10,000–$18,000+",
       "costLowUSD": 10000,
       "costHighUSD": 18000,
-      "notes": "Stops water at the wall from outside; rarely the first answer for floor-only water",
+      "notes": "Stops water at the wall from outside; rarely the first answer for floor-only water. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -31434,7 +31644,7 @@
       "cost": "$4,000–$17,000",
       "costLowUSD": 4000,
       "costHighUSD": 17000,
-      "notes": "Roughly $40–$120 per linear foot; the standard durable answer for floor and cove-joint water",
+      "notes": "Roughly $40–$120 per linear foot; the standard durable answer for floor and cove-joint water. Source: HomeGuide and Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -31448,7 +31658,7 @@
       "cost": "$600–$2,500",
       "costLowUSD": 600,
       "costHighUSD": 2500,
-      "notes": "If a pit exists, a quality replacement pump alone is $150–$500 in parts",
+      "notes": "If a pit exists, a quality replacement pump alone is $150–$500 in parts. Source: HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -31532,7 +31742,7 @@
       "cost": "$300–$800",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "New duct run, a proper roof or wall cap, and sealing the old opening. Price climbs with attic access and duct length",
+      "notes": "New duct run, a proper roof or wall cap, and sealing the old opening. Price climbs with attic access and duct length. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -31542,11 +31752,11 @@
       "categoryName": "Roof & Drainage",
       "subcategory": "roof",
       "keyword": "water dripping from soffit",
-      "item": "Eaves felt renewed with support trays (professional, per run)",
+      "item": "Eave underlayment renewed with support trays (professional, per run)",
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "First row of shingles or tiles lifted, perished felt cut back, rigid trays fitted so the new edge cannot sag and pond again",
+      "notes": "First row of shingles lifted, deteriorated underlayment cut back, rigid trays fitted so the new edge cannot sag and pond again. Source: unverified for US pricing, with no US source in this guide for this row.",
       "updated": "2026-11-20"
     },
     {
@@ -31560,7 +31770,7 @@
       "cost": "$18–$35",
       "costLowUSD": 18,
       "costHighUSD": 35,
-      "notes": "Cutting out the damaged section, splicing sound wood, new panel and paint. Rafter-tail repair is quoted separately once opened up",
+      "notes": "Cutting out the damaged section, splicing sound wood, new panel and paint. Rafter-tail repair is quoted separately once opened up. Source: Angi.",
       "updated": "2026-11-20"
     },
     {
@@ -31574,7 +31784,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Parts are cheap; you are paying for ladder time along one eave. DIY materials for the same run run $25–$75",
+      "notes": "Parts are cheap; you are paying for ladder time along one eave. DIY materials for the same run run $25–$75. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -31588,7 +31798,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Whole-house typical visit; two-story access and heavy debris move it up. Worth it only if debris is actually your cause",
+      "notes": "Whole-house typical visit; two-story access and heavy debris move it up. Worth it only if debris is actually your cause. Source: Angi.",
       "updated": "2026-11-20"
     },
     {
@@ -31672,7 +31882,7 @@
       "cost": "$12–$25 per linear foot of ridge, plus patching the turbine hole",
       "costLowUSD": 12,
       "costHighUSD": 25,
-      "notes": "Sensible mainly when a re-roof or a longer ridge run is already planned. Never mix ridge and turbine exhaust over the same attic without a roofer's plan",
+      "notes": "Sensible mainly when a re-roof or a longer ridge run is already planned. Never mix ridge and turbine exhaust over the same attic without a roofer's plan Unverified: no named source in methodology for this row.",
       "updated": "2026-11-20"
     },
     {
@@ -31686,7 +31896,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "One can of silicone or white lithium spray and a rag. The cheapest fix, and the right first step if the head still spins freely and true",
+      "notes": "One can of silicone or white lithium spray and a rag. The cheapest fix, and the right first step if the head still spins freely and true Unverified: no named source in methodology for this row.",
       "updated": "2026-11-20"
     },
     {
@@ -31700,7 +31910,7 @@
       "cost": "$50–$120 part · $200–$375 installed",
       "costLowUSD": 50,
       "costHighUSD": 120,
-      "notes": "Works when the base and flashing are sound and the throat size matches. The common 12-inch size sits at the low end; 14-inch and color-matched heads cost more",
+      "notes": "Works when the base and flashing are sound and the throat size matches. The common 12-inch size sits at the low end; 14-inch and color-matched heads cost more Source: Home Depot turbine head listings.",
       "updated": "2026-11-20"
     },
     {
@@ -31714,7 +31924,7 @@
       "cost": "$125–$250",
       "costLowUSD": 125,
       "costHighUSD": 250,
-      "notes": "Mostly ladder and roof-access labor. Ask whether the visit includes removing the head and doing the top bearing, not just spraying from below",
+      "notes": "Mostly ladder and roof-access labor. Ask whether the visit includes removing the head and doing the top bearing, not just spraying from below Source: Angi handyman pricing.",
       "updated": "2026-11-20"
     },
     {
@@ -31728,7 +31938,7 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "Includes head, adjustable base and flashing work. Price climbs with roof height, pitch, and whether old flashing and sealant need careful removal",
+      "notes": "Includes head, adjustable base and flashing work. Price climbs with roof height, pitch, and whether old flashing and sealant need careful removal Source: HomeGuide roof vent cost guide.",
       "updated": "2026-11-20"
     },
     {
@@ -39932,7 +40142,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Full-size sewer machine run to the street or tank; snaking and augering only, not jetting. HomeGuide puts main-line snaking at $200–$500 and Angi puts a simple main-line cleaning at $200–$300. Price rises with distance, root mass, and after-hours calls",
+      "notes": "Full-size sewer machine run to the street or tank; snaking and augering only, not jetting. HomeGuide puts main-line snaking at $200–$500 and Angi puts a simple main-line cleaning at $200–$300. Price rises with distance, root mass, and after-hours calls. (Source: HomeGuide's drain cleaning cost guide and Angi's 2026 drain cleaning data.)",
       "updated": "2026-11-20"
     },
     {
@@ -39946,7 +40156,7 @@
       "cost": "$450–$750",
       "costLowUSD": 450,
       "costHighUSD": 750,
-      "notes": "Adds the pull, a new wax ring, and the reset to the clearing; a pull and reset alone runs $150–$300. Legitimate only when no usable cleanout exists",
+      "notes": "Adds the pull, a new wax ring, and the reset to the clearing; a pull and reset alone runs $150–$300. Legitimate only when no usable cleanout exists. (The pull and reset figure is unverified; the clearing portion follows HomeGuide and Angi.)",
       "updated": "2026-11-20"
     },
     {
@@ -39960,7 +40170,7 @@
       "cost": "$297–$578",
       "costLowUSD": 297,
       "costHighUSD": 578,
-      "notes": "The fix when the test points at a full tank rather than a clog; varies with tank size and digging to reach lids. Angi's 2026 pumping figures, updated October 2026, put most homeowners at $297–$578, average $428",
+      "notes": "The fix when the test points at a full tank rather than a clog; varies with tank size and digging to reach lids. Angi's 2026 pumping figures, updated October 2026, put most homeowners at $297–$578, average $428. (Source: Angi's septic tank pumping figures, updated October 2026.)",
       "updated": "2026-11-20"
     },
     {
@@ -39974,7 +40184,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "Worth it the second time a line backs up; ask for the video file plus a marked location and depth. HomeGuide puts a camera-only inspection at $125–$500",
+      "notes": "Worth it the second time a line backs up; ask for the video file plus a marked location and depth. HomeGuide puts a camera-only inspection at $125–$500. (Source: HomeGuide's drain cleaning cost guide camera-only inspection band.)",
       "updated": "2026-11-20"
     },
     {
@@ -39988,7 +40198,7 @@
       "cost": "$75–$125",
       "costLowUSD": 75,
       "costHighUSD": 125,
-      "notes": "3/8-inch cable machine from a rental yard, plus gloves and a drop cloth; a hand-crank snake does not count. Home Depot's electric drain cleaners rent $71–$81 a day",
+      "notes": "3/8-inch cable machine from a rental yard, plus gloves and a drop cloth; a hand-crank snake does not count. Home Depot's electric drain cleaners rent $71–$81 a day. (Source: Home Depot electric drain cleaner rental rates.)",
       "updated": "2026-11-20"
     },
     {
@@ -40002,7 +40212,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "The valve itself is a $20–$60 part. Most of the bill is access and labor, and the valve must stay accessible after the job, not buried in a sealed wall",
+      "notes": "The valve itself is a $20–$60 part. Most of the bill is access and labor, and the valve must stay accessible after the job, not buried in a sealed wall. (Source: PlumbingSupply.com retail prices for the valve; access and labor unverified.)",
       "updated": "2026-11-20"
     },
     {
@@ -40016,7 +40226,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Priced as a roof trip plus rodding or flushing the vent from the top. Steep or two-story roofs sit at the top of the range",
+      "notes": "Priced as a roof trip plus rodding or flushing the vent from the top. Steep or two-story roofs sit at the top of the range. (Source: local plumber vent-clearing guides and Angi's venting figures.)",
       "updated": "2026-11-20"
     },
     {
@@ -40030,7 +40240,7 @@
       "cost": "$800–$2,500",
       "costLowUSD": 800,
       "costHighUSD": 2500,
-      "notes": "The fix when the vent was undersized, shared wrongly or never connected. Opening and patching a wall or ceiling drives the price more than the pipe does",
+      "notes": "The fix when the vent was undersized, shared wrongly or never connected. Opening and patching a wall or ceiling drives the price more than the pipe does. (Source: Angi's venting figures; wall opening and patching scope unverified.)",
       "updated": "2026-11-20"
     },
     {
@@ -40044,7 +40254,7 @@
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Often credited toward the repair with the same company. Arrive with your pencil-mark notes and say which fixtures gurgle",
+      "notes": "Often credited toward the repair with the same company. Arrive with your pencil-mark notes and say which fixtures gurgle. (Source: HomeAdvisor and HomeGuide service-call guides.)",
       "updated": "2026-11-20"
     },
     {
@@ -40058,7 +40268,7 @@
       "cost": "$300–$800",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "Covers extending a too-short terminal, replacing a cracked section and re-flashing the roof boot where the pipe passes through",
+      "notes": "Covers extending a too-short terminal, replacing a cracked section and re-flashing the roof boot where the pipe passes through. (Source: Angi's venting figures and local plumber vent-clearing guides.)",
       "updated": "2026-11-20"
     },
     {
@@ -40072,7 +40282,7 @@
       "cost": "$15–$30",
       "costLowUSD": 15,
       "costHighUSD": 30,
-      "notes": "Only where an AAV vents the group; hand-tight swap in minutes, no tools beyond a towel (Oatey Sure-Vent branch valves run $16.99 to $24.28 at Home Depot)",
+      "notes": "Only where an AAV vents the group; hand-tight swap in minutes, no tools beyond a towel (Oatey Sure-Vent branch valves run $16.99 to $24.28 at Home Depot) Source: Home Depot listing named in methodology.",
       "updated": "2026-11-20"
     },
     {
@@ -40086,7 +40296,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Machine clearing of the shared laundry and bathroom branch through a cleanout or pulled fixture. Angi's 2026 figures put professional drain cleaning at $147 to $352 for most homeowners, average $246",
+      "notes": "Machine clearing of the shared laundry and bathroom branch through a cleanout or pulled fixture. Angi's 2026 figures put professional drain cleaning at $147 to $352 for most homeowners, average $246 Source: Angi 2026 drain cleaning guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40100,7 +40310,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "Auger for roots, jetting for grease and scale (Angi puts a jetting visit at $350 to $600); septic pumping, when the tank is the cause, runs $300–$600 separately (Angi's 2026 pumping average is $428)",
+      "notes": "Auger for roots, jetting for grease and scale (Angi puts a jetting visit at $350 to $600); septic pumping, when the tank is the cause, runs $300–$600 separately (Angi's 2026 pumping average is $428) Source: Angi 2026 jetting and pumping guides.",
       "updated": "2026-11-20"
     },
     {
@@ -40114,7 +40324,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Service visit plus roof work; price rises with roof height, pitch, and what is blocking the vent",
+      "notes": "Service visit plus roof work; price rises with roof height, pitch, and what is blocking the vent Unverified: no named source in methodology for this row.",
       "updated": "2026-11-20"
     },
     {
@@ -40128,7 +40338,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "Ask for the video file and a marked location and depth for any defect found. Camera-only inspections run $125 to $500 on HomeGuide's figures; quotes that bundle locating and a recorded report run higher",
+      "notes": "Ask for the video file and a marked location and depth for any defect found. Camera-only inspections run $125 to $500 on HomeGuide's figures; quotes that bundle locating and a recorded report run higher Source: HomeGuide sewer camera figures.",
       "updated": "2026-11-20"
     },
     {
@@ -40142,7 +40352,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Free if the fitted flapper is adjustable and in good shape; allow 20 to 30 minutes of test flushes",
+      "notes": "Free if the fitted flapper is adjustable and in good shape; allow 20 to 30 minutes of test flushes Unverified: no named source in methodology for this row.",
       "updated": "2026-11-20"
     },
     {
@@ -40156,7 +40366,7 @@
       "cost": "$8–$20",
       "costLowUSD": 8,
       "costHighUSD": 20,
-      "notes": "2-inch versus 3-inch size and brand move the price; take the old flapper or a photo to match it",
+      "notes": "2-inch versus 3-inch size and brand move the price; take the old flapper or a photo to match it Source: Home Depot flapper listings.",
       "updated": "2026-11-20"
     },
     {
@@ -40170,7 +40380,7 @@
       "cost": "$15–$35",
       "costLowUSD": 15,
       "costHighUSD": 35,
-      "notes": "Only needed when the valve or seat is wrong or damaged; fitting it means removing the tank on most toilets",
+      "notes": "Only needed when the valve or seat is wrong or damaged; fitting it means removing the tank on most toilets Source: Home Depot Mansfield flush valve listings.",
       "updated": "2026-11-20"
     },
     {
@@ -40184,7 +40394,7 @@
       "cost": "$125–$225",
       "costLowUSD": 125,
       "costHighUSD": 225,
-      "notes": "You are paying for the visit and diagnosis; the part itself is usually under $20",
+      "notes": "You are paying for the visit and diagnosis; the part itself is usually under $20 Source: Angi 2026 toilet repair guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40198,7 +40408,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Tank-off work with a new tank-to-bowl gasket; higher if the shut-off valve also needs replacing",
+      "notes": "Tank-off work with a new tank-to-bowl gasket; higher if the shut-off valve also needs replacing Source: Angi 2026 toilet repair guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40212,7 +40422,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "Universal fill valves fit nearly every tank; swap takes about 30 minutes",
+      "notes": "Universal fill valves fit nearly every tank; swap takes about 30 minutes Source: Home Depot fill valve listings.",
       "updated": "2026-11-16"
     },
     {
@@ -40226,7 +40436,7 @@
       "cost": "~$130",
       "costLowUSD": 130,
       "costHighUSD": 130,
-      "notes": "HomeGuide average: you are paying for the visit, not the part",
+      "notes": "HomeGuide average: you are paying for the visit, not the part Source: HomeGuide toilet repair guide.",
       "updated": "2026-11-16"
     },
     {
@@ -40240,7 +40450,7 @@
       "cost": "$5–$15",
       "costLowUSD": 5,
       "costHighUSD": 15,
-      "notes": "Universal 2-inch fits most toilets; 3-inch and silicone versions cost a little more",
+      "notes": "Universal 2-inch fits most toilets; 3-inch and silicone versions cost a little more Source: Home Depot flapper listings.",
       "updated": "2026-11-16"
     },
     {
@@ -40254,7 +40464,7 @@
       "cost": "$20–$40",
       "costLowUSD": 20,
       "costHighUSD": 40,
-      "notes": "Fill valve, flapper and flush valve seals together: the reset button for an old tank",
+      "notes": "Fill valve, flapper and flush valve seals together: the reset button for an old tank Unverified: no named source in methodology for this row.",
       "updated": "2026-11-16"
     },
     {
@@ -40268,7 +40478,7 @@
       "cost": "$350–$800",
       "costLowUSD": 350,
       "costHighUSD": 800,
-      "notes": "Only worth it when the porcelain or flush valve body is damaged, or the toilet is a pre-1994 water guzzler",
+      "notes": "Only worth it when the porcelain or flush valve body is damaged, or the toilet is a pre-1994 water guzzler Source: Best Flushing Toilets pricing named in methodology.",
       "updated": "2026-11-16"
     },
     {
@@ -40282,7 +40492,7 @@
       "cost": "+$145–$350",
       "costLowUSD": 145,
       "costHighUSD": 350,
-      "notes": "The repair part itself is cheap; the money is the labor of fixing a cracked or sunken flange before the toilet can go back",
+      "notes": "The repair part itself is cheap; the money is the labor of fixing a cracked or sunken flange before the toilet can go back Source: Angi 2026 flange repair data.",
       "updated": "2026-11-16"
     },
     {
@@ -40296,7 +40506,7 @@
       "cost": "$1,000+",
       "costLowUSD": 1000,
       "costHighUSD": 1000,
-      "notes": "What a months-old base leak turns into: cut out the soft floor, patch, re-lay the finish flooring. The four-figure version of a $10 part",
+      "notes": "What a months-old base leak turns into: cut out the soft floor, patch, re-lay the finish flooring. The four-figure version of a $10 part Source: GetFixCost and McClelland subfloor guides named in methodology.",
       "updated": "2026-11-16"
     },
     {
@@ -40310,7 +40520,7 @@
       "cost": "$75–$300",
       "costLowUSD": 75,
       "costHighUSD": 300,
-      "notes": "Angi lists the job itself at $50–$200; minimum call-out fees of $100–$200 push most real bills into this range",
+      "notes": "Angi lists the job itself at $50–$200; minimum call-out fees of $100–$200 push most real bills into this range Source: Angi 2026 toilet repair data.",
       "updated": "2026-11-16"
     },
     {
@@ -40324,7 +40534,7 @@
       "cost": "$5–$25",
       "costLowUSD": 5,
       "costHighUSD": 25,
-      "notes": "Standard, extra-thick and flange-fitted versions; buy the new closet bolts at the same time",
+      "notes": "Standard, extra-thick and flange-fitted versions; buy the new closet bolts at the same time Source: Home Depot wax ring listings.",
       "updated": "2026-11-16"
     },
     {
@@ -40338,7 +40548,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Reusable and repositionable, so a first-timer can lift and reset the toilet without buying a second seal",
+      "notes": "Reusable and repositionable, so a first-timer can lift and reset the toilet without buying a second seal Source: Home Depot wax-free seal listings.",
       "updated": "2026-11-16"
     },
     {
@@ -40352,7 +40562,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "The valve itself; add $8–$15 if you replace the supply line at the same time",
+      "notes": "The valve itself; add $8–$15 if you replace the supply line at the same time Source: Home Depot Fluidmaster fill valve listing.",
       "updated": "2026-11-20"
     },
     {
@@ -40366,7 +40576,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Mostly the service call and labor; higher where the shutoff valve also needs replacing",
+      "notes": "Mostly the service call and labor; higher where the shutoff valve also needs replacing Source: Angi 2026 toilet repair guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40380,7 +40590,7 @@
       "cost": "$250–$650",
       "costLowUSD": 250,
       "costHighUSD": 650,
-      "notes": "Only when a gauge proves house pressure over 80 psi; regulator replacement, not a toilet part",
+      "notes": "Only when a gauge proves house pressure over 80 psi; regulator replacement, not a toilet part Source: HomeGuide and Angi regulator guides.",
       "updated": "2026-11-20"
     },
     {
@@ -40391,10 +40601,10 @@
       "subcategory": "plumbing",
       "keyword": "toilet makes a foghorn noise when filling",
       "item": "Shutoff (angle stop) valve replacement",
-      "cost": "$125–$275",
-      "costLowUSD": 125,
-      "costHighUSD": 275,
-      "notes": "Pro job for most owners; price moves with access and pipe material",
+      "cost": "$150–$350",
+      "costLowUSD": 150,
+      "costHighUSD": 350,
+      "notes": "Pro job for most owners; price moves with access and pipe material Source: 2024 HomeAdvisor, Angi and Fixr based shutoff guide named in methodology.",
       "updated": "2026-11-20"
     },
     {
@@ -40408,7 +40618,7 @@
       "cost": "$3–$10",
       "costLowUSD": 3,
       "costHighUSD": 10,
-      "notes": "Brand and model specific; a flip of a healthy washer costs nothing",
+      "notes": "Brand and model specific; a flip of a healthy washer costs nothing Source: Home Depot Fluidmaster and Korky seal listings.",
       "updated": "2026-11-20"
     },
     {
@@ -40422,7 +40632,7 @@
       "cost": "$100–$300",
       "costLowUSD": 100,
       "costHighUSD": 300,
-      "notes": "Full visit: call-out, up to an hour, and the part; ask for the house pressure reading to be included in the visit",
+      "notes": "Full visit: call-out, up to an hour, and the part; ask for the house pressure reading to be included in the visit Source: Angi and Modernize 2026 toilet repair guides.",
       "updated": "2026-11-20"
     },
     {
@@ -40436,7 +40646,7 @@
       "cost": "$3–$10",
       "costLowUSD": 3,
       "costHighUSD": 10,
-      "notes": "The cheap first try on a diaphragm valve: a gritty or swollen seal is often the whole fault. Fluidmaster 242 seal lists at $3.48 at Home Depot; a replacement cap runs about $6.74. Parts only. Checked November 2026.",
+      "notes": "The cheap first try on a diaphragm valve: a gritty or swollen seal is often the whole fault. Fluidmaster 242 seal lists at $3.48 at Home Depot; a replacement cap runs about $6.74. Parts only. Checked November 2026. Source: Home Depot Fluidmaster seal listing.",
       "updated": "2026-11-20"
     },
     {
@@ -40450,7 +40660,7 @@
       "cost": "$10–$20",
       "costLowUSD": 10,
       "costHighUSD": 20,
-      "notes": "Threads onto a hose bib or laundry tap; the lazy hand traps the highest reading so surges show up. Watts lazy-hand gauge lists at $12.99 at Home Depot. Parts only. Checked November 2026.",
+      "notes": "Threads onto a hose bib or laundry tap; the lazy hand traps the highest reading so surges show up. Watts lazy-hand gauge lists at $12.99 at Home Depot. Parts only. Checked November 2026. Source: Home Depot Watts gauge listing.",
       "updated": "2026-11-20"
     },
     {
@@ -40464,7 +40674,7 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "Part plus labor on the main line; price moves with access and whether a union has to be cut in. HomeGuide average range, average $475. Parts and labor together. Checked November 2026.",
+      "notes": "Part plus labor on the main line; price moves with access and whether a union has to be cut in. HomeGuide average range, average $475. Parts and labor together. Checked November 2026. Source: HomeGuide pressure regulator guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40478,7 +40688,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "Float-cup designs fit nearly every tank; swap takes about 30 minutes with one wrench. Fluidmaster 400A lists at $9.98 at Home Depot; brass-shank versions run $14.98–$17.78. Parts only. Checked November 2026.",
+      "notes": "Float-cup designs fit nearly every tank; swap takes about 30 minutes with one wrench. Fluidmaster 400A lists at $9.98 at Home Depot; brass-shank versions run $14.98–$17.78. Parts only. Checked November 2026. Source: Home Depot Fluidmaster 400A listing.",
       "updated": "2026-11-20"
     },
     {
@@ -40492,7 +40702,7 @@
       "cost": "$175–$325",
       "costLowUSD": 175,
       "costHighUSD": 325,
-      "notes": "Mostly labor and the service call; the part itself is the cheap line on the invoice",
+      "notes": "Mostly labor and the service call; the part itself is the cheap line on the invoice. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40506,7 +40716,7 @@
       "cost": "$0–$15",
       "costLowUSD": 0,
       "costHighUSD": 15,
-      "notes": "Free if you own a bottle brush; a few dollars for hose clamps or a zip tie",
+      "notes": "Free if you own a bottle brush; a few dollars for hose clamps or a zip tie. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40520,7 +40730,7 @@
       "cost": "$110–$275",
       "costLowUSD": 110,
       "costHighUSD": 275,
-      "notes": "For when the sink drains slowly too. The clog lives past the dishwasher plumbing",
+      "notes": "For when the sink drains slowly too. The clog lives past the dishwasher plumbing. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40534,7 +40744,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Only needed if the body is cracked. Replacement alone rarely fixes overflow",
+      "notes": "Only needed if the body is cracked. Replacement alone rarely fixes overflow. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40548,7 +40758,7 @@
       "cost": "$25–$75",
       "costLowUSD": 25,
       "costHighUSD": 75,
-      "notes": "Priced by model number. Most OEM valves list $38–$52; a few run higher, to about $92 for some Bosch models, and aftermarket copies run under $15",
+      "notes": "Priced by model number. Most OEM valves list $38–$52; a few run higher, to about $92 for some Bosch models, and aftermarket copies run under $15. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40562,7 +40772,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Mostly the call-out fee and first hour; higher if the stub pipe needs work",
+      "notes": "Mostly the call-out fee and first hour; higher if the stub pipe needs work. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40576,7 +40786,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Depends on access; opening tile or a wall pushes it up fast",
+      "notes": "Depends on access; opening tile or a wall pushes it up fast. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40590,7 +40800,7 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Basic slip-on spouts sit at the low end; brand-matched Delta or Moen styles run about $40–$60 in chrome, more in premium finishes",
+      "notes": "Basic slip-on spouts sit at the low end; brand-matched Delta or Moen styles run about $40–$60 in chrome, more in premium finishes. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40604,7 +40814,7 @@
       "cost": "$25–$75",
       "costLowUSD": 25,
       "costHighUSD": 75,
-      "notes": "Only relevant if the spout also drips with the water off; brand-specific",
+      "notes": "Only relevant if the spout also drips with the water off; brand-specific. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40618,7 +40828,7 @@
       "cost": "$10–$40",
       "costLowUSD": 10,
       "costHighUSD": 40,
-      "notes": "A washer alone is a couple of dollars; a full stem with seat work lands higher",
+      "notes": "A washer alone is a couple of dollars; a full stem with seat work lands higher. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40632,7 +40842,7 @@
       "cost": "$500–$1,500",
       "costLowUSD": 500,
       "costHighUSD": 1500,
-      "notes": "Extending the casing so the natural water level sits below the top. Height needed, casing diameter, and permit rules drive the spread",
+      "notes": "Extending the casing so the natural water level sits below the top. Height needed, casing diameter, and permit rules drive the spread. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40646,7 +40856,7 @@
       "cost": "$800–$2,500",
       "costLowUSD": 800,
       "costHighUSD": 2500,
-      "notes": "A valved overflow piped to a ditch or daylight outlet so a flowing well drains in a managed way instead of flooding the yard",
+      "notes": "A valved overflow piped to a ditch or daylight outlet so a flowing well drains in a managed way instead of flooding the yard. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40660,7 +40870,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Digging to the adapter, the new adapter and seals, and re-testing under pressure. Deeper bury depth and rocky soil push it up",
+      "notes": "Digging to the adapter, the new adapter and seals, and re-testing under pressure. Deeper bury depth and rocky soil push it up. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40674,7 +40884,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "The visit, the pump-off diagnosis done with gauges, a new seal, and disinfection of the wellhead afterward. Rural travel moves this most",
+      "notes": "The visit, the pump-off diagnosis done with gauges, a new seal, and disinfection of the wellhead afterward. Rural travel moves this most. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40688,7 +40898,7 @@
       "cost": "$30–$90",
       "costLowUSD": 30,
       "costHighUSD": 90,
-      "notes": "The cap or gasket itself from a well-supply house. Only the right fix when the seal alone has failed; it does not stop true artesian flow",
+      "notes": "The cap or gasket itself from a well-supply house. Only the right fix when the seal alone has failed; it does not stop true artesian flow. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40702,7 +40912,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "Camera-only inspection through a cleanout; should include the recording and a marked location",
+      "notes": "Camera-only inspection through a cleanout; should include the recording and a marked location. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40716,7 +40926,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "Scours the pipe wall instead of just punching a hole through the clog",
+      "notes": "Scours the pipe wall instead of just punching a hole through the clog. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40730,7 +40940,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Sewer machine work through a cleanout, labor and equipment for the visit; after-hours and weekend calls sit at the top or above",
+      "notes": "Sewer machine work through a cleanout, labor and equipment for the visit; after-hours and weekend calls sit at the top or above. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40744,7 +40954,7 @@
       "cost": "$225–$400",
       "costLowUSD": 225,
       "costHighUSD": 400,
-      "notes": "Last-resort access when no cleanout exists; includes a new wax ring on reset",
+      "notes": "Last-resort access when no cleanout exists; includes a new wax ring on reset. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40758,7 +40968,7 @@
       "cost": "$65–$115",
       "costLowUSD": 65,
       "costHighUSD": 115,
-      "notes": "Per day from a tool rental counter for a 50–75 ft machine, equipment only; gloves and a drop cloth are extra",
+      "notes": "Per day from a tool rental counter for a 50–75 ft machine, equipment only; gloves and a drop cloth are extra. Basis: MyDecorNotes drain snake rental pricing for Home Depot and Lowes, listed in Sources. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -40772,7 +40982,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Thirty minutes and a bucket; the first thing to try on any house with capped air chambers",
+      "notes": "Thirty minutes and a bucket; the first thing to try on any house with capped air chambers. Source: unverified, with no named source in this guide for this row.",
       "updated": "2026-11-16"
     },
     {
@@ -40786,7 +40996,7 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "For sweat or PEX lines and hidden pipe runs; includes opening and closing access",
+      "notes": "For sweat or PEX lines and hidden pipe runs; includes opening and closing access. Assumption: the higher in-wall range covers drywall opening and patching labor on top of the $100 to $250 per-unit plumber-installed arrestor band from ProFindr. Source: ProFindr.",
       "updated": "2026-11-16"
     },
     {
@@ -40800,7 +41010,7 @@
       "cost": "$5–$30",
       "costLowUSD": 5,
       "costHighUSD": 30,
-      "notes": "Stops pipes slapping against framing; fixes the noise amplifier, not the spike itself",
+      "notes": "Stops pipes slapping against framing; fixes the noise amplifier, not the spike itself. Source: ProFindr.",
       "updated": "2026-11-16"
     },
     {
@@ -40814,7 +41024,7 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "The fix when high static pressure is the root cause and the old regulator has failed or won't adjust",
+      "notes": "The fix when high static pressure is the root cause and the old regulator has failed or won't adjust. Source: HomeGuide figures as cited by The Plumbing Brief.",
       "updated": "2026-11-16"
     },
     {
@@ -40828,7 +41038,7 @@
       "cost": "$15–$30 each",
       "costLowUSD": 15,
       "costHighUSD": 30,
-      "notes": "Hose-thread tee fitting, installs by hand in minutes; washers often need one on each supply",
+      "notes": "Hose-thread tee fitting, installs by hand in minutes; washers often need one on each supply. Source: ProFindr and Sioux Chief retail listings at PlumbingSupply.",
       "updated": "2026-11-16"
     },
     {
@@ -42057,10 +42267,10 @@
       "subcategory": "plumbing",
       "keyword": "why is my toilet tank sweating",
       "item": "Anti-sweat mixing valve, installed by a plumber",
-      "cost": "$250–$500",
-      "costLowUSD": 250,
-      "costHighUSD": 500,
-      "notes": "Valve itself is $25–$60; the rest is labor to tee into the hot line near the toilet, fit check valves, set the blend, and test",
+      "cost": "$240–$470",
+      "costLowUSD": 240,
+      "costHighUSD": 470,
+      "notes": "Valve itself retails at $40–$70; the rest is labor to tee into the hot line near the toilet, fit check valves, set the blend, and test Source: published anti-sweat valve pricing named in methodology.",
       "updated": "2026-11-19"
     },
     {
@@ -42074,7 +42284,7 @@
       "cost": "$20–$45",
       "costLowUSD": 20,
       "costHighUSD": 45,
-      "notes": "Runs the fan 20–30 minutes after every shower without anyone remembering; only helps if the fan actually vents outdoors",
+      "notes": "Runs the fan 20–30 minutes after every shower without anyone remembering; only helps if the fan actually vents outdoors Source: Leviton Decora timer listing.",
       "updated": "2026-11-19"
     },
     {
@@ -42088,7 +42298,7 @@
       "cost": "$5–$15",
       "costLowUSD": 5,
       "costHighUSD": 15,
-      "notes": "The first fix to try if the toilet runs on its own; a toilet that refills itself keeps the tank full of fresh cold water all day",
+      "notes": "The first fix to try if the toilet runs on its own; a toilet that refills itself keeps the tank full of fresh cold water all day Source: Home Depot Fluidmaster flapper listings.",
       "updated": "2026-11-19"
     },
     {
@@ -42102,7 +42312,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Closed-cell foam panels and adhesive; an afternoon of work, most of it waiting for the tank to dry and the adhesive to cure",
+      "notes": "Closed-cell foam panels and adhesive; an afternoon of work, most of it waiting for the tank to dry and the adhesive to cure Source: Family Hardware Keeney liner listing.",
       "updated": "2026-11-19"
     },
     {
@@ -42116,7 +42326,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "New tank bolts and gasket, or pulling and resetting the toilet on a fresh wax ring if the water is coming from underneath",
+      "notes": "New tank bolts and gasket, or pulling and resetting the toilet on a fresh wax ring if the water is coming from underneath Source: Angi 2026 toilet repair guide.",
       "updated": "2026-11-19"
     },
     {
@@ -42200,7 +42410,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "The visit where a plumber pressure-checks the toilet, confirms which part cracked, and quotes the repair. Often credited toward the replacement if the same company does the work",
+      "notes": "The visit where a plumber pressure-checks the toilet, confirms which part cracked, and quotes the repair. Often credited toward the replacement if the same company does the work Source: Angi 2026 plumbing repair guide.",
       "updated": "2026-11-19"
     },
     {
@@ -42214,7 +42424,7 @@
       "cost": "$375–$800",
       "costLowUSD": 375,
       "costHighUSD": 800,
-      "notes": "Fixture, removal and disposal of the cracked toilet, new wax ring and supply line, setting and testing. Rises when the flange needs repair or the subfloor is damaged",
+      "notes": "Fixture, removal and disposal of the cracked toilet, new wax ring and supply line, setting and testing. Rises when the flange needs repair or the subfloor is damaged Source: HomeGuide and Angi 2026 toilet installation guides.",
       "updated": "2026-11-19"
     },
     {
@@ -42228,7 +42438,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "A basic 1.6 gpf elongated or round-front toilet from a home center. Add $10–$20 for a wax ring, closet bolts, and a new braided supply line",
+      "notes": "A basic 1.6 gpf elongated or round-front toilet from a home center. Add $10–$20 for a wax ring, closet bolts, and a new braided supply line Unverified: no named source in methodology for this fixture price.",
       "updated": "2026-11-19"
     },
     {
@@ -42242,7 +42452,7 @@
       "cost": "$1,500–$15,000 or more",
       "costLowUSD": 1500,
       "costHighUSD": 15000,
-      "notes": "Drying, subfloor and finish-floor repair after a leak that runs unnoticed in a vacant house. The cracked toilet is the cheap part of this story; the floor under it is not",
+      "notes": "Drying, subfloor and finish-floor repair after a leak that runs unnoticed in a vacant house. The cracked toilet is the cheap part of this story; the floor under it is not Source: Angi 2026 water damage restoration guide.",
       "updated": "2026-11-19"
     },
     {
@@ -42256,7 +42466,7 @@
       "cost": "$170–$400",
       "costLowUSD": 170,
       "costHighUSD": 400,
-      "notes": "Labeled models use 1.28 gpf or less, the EPA WaterSense replacement guidance, and flush as well as older 1.6 gpf designs. Better trapways and finishes live at the top of this range",
+      "notes": "Labeled models use 1.28 gpf or less, the EPA WaterSense replacement guidance, and flush as well as older 1.6 gpf designs. Better trapways and finishes live at the top of this range Unverified: no named source in methodology for this fixture price.",
       "updated": "2026-11-19"
     },
     {
@@ -44241,10 +44451,10 @@
       "subcategory": "tankless",
       "keyword": "tankless water heater freeze protection",
       "item": "Automatic drain-down solenoid kit, installed (pro)",
-      "cost": "$600–$1,000",
-      "costLowUSD": 600,
-      "costHighUSD": 1000,
-      "notes": "Rinnai's kit (part 104000059) drains the unit the moment power fails, even if nobody is home. The condensate trap still has to be drained by hand. Rinnai discontinued the kit in 2025, so only remaining stock is available, and the part alone lists at about $500 to $720 before labor",
+      "cost": "$800–$1,200",
+      "costLowUSD": 800,
+      "costHighUSD": 1200,
+      "notes": "Rinnai's kit (part 104000059) drains the unit the moment power fails, even if nobody is home. The condensate trap still has to be drained by hand. Rinnai discontinued the kit in 2025, so only remaining stock is available, and the part alone lists at about $500 to $720 before labor, so the installed band starts above the part price rather than inside it. (Source: Rinnai's 2025 price book and SupplyHouse for the part price; the labor portion is unverified.)",
       "updated": "2026-11-19"
     },
     {
@@ -44254,11 +44464,11 @@
       "categoryName": "Water Heater",
       "subcategory": "tankless",
       "keyword": "tankless water heater freeze protection",
-      "item": "DIY drain-down before an outage (30–45 minutes)",
+      "item": "DIY drain-down before an outage (about fifteen minutes once practiced)",
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "A bucket, a short hose, and the steps in this guide. The cheapest insurance in this entire article, and the one that works with the power already out",
+      "notes": "A bucket, a short hose, and the steps in this guide. The cheapest insurance in this entire article, and the one that works with the power already out. (No purchase needed; the fifteen minute timing is my practiced time, unverified as a priced row.)",
       "updated": "2026-11-19"
     },
     {
@@ -44272,7 +44482,7 @@
       "cost": "$25–$90",
       "costLowUSD": 25,
       "costHighUSD": 90,
-      "notes": "Covers the short exposed runs most installs have. The heaters inside the unit never protected these pipes, and this is where many 'protected' units actually froze",
+      "notes": "Covers the short exposed runs most installs have. The heaters inside the unit never protected these pipes, and this is where many 'protected' units actually froze. (Source: Home Depot listings for heat cable and foam pipe insulation.)",
       "updated": "2026-11-19"
     },
     {
@@ -44286,7 +44496,7 @@
       "cost": "$1,600–$4,500",
       "costLowUSD": 1600,
       "costHighUSD": 4500,
-      "notes": "Freeze damage is excluded from every major maker's warranty, so this lands on the owner. It is the number the $0 drain-down exists to avoid",
+      "notes": "Freeze damage is excluded from every major maker's warranty, so this lands on the owner. It is the number the $0 drain-down exists to avoid. (Source: Angi's 2026 and HomeGuide's 2026 tankless water heater cost guides.)",
       "updated": "2026-11-19"
     },
     {
@@ -44300,7 +44510,7 @@
       "cost": "$90–$300",
       "costLowUSD": 90,
       "costHighUSD": 300,
-      "notes": "Buys roughly twenty minutes to an hour of freeze protection per Noritz's own guidance, more with a large battery station. A bridge to draining or a generator, not an all-night answer",
+      "notes": "Buys roughly twenty minutes to an hour of freeze protection per Noritz's own guidance, more with a large battery station. A bridge to draining or a generator, not an all-night answer. (Source: The Gadgeteer's November 2026 UPS roundup.)",
       "updated": "2026-11-19"
     },
     {
@@ -44468,7 +44678,7 @@
       "cost": "$400–$1,500",
       "costLowUSD": 400,
       "costHighUSD": 1500,
-      "notes": "Short, accessible runs sit at the low end; long or concealed runs (or a new line where none exists) can approach $2,000",
+      "notes": "Short, accessible runs sit at the low end; long or concealed runs (or a new line where none exists) can approach $2,000. (Source: Angi's 2026 gas line cost guide.)",
       "updated": "2026-11-16"
     },
     {
@@ -44482,7 +44692,7 @@
       "cost": "$0 DIY",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Twenty minutes with a bucket and a toothbrush; if a plumber does it inside a service visit, it is usually folded into the $100–$250 call",
+      "notes": "Twenty minutes with a bucket and a toothbrush; if a plumber does it inside a service visit, it is usually folded into the $100–$250 call. (DIY timing from this guide; the service-call figure is unverified.)",
       "updated": "2026-11-16"
     },
     {
@@ -44496,7 +44706,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "DIY runs $15–$40 in vinegar and supplies if you have service valves and already own a pump kit; restores heat transfer on a scaled exchanger",
+      "notes": "DIY runs $15–$40 in vinegar and supplies if you have service valves and already own a pump kit; restores heat transfer on a scaled exchanger. (Source: the same range verified in our descale guide, per the methodology note.)",
       "updated": "2026-11-16"
     },
     {
@@ -44510,7 +44720,7 @@
       "cost": "$2,500–$5,500 installed",
       "costLowUSD": 2500,
       "costHighUSD": 5500,
-      "notes": "The only true capacity cure; get the installer's rise-and-flow math in writing before you sign",
+      "notes": "The only true capacity cure; get the installer's rise-and-flow math in writing before you sign. (Source: Angi's 2026 tankless water heater cost guide.)",
       "updated": "2026-11-16"
     },
     {
@@ -44524,7 +44734,7 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "Fixes a valve that is blending the hot down too far and adds scald protection; it does not add capacity",
+      "notes": "Fixes a valve that is blending the hot down too far and adds scald protection; it does not add capacity. (Source: FixCost's 2026 thermostatic mixing valve guide and HomeGuide's shower valve replacement costs.)",
       "updated": "2026-11-16"
     },
     {
@@ -44538,7 +44748,7 @@
       "cost": "$180–$350",
       "costLowUSD": 180,
       "costHighUSD": 350,
-      "notes": "Mostly labor and the trip charge; higher if the inlet piping has to be reworked to fit it",
+      "notes": "Mostly labor and the trip charge; higher if the inlet piping has to be reworked to fit it. (Source: Angi's 2026 tankless repair guide valve or pipe repair band; the installed split is unverified.)",
       "updated": "2026-11-20"
     },
     {
@@ -44552,7 +44762,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "A 3/4-inch spring or swing check valve; price rises if you need PEX or press fittings to match your pipe",
+      "notes": "A 3/4-inch spring or swing check valve; price rises if you need PEX or press fittings to match your pipe. (Source: Home Depot and SupplyHouse listings for 3/4-inch spring check valves at $13 to $16, with fittings taking the band higher.)",
       "updated": "2026-11-20"
     },
     {
@@ -44566,7 +44776,7 @@
       "cost": "$100–$200",
       "costLowUSD": 100,
       "costHighUSD": 200,
-      "notes": "Many shops credit this toward the repair if you go ahead with them",
+      "notes": "Many shops credit this toward the repair if you go ahead with them. (Source: Angi's 2026 tankless repair guide full system diagnostics band.)",
       "updated": "2026-11-20"
     },
     {
@@ -44577,10 +44787,10 @@
       "subcategory": "tankless",
       "keyword": "tankless water heater turns on by itself",
       "item": "Flow sensor replacement by a pro",
-      "cost": "$200–$400",
-      "costLowUSD": 200,
+      "cost": "$150–$400",
+      "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Part is often $19–$100 by brand; the rest is labor, and descaling at the same visit can add $100–$200",
+      "notes": "Part is often $19–$100 by brand; the rest is labor, and descaling at the same visit can add $100–$200. (Source: Angi's 2026 tankless repair guide for the installed band and Tankless Heater Lab for part prices by brand.)",
       "updated": "2026-11-20"
     },
     {
@@ -44594,7 +44804,7 @@
       "cost": "$20–$60 DIY, $150–$300 pro",
       "costLowUSD": 20,
       "costHighUSD": 60,
-      "notes": "The usual crossover culprit; brand-specific cartridges cost more than universal ones",
+      "notes": "The usual crossover culprit; brand-specific cartridges cost more than universal ones. (Source: Angi's 2026 shower cartridge guide.)",
       "updated": "2026-11-20"
     },
     {
@@ -44608,7 +44818,7 @@
       "cost": "$3–$10",
       "costLowUSD": 3,
       "costHighUSD": 10,
-      "notes": "3/4-inch garden-hose-thread cap; brass outlasts plastic and seals better on worn threads",
+      "notes": "3/4-inch garden-hose-thread cap; brass outlasts plastic and seals better on worn threads. Source: Home Depot retail listings.",
       "updated": "2026-11-20"
     },
     {
@@ -44622,7 +44832,7 @@
       "cost": "$25–$60",
       "costLowUSD": 25,
       "costHighUSD": 60,
-      "notes": "3/4-inch full-port ball valve, short nipple, and a hose adapter; thread tape and a pipe wrench if you lack them",
+      "notes": "3/4-inch full-port ball valve, short nipple, and a hose adapter; thread tape and a pipe wrench if you lack them. Source: Home Depot retail listings.",
       "updated": "2026-11-20"
     },
     {
@@ -44636,7 +44846,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Mostly the call-out and the full drain-and-refill labor; the plastic or brass valve itself is a $10–$35 part",
+      "notes": "Mostly the call-out and the full drain-and-refill labor; the plastic or brass valve itself is a $10–$35 part. Source: the combined Angi, HomeAdvisor, Fixr and HomeServe guide named in the methodology.",
       "updated": "2026-11-20"
     },
     {
@@ -44650,7 +44860,7 @@
       "cost": "$300–$500",
       "costLowUSD": 300,
       "costHighUSD": 500,
-      "notes": "Sensible on an old tank: one drain, one visit, and the new valve gets tested under a proper flush",
+      "notes": "Sensible on an old tank: one drain, one visit, and the new valve gets tested under a proper flush. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -44664,7 +44874,7 @@
       "cost": "$0–$5",
       "costLowUSD": 0,
       "costHighUSD": 5,
-      "notes": "Garden hose and a bucket you already own; a fresh hose washer if the old one is chewed up",
+      "notes": "Garden hose and a bucket you already own; a fresh hose washer if the old one is chewed up. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -44678,7 +44888,7 @@
       "cost": "$8–$15",
       "costLowUSD": 8,
       "costHighUSD": 15,
-      "notes": "5-inch wrench made for the job (Camco 09883); a regular socket often slips on the hex",
+      "notes": "5-inch wrench made for the job (Camco 09883); a regular socket often slips on the hex. Source: Home Depot retail listings.",
       "updated": "2026-11-20"
     },
     {
@@ -44692,7 +44902,7 @@
       "cost": "$600–$3,100",
       "costLowUSD": 600,
       "costHighUSD": 3100,
-      "notes": "The bill when the tank boss is pitted or warped and no gasket will ever seal; 40-gallon jobs sit at the low end, 50-gallon at the top",
+      "notes": "The bill when the tank boss is pitted or warped and no gasket will ever seal; 40-gallon jobs sit at the low end, 50-gallon at the top. Source: HomeGuide.",
       "updated": "2026-11-20"
     },
     {
@@ -44706,7 +44916,7 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "Price moves with wattage and fold-back vs straight loop; gasket is included; premium and titanium elements sit at the top of the range",
+      "notes": "Price moves with wattage and fold-back vs straight loop; gasket is included; premium and titanium elements sit at the top of the range. Source: Angi and Home Depot retail listings.",
       "updated": "2026-11-20"
     },
     {
@@ -44720,7 +44930,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Mostly labor and the drain-down; after-hours calls sit at the top of the range",
+      "notes": "Mostly labor and the drain-down; after-hours calls sit at the top of the range. Source: Angi.",
       "updated": "2026-11-20"
     },
     {
@@ -44734,7 +44944,7 @@
       "cost": "$3–$8",
       "costLowUSD": 3,
       "costHighUSD": 8,
-      "notes": "Buy two so a pinched one does not end the job",
+      "notes": "Buy two so a pinched one does not end the job. Source: unverified against a published retail listing, as stated in the methodology caveat.",
       "updated": "2026-11-20"
     },
     {
@@ -44748,7 +44958,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Ask for brass, not plastic: plastic valves crack and clog with age",
+      "notes": "Ask for brass, not plastic: plastic valves crack and clog with age. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44762,7 +44972,7 @@
       "cost": "$250–$450",
       "costLowUSD": 250,
       "costHighUSD": 450,
-      "notes": "The hidden cause behind many 'leaking T&P valve' calls",
+      "notes": "The hidden cause behind many 'leaking T&P valve' calls. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44776,7 +44986,7 @@
       "cost": "$600–$3,100",
       "costLowUSD": 600,
       "costHighUSD": 3100,
-      "notes": "Gas at the higher end; code upgrades (pan, expansion tank, permit) can add $300–$1,500",
+      "notes": "Gas at the higher end; code upgrades (pan, expansion tank, permit) can add $300–$1,500. Source: HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44790,7 +45000,7 @@
       "cost": "$50–$300",
       "costLowUSD": 50,
       "costHighUSD": 300,
-      "notes": "Must include diagnosing WHY it discharged: a pressure or expansion problem",
+      "notes": "Must include diagnosing WHY it discharged: a pressure or expansion problem. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44804,7 +45014,7 @@
       "cost": "Labor only, $400–$700",
       "costLowUSD": 400,
       "costHighUSD": 700,
-      "notes": "Most tanks carry a 6-year (some 9–12) tank warranty. Check the data plate before paying for a unit",
+      "notes": "Most tanks carry a 6-year (some 9–12) tank warranty. Check the data plate before paying for a unit. Source: HomeGuide and Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44818,7 +45028,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "The rod itself is $20–$60; a segmented rod costs more but fits under low ceilings. It protects the whole tank, so this is maintenance, not just a leak fix",
+      "notes": "The rod itself is $20–$60; a segmented rod costs more but fits under low ceilings. It protects the whole tank, so this is maintenance, not just a leak fix. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44832,7 +45042,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The hidden cause behind many top leaks and T&P discharges; the new tank must be pre-charged to match house pressure",
+      "notes": "The hidden cause behind many top leaks and T&P discharges; the new tank must be pre-charged to match house pressure. Source: Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44846,7 +45056,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Parts for both sides run about $30–$70; most of the bill is the call-out. Ask for stainless-braided connectors and brass nipples",
+      "notes": "Parts for both sides run about $30–$70; most of the bill is the call-out. Ask for stainless-braided connectors and brass nipples. Source: Home Depot retail listings and Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44860,7 +45070,7 @@
       "cost": "$600–$3,100",
       "costLowUSD": 600,
       "costHighUSD": 3100,
-      "notes": "Only when corrosion is at a welded fitting or the shell itself. Check the data plate first: a tank inside its 6-year warranty may cost labor only",
+      "notes": "Only when corrosion is at a welded fitting or the shell itself. Check the data plate first: a tank inside its 6-year warranty may cost labor only. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44874,7 +45084,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Must include diagnosing why it wept or discharged: excess pressure, a failed expansion tank, or a fouled seat",
+      "notes": "Must include diagnosing why it wept or discharged: excess pressure, a failed expansion tank, or a fouled seat. Source: Angi and HomeGuide.",
       "updated": "2026-11-16"
     },
     {
@@ -44888,7 +45098,7 @@
       "cost": "$200–$450",
       "costLowUSD": 200,
       "costHighUSD": 450,
-      "notes": "Usually a failed single-handle shower or faucet cartridge letting cold water bleed into the hot line",
+      "notes": "Usually a failed single-handle shower or faucet cartridge letting cold water bleed into the hot line. Source: Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44902,7 +45112,7 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "Part $150–$300 and about 1–2 hours of work. On a tank past ten years old, price a new heater before you approve this",
+      "notes": "Part $150–$300 and about 1–2 hours of work. On a tank past ten years old, price a new heater before you approve this. Source: Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44916,7 +45126,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Part $10–$60. A realistic DIY at $20–$60 in parts if you own a multimeter and follow the power-off rules in this guide",
+      "notes": "Part $10 to $60 (retailer figure, unverified in this guide; match wattage, voltage, and element type to the data plate). A realistic DIY at $20–$60 in parts if you own a multimeter and follow the power-off rules in this guide. Source: Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44930,7 +45140,7 @@
       "cost": "$150–$250",
       "costLowUSD": 150,
       "costHighUSD": 250,
-      "notes": "The part is $15–$30; you are paying for the visit. Both thermostats should be tested, not just the one that failed",
+      "notes": "The part is $15 to $30 (retailer figure, unverified in this guide); you are paying for the visit. Both thermostats should be tested, not just the one that failed. Source: Angi.",
       "updated": "2026-11-16"
     },
     {
@@ -44944,7 +45154,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "The valve that ends the argument: store at 140°F for Legionella control, deliver 120°F to the faucets",
+      "notes": "The valve that ends the argument: store at 140°F for Legionella control, deliver 120°F to the faucets. Source: FixCost.",
       "updated": "2026-11-16"
     },
     {
@@ -45560,7 +45770,7 @@
       "cost": "$200–$500 premium over a standard unit",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "An internal pump and small buffer cover the start-up lag too; only sensible when the old unit is due for replacement anyway",
+      "notes": "An internal pump and small buffer cover the start-up lag too; only sensible when the old unit is due for replacement anyway. (Source: DuctlessWise's tankless comparison.)",
       "updated": "2026-11-16"
     },
     {
@@ -45574,7 +45784,7 @@
       "cost": "$1,500–$3,500 installed",
       "costLowUSD": 1500,
       "costHighUSD": 3500,
-      "notes": "The complete fix, with its own return pipe; realistic when walls are already open for a remodel, painful as a standalone retrofit",
+      "notes": "The complete fix, with its own return pipe; realistic when walls are already open for a remodel, painful as a standalone retrofit. (Source: Ember & Tank's and Total Home Cost's recirculation guides.)",
       "updated": "2026-11-16"
     },
     {
@@ -45588,7 +45798,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "The wait stays at 30–60 seconds at far taps, but there is no energy penalty and nothing to maintain; worth a month before spending anything",
+      "notes": "The wait stays at 30–60 seconds at far taps, but there is no energy penalty and nothing to maintain; worth a month before spending anything. (No purchase; unverified as a priced row.)",
       "updated": "2026-11-16"
     },
     {
@@ -45602,7 +45812,7 @@
       "cost": "$400–$900 installed",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Fixes the one fixture that matters, usually the main shower or sink; small standby loss, and it needs an outlet or a new circuit",
+      "notes": "Fixes the one fixture that matters, best at a sink or a short-draw fixture rather than a long main shower; small standby loss, and it needs an outlet or a new circuit. (Source: The Plumbing Brief's point-of-use guide.)",
       "updated": "2026-11-16"
     },
     {
@@ -45616,7 +45826,7 @@
       "cost": "$600–$1,500 installed",
       "costLowUSD": 600,
       "costHighUSD": 1500,
-      "notes": "Uses the cold line as the return path, so no new piping; far taps get hot water in a few seconds. Add a timer or demand control or the loop wastes heat",
+      "notes": "Uses the cold line as the return path, so no new piping; far taps get hot water in a few seconds. Add a timer or demand control or the loop wastes heat. (Source: Ember & Tank's recirculation guide, Total Home Cost's recirculation guide, and Tankless Water Heater Install Cost's recirculation guide.)",
       "updated": "2026-11-16"
     },
     {
