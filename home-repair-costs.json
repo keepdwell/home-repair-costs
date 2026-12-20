@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "guidesCovered": 661,
   "rows": 3283,
   "data": [
@@ -20346,7 +20346,7 @@
       "cost": "$2,500–$4,500",
       "costLowUSD": 2500,
       "costHighUSD": 4500,
-      "notes": "New 275-gallon tank, fitted, with old tank removed; buried tanks cost far more",
+      "notes": "New 275-gallon tank, fitted, with old tank removed; buried tanks cost far more. Source: Angi and HomeGuide guides named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20360,7 +20360,7 @@
       "cost": "$25–$70",
       "costLowUSD": 25,
       "costHighUSD": 70,
-      "notes": "Plus your time and a hazardous-waste drop-off trip; only for small amounts",
+      "notes": "Plus your time and a hazardous-waste drop-off trip; only for small amounts. Source: retailer listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20374,7 +20374,7 @@
       "cost": "$300–$800",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "Depends on access, sludge volume, and how much oil must be held and filtered",
+      "notes": "Depends on access, sludge volume, and how much oil must be held and filtered. Source: EngineerFix cleaning guide named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20388,7 +20388,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "What most owners pay to get heat back after a water lockout",
+      "notes": "What most owners pay to get heat back after a water lockout. Source: unverified, no named source in this guide backs this service range.",
       "updated": "2026-11-19"
     },
     {
@@ -20402,7 +20402,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "One small jar lasts for years of checks; the test itself takes ten minutes",
+      "notes": "One small jar lasts for years of checks; the test itself takes ten minutes. Source: retailer listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -20833,10 +20833,10 @@
       "subcategory": "furnace",
       "keyword": "whole house humidifier not working",
       "item": "Full replacement unit, installed",
-      "cost": "$450–$900",
-      "costLowUSD": 450,
+      "cost": "$400–$900",
+      "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Bypass or fan-powered models. Steam units run $900–$1,800 installed and belong in a different conversation",
+      "notes": "Bypass models, matching the humidifier cost guide; fan-powered models run $600–$1,200 installed. Steam units run $1,500–$2,500 installed and belong in a different conversation",
       "updated": "2026-11-19"
     },
     {
@@ -20920,7 +20920,7 @@
       "cost": "$40–$90",
       "costLowUSD": 40,
       "costHighUSD": 90,
-      "notes": "One bedroom. Distilled water to stop white dust adds roughly $15–$45 a month",
+      "notes": "One bedroom. Distilled water to stop white dust adds roughly $15–$30 a month at about a dollar a gallon and half a gallon to a gallon a day",
       "updated": "2026-11-19"
     },
     {
@@ -20934,7 +20934,7 @@
       "cost": "$400–$800",
       "costLowUSD": 400,
       "costHighUSD": 800,
-      "notes": "The default pick for a forced-air house. The unit itself is $150–$300 if you install it yourself",
+      "notes": "The default pick for a forced-air house. The unit itself is $150–$300 if you install it yourself. Fan-powered models, not a separate row here, sit between bypass and steam at $500–$900 installed in this comparison's sources",
       "updated": "2026-11-19"
     },
     {
@@ -31809,10 +31809,10 @@
       "subcategory": "basement-water",
       "keyword": "water-powered backup sump pump worth it",
       "item": "Battery backup system, professionally installed (the alternative)",
-      "cost": "$700–$1,400",
-      "costLowUSD": 700,
-      "costHighUSD": 1400,
-      "notes": "Plus a replacement battery every 3–5 years: standard batteries run $100–$200; deep-cycle $200–$400 and can last 10+ years (Angi). The honest comparison is ten-year cost, not sticker price",
+      "cost": "$600–$1,200",
+      "costLowUSD": 600,
+      "costHighUSD": 1200,
+      "notes": "Plus a replacement battery every 3–5 years: standard batteries run $100–$200; deep-cycle $200–$400 and can last 10+ years (Angi). The honest comparison is ten-year cost, not sticker price. Source: Angi battery backup cost guide named in this guide, average $900.",
       "updated": "2026-11-19"
     },
     {
@@ -31826,7 +31826,7 @@
       "cost": "$1,200–$2,500",
       "costLowUSD": 1200,
       "costHighUSD": 2500,
-      "notes": "Two to four hours of plumber time in a typical basement. Get the RPZ model and the permit named in the quote, not just a total",
+      "notes": "Two to four hours of plumber time in a typical basement. Get the RPZ model and the permit named in the quote, not just a total. Source: Angi sump pump installation cost guide named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31840,7 +31840,7 @@
       "cost": "$75–$150 per year",
       "costLowUSD": 75,
       "costHighUSD": 150,
-      "notes": "The recurring cost sellers rarely mention. Over ten years it can exceed the price of the pump",
+      "notes": "The recurring cost sellers rarely mention. Over ten years it can exceed the price of the pump. Source: Find Backflow Testers annual test range named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31854,7 +31854,7 @@
       "cost": "$500–$650",
       "costLowUSD": 500,
       "costHighUSD": 650,
-      "notes": "Required by most plumbing codes because the pump ties into drinking water. Some cities also require the annual test below",
+      "notes": "Required by most plumbing codes because the pump ties into drinking water. Some cities also require the annual test below. Source: SupplyHouse Watts RPZ listing named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -31868,7 +31868,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "The pump itself is the cheap part of this system. The plumbing around it is where the money goes",
+      "notes": "The pump itself is the cheap part of this system. The plumbing around it is where the money goes. Source: SupplyHouse retailer listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -41052,7 +41052,7 @@
       "cost": "$600–$2,500",
       "costLowUSD": 600,
       "costHighUSD": 2500,
-      "notes": "Combined-scope planning range, a sum of sourced components: loop alone $600–$2,000; dedicated circuit $250–$900. Pipe run length, wall access, drain distance and electrical work set the spread",
+      "notes": "Combined-scope planning range, a sum of sourced components: loop alone $600–$2,000; dedicated circuit $250–$900. Pipe run length, wall access, drain distance and electrical work set the spread. Source: HomeWaterIQ loop and circuit components named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41066,7 +41066,7 @@
       "cost": "$0–$150",
       "costLowUSD": 0,
       "costHighUSD": 150,
-      "notes": "$0 is labor only; parts run $50–$150. Fittings, connectors and a drain tube only; your time runs 2 to 4 hours",
+      "notes": "$0 is labor only; parts run $50–$150. Fittings, connectors and a drain tube only; your time runs 2 to 4 hours. Source: HomeWaterIQ DIY parts figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41080,7 +41080,7 @@
       "cost": "$300–$1,500",
       "costLowUSD": 300,
       "costHighUSD": 1500,
-      "notes": "Single-tank units only; Angi unit-only ladder runs 24,000 grain $300–$500 up to 64,000 grain $800–$1,500. Dual-tank systems cost more",
+      "notes": "Single-tank units only; Angi unit-only ladder runs 24,000 grain $300–$500 up to 64,000 grain $800–$1,500. Dual-tank systems cost more. Source: Angi water softener installation cost guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41094,7 +41094,7 @@
       "cost": "$300–$1,000",
       "costLowUSD": 300,
       "costHighUSD": 1000,
-      "notes": "Simple swap at the low end; new install on an existing loop at the high end",
+      "notes": "Simple swap at the low end; new install on an existing loop at the high end. Source: Angi labor range named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41108,7 +41108,7 @@
       "cost": "$1,500–$3,500",
       "costLowUSD": 1500,
       "costHighUSD": 3500,
-      "notes": "Harder water and a larger household push toward the top; potassium chloride costs far more than salt",
+      "notes": "Harder water and a larger household push toward the top; potassium chloride costs far more than salt. Source: HomeGuide salt, resin and running-cost figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41122,7 +41122,7 @@
       "cost": "$0–$25",
       "costLowUSD": 0,
       "costHighUSD": 25,
-      "notes": "A tire gauge and a bicycle pump or small compressor. If the bladder is sound, this is the whole repair",
+      "notes": "A tire gauge and a bicycle pump or small compressor. If the bladder is sound, this is the whole repair. Source: Home Depot tire gauge listing named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -41136,7 +41136,7 @@
       "cost": "$1,100–$1,900",
       "costLowUSD": 1100,
       "costHighUSD": 1900,
-      "notes": "The kinder choice for pumps of 12 gpm and up, or any house tired of hearing the pump start",
+      "notes": "The kinder choice for pumps of 12 gpm and up, or any house tired of hearing the pump start. Source: HomeGuide large tank figures named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -41150,7 +41150,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Worth it if you want the switch, tee and pump draw checked at the same time; ask them to write the pre-charge on the tank",
+      "notes": "Worth it if you want the switch, tee and pump draw checked at the same time; ask them to write the pre-charge on the tank. Source: Angi well pump repair guide named in this guide; treat the $150 to $300 pro test band as that guide's planning figure.",
       "updated": "2026-11-19"
     },
     {
@@ -41164,7 +41164,7 @@
       "cost": "$600–$1,200",
       "costLowUSD": 600,
       "costHighUSD": 1200,
-      "notes": "Tank, labor, fittings and haul-away of the old tank. The old one is waterlogged and heavy; removal is real work",
+      "notes": "Tank, labor, fittings and haul-away of the old tank. The old one is waterlogged and heavy; removal is real work. Source: HomeGuide installed tank band named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -41178,11 +41178,11 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "A quality bladder tank this size; add $130–$195 if the tank tee package is tired and gets replaced too",
+      "notes": "A quality bladder tank this size; add $130–$195 if the tank tee package is tired and gets replaced too. Source: Angi and HomeGuide tank replacement guides named in this guide.",
       "updated": "2026-11-19"
     },
     {
-      "guide": "Well Drilling Cost 2026: the Per-Foot Quote Trap Exposed",
+      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
       "guideUrl": "/water-waste/well-water/well-drilling-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41192,11 +41192,11 @@
       "cost": "$6,000–$15,000",
       "costLowUSD": 6000,
       "costHighUSD": 15000,
-      "notes": "Drilling plus pump, pressure tank, trenching, electrical, permits and testing",
+      "notes": "Drilling plus pump, pressure tank, trenching, electrical, permits and testing. Source: Angi and HomeGuide complete-well figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Well Drilling Cost 2026: the Per-Foot Quote Trap Exposed",
+      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
       "guideUrl": "/water-waste/well-water/well-drilling-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41206,11 +41206,11 @@
       "cost": "$15,000–$25,000+",
       "costLowUSD": 15000,
       "costHighUSD": 25000,
-      "notes": "Wells past 300 feet, slow drilling in granite, or a low-yield fix added on",
+      "notes": "Wells past 300 feet, slow drilling in granite, or a low-yield fix added on. Source: HomeGuide deep-well figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Well Drilling Cost 2026: the Per-Foot Quote Trap Exposed",
+      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
       "guideUrl": "/water-waste/well-water/well-drilling-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41220,11 +41220,11 @@
       "cost": "$25–$65 per foot",
       "costLowUSD": 25,
       "costHighUSD": 65,
-      "notes": "Sand and gravel sit at the low end; granite and hard bedrock at the high end. In the hardest formations and priciest areas the rate can reach $85 a foot",
+      "notes": "Sand and gravel sit at the low end; granite and hard bedrock at the high end. In the hardest formations and priciest areas the rate can reach $85 a foot. Source: Angi and HomeGuide well drilling cost guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Well Drilling Cost 2026: the Per-Foot Quote Trap Exposed",
+      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
       "guideUrl": "/water-waste/well-water/well-drilling-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41234,11 +41234,11 @@
       "cost": "$1,500–$3,000",
       "costLowUSD": 1500,
       "costHighUSD": 3000,
-      "notes": "One rescue option when a finished well does not produce enough water; success runs 70–97% in suitable bedrock",
+      "notes": "One rescue option when a finished well does not produce enough water; success runs 70–97% in suitable bedrock. Source: unverified planning figure, no source named in this guide for hydrofracturing.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Well Drilling Cost 2026: the Per-Foot Quote Trap Exposed",
+      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
       "guideUrl": "/water-waste/well-water/well-drilling-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41248,7 +41248,7 @@
       "cost": "$1,500–$4,000",
       "costLowUSD": 1500,
       "costHighUSD": 4000,
-      "notes": "Pump size grows with depth; a deep well needs a stronger, pricier pump. A package price: replacing the pump alone runs $1,000–$3,000",
+      "notes": "Pump size grows with depth; a deep well needs a stronger, pricier pump. A package price: replacing the pump alone commonly runs $973–$2,822 for a typical house. Source: Angi well pump figures named in this guide, aligned to the $973 to $2,822 typical band.",
       "updated": "2026-11-20"
     },
     {
@@ -41262,7 +41262,7 @@
       "cost": "$250–$550",
       "costLowUSD": 250,
       "costHighUSD": 550,
-      "notes": "Cap, casing, pump cycling, pressure tank and switch checked, flow observed, written report; no lab water test included, which is the gap that surprises buyers",
+      "notes": "Cap, casing, pump cycling, pressure tank and switch checked, flow observed, written report; no lab water test included, which is the gap that surprises buyers. Source: Angi and HomeGuide well inspection cost guides named in this guide. A wet shell during the visit points to [a sweating pressure tank](/water-waste/well-water/well-pressure-tank-sweating/), not always a leak.",
       "updated": "2026-11-20"
     },
     {
@@ -41276,7 +41276,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Timed pumping at a measured rate to prove the well sustains household demand; sometimes folded into the full inspection, sometimes a separate line",
+      "notes": "Timed pumping at a measured rate to prove the well sustains household demand; sometimes folded into the full inspection, sometimes a separate line. Source: Angi and HomeGuide flow test figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41290,7 +41290,7 @@
       "cost": "$400–$800",
       "costLowUSD": 400,
       "costHighUSD": 800,
-      "notes": "The version most buyers actually need: bacteria, nitrates, pH, hardness, iron and lead through a certified lab; panel size and rush fees move the price",
+      "notes": "The version most buyers actually need: bacteria, nitrates, pH, hardness, iron and lead through a certified lab; panel size and rush fees move the price. Source: Angi and HomeGuide inspection-plus-lab figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41304,7 +41304,7 @@
       "cost": "$900–$1,500",
       "costLowUSD": 900,
       "costHighUSD": 1500,
-      "notes": "State-required parameter list at property transfer; NJDEP says the cost is negotiated between buyer and seller on a sale, and the landlord pays on a lease; the statewide average sits around $1,250, well above a voluntary inspection elsewhere",
+      "notes": "State-required parameter list at property transfer; NJDEP says the cost is negotiated between buyer and seller on a sale, and the landlord pays on a lease; the statewide average sits around $1,250, well above a voluntary inspection elsewhere. Source: NJDEP Private Well Testing Act page named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41318,7 +41318,7 @@
       "cost": "$250–$500",
       "costLowUSD": 250,
       "costHighUSD": 500,
-      "notes": "Pro disinfection of the well and plumbing plus a follow-up lab sample; the most common failed-inspection fix, and cheap next to everything else on the failure list",
+      "notes": "Pro disinfection of the well and plumbing plus a follow-up lab sample; the most common failed-inspection fix, and cheap next to everything else on the failure list. Source: Angi shock chlorination guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41332,7 +41332,7 @@
       "cost": "$0–$25",
       "costLowUSD": 0,
       "costHighUSD": 25,
-      "notes": "Tire gauge plus a bicycle pump or small compressor you may already own. If the bladder is sound, this is the whole repair",
+      "notes": "Tire gauge plus a bicycle pump or small compressor you may already own. If the bladder is sound, this is the whole repair. Source: Home Depot tire gauge listing named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41342,11 +41342,11 @@
       "categoryName": "Water & Waste",
       "subcategory": "well-water",
       "keyword": "well pressure tank replacement cost",
-      "item": "Large or converted system installed",
+      "item": "Large tank installed, 81–86 gal, or converted system",
       "cost": "$1,100–$3,500",
       "costLowUSD": 1100,
       "costHighUSD": 3500,
-      "notes": "Big tanks, a new tank tee package, galvanized-to-bladder conversion plumbing, or difficult access push a job toward this band",
+      "notes": "A large 81 to 86 gallon tank installed runs $1,100 to $1,900; a new tank tee package, galvanized-to-bladder conversion plumbing, or difficult access push a job toward this band. Source: HomeGuide large tank figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41360,7 +41360,7 @@
       "cost": "$600–$1,200",
       "costLowUSD": 600,
       "costHighUSD": 1200,
-      "notes": "Tank, $125–$400 labor, fittings, and haul-away. Most straightforward swaps land here, inside the wider $400–$1,500 range",
+      "notes": "Tank, $125–$400 labor, fittings, and haul-away. Most straightforward swaps land here, inside the wider $400–$1,500 range. Source: Angi and HomeGuide installed tank figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41374,7 +41374,7 @@
       "cost": "$250–$700",
       "costLowUSD": 250,
       "costHighUSD": 700,
-      "notes": "Budget brands sit at the low end, Amtrol and Flexcon at the high end. Price follows drawdown and warranty, not just gallons",
+      "notes": "Budget brands sit at the low end, Amtrol and Flexcon at the high end. Price follows drawdown and warranty, not just gallons. Source: Angi well tank replacement guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41388,7 +41388,7 @@
       "cost": "$600–$1,100",
       "costLowUSD": 600,
       "costHighUSD": 1100,
-      "notes": "For pumps around 15 gpm or houses that need longer pump runs. Two smaller tanks teed together are an alternative",
+      "notes": "For pumps around 15 gpm or houses that need longer pump runs. Two smaller tanks teed together are an alternative. Source: HomeGuide pressure tank figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41402,7 +41402,7 @@
       "cost": "$40–$100",
       "costLowUSD": 40,
       "costHighUSD": 100,
-      "notes": "Sized to the tank diameter; must be sealed at the seams so humid air never reaches the cold shell",
+      "notes": "Sized to the tank diameter; must be sealed at the seams so humid air never reaches the cold shell. The $40 to $100 foam jacket band is unverified. Source: unverified planning figure, no source named in this guide for the foam jacket.",
       "updated": "2026-11-20"
     },
     {
@@ -41416,7 +41416,7 @@
       "cost": "$30–$50",
       "costLowUSD": 30,
       "costHighUSD": 50,
-      "notes": "The pan catches the drips today; the little battery alarm tells you if the wet ever turns into a real leak",
+      "notes": "The pan catches the drips today; the little battery alarm tells you if the wet ever turns into a real leak. Source: Home Depot drain pan and alarm listings named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41430,7 +41430,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Worth it when the wipe test is ambiguous; ask them to check the pre-charge and the switch while they are there",
+      "notes": "Worth it when the wipe test is ambiguous; ask them to check the pre-charge and the switch while they are there. Source: Angi plumber cost guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41444,7 +41444,7 @@
       "cost": "$600–$1,200",
       "costLowUSD": 600,
       "costHighUSD": 1200,
-      "notes": "Tank, labor, fittings and haul-away. Only the fix when sweating comes with short cycling and a lost air charge",
+      "notes": "Tank, labor, fittings and haul-away. Only the fix when sweating comes with short cycling and a lost air charge. Source: HomeGuide pressure tank figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41458,7 +41458,7 @@
       "cost": "$150–$310",
       "costLowUSD": 150,
       "costHighUSD": 310,
-      "notes": "The fix that works when the whole room is damp, not just the tank; add a few dollars a month to run it",
+      "notes": "The fix that works when the whole room is damp, not just the tank; add a few dollars a month to run it. Source: Home Depot dehumidifier listings named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41472,7 +41472,7 @@
       "cost": "$200–$600 installed",
       "costLowUSD": 200,
       "costHighUSD": 600,
-      "notes": "Box alone runs $180–$450 by horsepower; small QD boxes retail $141–$185. A start capacitor by itself is a $20–$50 part, so get the failed component named on the invoice",
+      "notes": "Box alone runs $180–$450 by horsepower; small QD boxes retail $141–$185. A start capacitor by itself is a $20–$50 part, so get the failed component named on the invoice. Source: Angi and HomeGuide control box figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41486,7 +41486,7 @@
       "cost": "$250–$650 installed",
       "costLowUSD": 250,
       "costHighUSD": 650,
-      "notes": "A pump-circuit suppressor or lightning arrestor fitted at the control box or wellhead, on top of any panel device. Scope is a panel Type 2 SPD: unit $100–$250 plus install $150–$400. Grounding quality drives how well it works",
+      "notes": "A pump-circuit suppressor or lightning arrestor fitted at the control box or wellhead, on top of any panel device. Scope is a panel Type 2 SPD: unit $100–$250 plus install $150–$400. Grounding quality drives how well it works. Source: unverified planning figure for the surge scope in this guide; no electrician source is named here.",
       "updated": "2026-11-20"
     },
     {
@@ -41500,7 +41500,7 @@
       "cost": "$150–$300 installed",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "The switch itself is a $25–$60 part. This is the with-diagnostic band; Angi lists $120–$175 for a switch-only replacement with no separate diagnostic fee. Price climbs if the small pipe nipple under it is corroded and has to come out too",
+      "notes": "The switch itself is a $25–$60 part. This is the with-diagnostic band; Angi lists $120–$175 for a switch-only replacement with no separate diagnostic fee. Price climbs if the small pipe nipple under it is corroded and has to come out too. Source: Angi and Almwell pressure switch figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41511,10 +41511,10 @@
       "subcategory": "well-water",
       "keyword": "well pump lightning strike",
       "item": "Pull the pump and replace motor or pump and motor",
-      "cost": "$1,500–$3,500 typical",
-      "costLowUSD": 1500,
-      "costHighUSD": 3500,
-      "notes": "Submersible, 100–300 ft. Depth is the big lever: a 100-foot set and a 400-foot set are different jobs. Deep wells, old galvanized pipe, and a full pump-and-motor swap can push past $4,500. A motor-only pull sits below this floor, about $600–$1,500 or more installed, so this row is the pull plus pump-and-motor job",
+      "cost": "$973–$2,822 typical",
+      "costLowUSD": 973,
+      "costHighUSD": 2822,
+      "notes": "Submersible, 100–300 ft. Depth is the big lever: a 100-foot set and a 400-foot set are different jobs. Deep wells, old galvanized pipe, and a full pump-and-motor swap can push past $4,500. A motor-only pull sits below this floor, about $600–$1,500 or more installed, so this row is the pull plus pump-and-motor job. Source: Angi and The Well Guide pump figures named in this guide, aligned to $973 to $2,822 typical.",
       "updated": "2026-11-20"
     },
     {
@@ -41528,7 +41528,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Often credited toward the repair if the same company does the work. Ask whether the visit includes capacitor, relay, and winding tests, not just a look",
+      "notes": "Often credited toward the repair if the same company does the work. Ask whether the visit includes capacitor, relay, and winding tests, not just a look. Source: Almwell diagnostic figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41542,7 +41542,7 @@
       "cost": "$2,000–$5,000",
       "costLowUSD": 2000,
       "costHighUSD": 5000,
-      "notes": "Variable-speed pump and controller; steady pressure, highest upfront cost",
+      "notes": "Variable-speed pump and controller; steady pressure, highest upfront cost. Source: unverified planning figure for constant-pressure scope in this guide; no source is named beside it here.",
       "updated": "2026-11-16"
     },
     {
@@ -41556,7 +41556,7 @@
       "cost": "$500–$1,400",
       "costLowUSD": 500,
       "costHighUSD": 1400,
-      "notes": "Still above ground, but with a two-pipe system and a downhole ejector; wells to about 100 feet",
+      "notes": "Still above ground, but with a two-pipe system and a downhole ejector; wells to about 100 feet. Source: Angi and HomeGuide deep-well jet figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41570,7 +41570,7 @@
       "cost": "$400–$1,000",
       "costLowUSD": 400,
       "costHighUSD": 1000,
-      "notes": "Pump sits above ground in the house or well house; wells under about 25 feet",
+      "notes": "Pump sits above ground in the house or well house; wells under about 25 feet. Source: Angi and HomeGuide jet pump figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41584,7 +41584,7 @@
       "cost": "$1,000–$2,500",
       "costLowUSD": 1000,
       "costHighUSD": 2500,
-      "notes": "The most common residential job: pump, new drop pipe and wire pulled and reset",
+      "notes": "The most common residential job: pump, new drop pipe and wire pulled and reset. Source: Angi typical band $973 to $2,822 named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41598,7 +41598,7 @@
       "cost": "$1,500–$5,000+",
       "costLowUSD": 1500,
       "costHighUSD": 5000,
-      "notes": "Bigger motor, longer pipe and wire runs, more crew time on the hoist",
+      "notes": "Bigger motor, longer pipe and wire runs, more crew time on the hoist. Source: HomeGuide and This Old House deep-well figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41612,7 +41612,7 @@
       "cost": "$400–$800",
       "costLowUSD": 400,
       "costHighUSD": 800,
-      "notes": "The valve itself is $100–$250 (the CSV1A is $224 direct from Cycle Stop Valves); the rest is a couple of hours of plumbing labor. Makes a small tank behave like a large one",
+      "notes": "The valve itself is $100–$250 (the CSV1A is $224 direct from Cycle Stop Valves); the rest is a couple of hours of plumbing labor. Makes a small tank behave like a large one. Source: Cycle Stop Valves direct price named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41626,7 +41626,7 @@
       "cost": "$400–$900",
       "costLowUSD": 400,
       "costHighUSD": 900,
-      "notes": "Part $200–$450 (HomeGuide lists 20–29 gal tanks at $200–$500, installed $450–$1,000). The size range most houses actually need",
+      "notes": "Part $200–$450 (HomeGuide lists 20–29 gal tanks at $200–$500, installed $450–$1,000). The size range most houses actually need. Source: HomeGuide tank figures named in this guide; standard installed band $500 to $1,500 in the cluster guides.",
       "updated": "2026-11-16"
     },
     {
@@ -41637,10 +41637,10 @@
       "subcategory": "well-water",
       "keyword": "well pump short cycling",
       "item": "New pressure tank, 44–86 gal (installed)",
-      "cost": "$800–$2,200",
+      "cost": "$800–$1,900",
       "costLowUSD": 800,
-      "costHighUSD": 2200,
-      "notes": "Part $450–$1,100 (HomeGuide lists tanks in this band up to $1,800 at 80–99 gal). Bigger drawdown, fewer starts, longer pump life",
+      "costHighUSD": 1900,
+      "notes": "Part $450–$1,100 (HomeGuide lists tanks in this band up to $1,800 at 80–99 gal). Bigger drawdown, fewer starts, longer pump life. Source: HomeGuide large tank figures named in this guide; large installed band capped at $1,900 to match the cluster.",
       "updated": "2026-11-16"
     },
     {
@@ -41654,7 +41654,7 @@
       "cost": "$120–$300 installed",
       "costLowUSD": 120,
       "costHighUSD": 300,
-      "notes": "The part alone is $20–$60 (a standard Square D switch; Schneider Electric lists it at $25.40); the rest is the call-out and labor. HomeAdvisor puts the installed job at $120–$175",
+      "notes": "The part alone is $20–$60 (a standard Square D switch; Schneider Electric lists it at $25.40); the rest is the call-out and labor. HomeAdvisor puts the installed job at $120–$175. Source: HomeAdvisor and Schneider Electric switch figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -41668,7 +41668,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Tire gauge plus a bike pump or compressor. A pro service call to do the same thing runs $100–$300: Angi puts the house-call fee at $100–$150, plus about $50 an hour for labor",
+      "notes": "Tire gauge plus a bike pump or compressor. A pro service call to do the same thing runs $100–$300: Angi puts the house-call fee at $100–$150, plus about $50 an hour for labor. Source: Angi house-call figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -42088,7 +42088,7 @@
       "cost": "$1,500–$2,500",
       "costLowUSD": 1500,
       "costHighUSD": 2500,
-      "notes": "Each step up in size adds a few hundred dollars in material. Delivery distance and crane time move this more than the brand name does",
+      "notes": "Each step up in size adds a few hundred dollars in material. The top of this range is the delivered tank only in the published figures, not a cap on the whole job; delivery distance and crane time move the total more than the brand name does",
       "updated": "2026-11-20"
     },
     {
@@ -45168,7 +45168,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "The last stop, not the first guess. On a tank past its warranty, compare this against replacement before approving",
+      "notes": "The last stop, not the first guess. On a tank past its warranty, compare this against replacement before approving. Source: Modernize, FairReplace and Angi figures named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45182,7 +45182,7 @@
       "cost": "$100–$200",
       "costLowUSD": 100,
       "costHighUSD": 200,
-      "notes": "The right first spend when the flame is small, yellow or lifting. Ask the tech to check draft at the hood with the house fans running",
+      "notes": "The right first spend when the flame is small, yellow or lifting. Ask the tech to check draft at the hood with the house fans running. Source: Angi and HomeGuide repair cost guides named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45196,7 +45196,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Mostly labor and the call-out. Worth it on sealed-combustion models where the burner assembly comes out as one unit",
+      "notes": "Mostly labor and the call-out. Worth it on sealed-combustion models where the burner assembly comes out as one unit. Source: Angi and HomeGuide repair cost guides named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45210,7 +45210,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Universal thermocouples fit most heaters; match the length to the old one. Only buy it after the pattern log says the outages are not weather-matched",
+      "notes": "Universal thermocouples fit most heaters; match the length to the old one. Only buy it after the pattern log says the outages are not weather-matched. Source: Home Depot retail listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45224,7 +45224,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Only helps when the log and a draft check point at the vent termination. A cap cannot fix a weak thermocouple or a starved intake screen",
+      "notes": "Only helps when the log and a draft check point at the vent termination. A cap cannot fix a weak thermocouple or a starved intake screen. Source: FL Plumbing Tools, Habitatista and SupplyHouse listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45238,7 +45238,7 @@
       "cost": "$350–$650",
       "costLowUSD": 350,
       "costHighUSD": 650,
-      "notes": "Only worth it on a young tank. See the age math in this guide before approving",
+      "notes": "Only worth it on a young tank. See the age math in this guide before approving. Source: Angi and FairReplace figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45252,7 +45252,7 @@
       "cost": "$1,200–$2,800",
       "costLowUSD": 1200,
       "costHighUSD": 2800,
-      "notes": "The comparison number when the control valve fails on a tank past its warranty",
+      "notes": "The comparison number when the control valve fails on a tank past its warranty. Source: unverified, no named source in this guide backs this range.",
       "updated": "2026-11-16"
     },
     {
@@ -45266,7 +45266,7 @@
       "cost": "$120–$250",
       "costLowUSD": 120,
       "costHighUSD": 250,
-      "notes": "The right first spend when the flame is small, yellow or lifting off the tip",
+      "notes": "The right first spend when the flame is small, yellow or lifting off the tip. Source: Plumbing Doctor and Global Cooling figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45280,7 +45280,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Mostly labor and the call-out; ask them to clean the pilot assembly while it's open",
+      "notes": "Mostly labor and the call-out; ask them to clean the pilot assembly while it's open. Source: City of Angels Plumbing figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45294,7 +45294,7 @@
       "cost": "$10–$30",
       "costLowUSD": 10,
       "costHighUSD": 30,
-      "notes": "Universal thermocouples fit most heaters; match the length (24–36 in) to the old one",
+      "notes": "Universal thermocouples fit most heaters; match the length (24–36 in) to the old one. Source: City of Angels Plumbing figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45308,7 +45308,7 @@
       "cost": "$0–$20",
       "costLowUSD": 0,
       "costHighUSD": 20,
-      "notes": "A garden hose and a bucket; the $20 covers a hose washer and a brass cap if your drain valve weeps afterwards",
+      "notes": "A garden hose and a bucket; the $20 covers a hose washer and a brass cap if your drain valve weeps afterwards. Source: Angi and HomeGuide figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45322,7 +45322,7 @@
       "cost": "$140–$350",
       "costLowUSD": 140,
       "costHighUSD": 350,
-      "notes": "Old plastic valves crack and clog; brass is the upgrade to insist on",
+      "notes": "Old plastic valves crack and clog; brass is the upgrade to insist on. Source: EngineerFix drain valve pricing named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45336,7 +45336,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Scale cooks elements from the inside; price is per element, most tanks have two",
+      "notes": "Scale cooks elements from the inside; price is per element, most tanks have two. Source: HomeGuide and A-List Plumbing figures named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45350,7 +45350,7 @@
       "cost": "$1,200–$2,800",
       "costLowUSD": 1200,
       "costHighUSD": 2800,
-      "notes": "The endpoint when scale is hardened and the tank is past its warranty; code upgrades can add $300–$1,500",
+      "notes": "The endpoint when scale is hardened and the tank is past its warranty; code upgrades can add $300–$1,500. Source: unverified, no named source in this guide backs this range.",
       "updated": "2026-11-16"
     },
     {
@@ -45364,7 +45364,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Worth it when the drain valve won't open or the tank has never been flushed; ask them to check the anode rod in the same visit",
+      "notes": "Worth it when the drain valve won't open or the tank has never been flushed; ask them to check the anode rod in the same visit. Source: Angi flush cost guide named in this guide.",
       "updated": "2026-11-16"
     },
     {
@@ -45378,7 +45378,7 @@
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The real fix for expansion drips in a closed system. The tank itself is $40–$90 of it (2-gallon $40–$60, 4-gallon $60–$90); sizing and precharge matching are what you are paying for. Angi average $325 installed. Checked November 2026. Parts and labor together",
+      "notes": "The real fix for expansion drips in a closed system. The tank itself is $40–$90 of it (2-gallon $40–$60, 4-gallon $60–$90); sizing and precharge matching are what you are paying for. Angi average $325 installed. Checked November 2026. Parts and labor together. Source: Angi expansion tank guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45392,7 +45392,7 @@
       "cost": "$10–$25",
       "costLowUSD": 10,
       "costHighUSD": 25,
-      "notes": "Screws onto any hose bib or laundry tap. The second needle records the highest pressure reached overnight, which is when expansion peaks. The Watts lazy-hand gauge lists at $12.99 at Home Depot. Checked November 2026. Parts only",
+      "notes": "Screws onto any hose bib or laundry tap. The second needle records the highest pressure reached overnight, which is when expansion peaks. The Watts lazy-hand gauge lists at $12.99 at Home Depot. Checked November 2026. Parts only. Source: Home Depot listing named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45406,7 +45406,7 @@
       "cost": "$300–$650",
       "costLowUSD": 300,
       "costHighUSD": 650,
-      "notes": "For street pressure that arrives too high and stays there. Set to 50–60 psi it ends the drip and is kinder to every fixture in the house. HomeGuide average range $300–$650; part $75–$200, labor $225–$450. Checked November 2026. Parts and labor together",
+      "notes": "For street pressure that arrives too high and stays there. Set to 50–60 psi it ends the drip and is kinder to every fixture in the house. HomeGuide average range $300–$650; part $75–$200, labor $225–$450. Checked November 2026. Parts and labor together. Source: HomeGuide pressure-regulator guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45420,7 +45420,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Must match the tank's rating plate exactly: 150 psi / 210°F and equal or greater BTU rating. The cheap part is only cheap if it is the right part. The Watts 100XL lists at $29.99 at Home Depot; longer-shank models run higher. Checked November 2026. Parts only",
+      "notes": "Must match the tank's rating plate exactly: 150 psi / 210°F and equal or greater BTU rating. The cheap part is only cheap if it is the right part. The Watts 100XL lists at $29.99 at Home Depot; longer-shank models run higher. Checked November 2026. Parts only. Source: Home Depot and HomeGuide figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45434,7 +45434,7 @@
       "cost": "$50–$300",
       "costLowUSD": 50,
       "costHighUSD": 300,
-      "notes": "Mostly labor and the truck roll; the part is minor. Worth it if the tank is old, the valve is seized, or you want the pressure diagnosis done on the same visit. HomeGuide $50–$300; Angi $75–$150 including labor. Checked November 2026. Parts and labor together",
+      "notes": "Mostly labor and the truck roll; the part is minor. Worth it if the tank is old, the valve is seized, or you want the pressure diagnosis done on the same visit. HomeGuide $50–$300; Angi $75–$150 including labor. Checked November 2026. Parts and labor together. Source: Angi and HomeGuide figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45448,7 +45448,7 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "Part alone often $150–$250. Fair only after the thermocouple and pilot signal have been tested and ruled out",
+      "notes": "Part alone often $150–$250. Fair only after the thermocouple and pilot signal have been tested and ruled out. Source: Angi and Modernize figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45462,7 +45462,7 @@
       "cost": "$200–$400",
       "costLowUSD": 200,
       "costHighUSD": 400,
-      "notes": "Elements run $15–$50 each at retail. Most of the bill is drain-down time and testing, not the part",
+      "notes": "Elements run $15–$50 each at retail. Most of the bill is drain-down time and testing, not the part. Source: HVACMore and HomeGuide figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45476,7 +45476,7 @@
       "cost": "$150–$350",
       "costLowUSD": 150,
       "costHighUSD": 350,
-      "notes": "Parts run $15–$60. Anode work costs more when headroom is tight or the rod has to be cut out in sections",
+      "notes": "Parts run $15–$60. Anode work costs more when headroom is tight or the rod has to be cut out in sections. Source: HomeGuide figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45490,7 +45490,7 @@
       "cost": "$600–$1,300+",
       "costLowUSD": 600,
       "costHighUSD": 1300,
-      "notes": "Tankless parts cost far more than tank parts. Descaling service alone is commonly $150–$300",
+      "notes": "Tankless parts cost far more than tank parts. Descaling service alone is commonly $150–$300. Source: RealCostIQ and Fixr figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45504,11 +45504,11 @@
       "cost": "$120–$250",
       "costLowUSD": 120,
       "costHighUSD": 250,
-      "notes": "Part alone is $10–$25. Price jumps if the quote skips testing and goes straight to the gas valve",
+      "notes": "Part alone is $10–$25. Price jumps if the quote skips testing and goes straight to the gas valve. Source: Angi, Modernize and HomeGuide figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Replacement Cost 2026: a Fair Quote Checklist",
+      "guide": "Water Heater Replacement Cost 2026: A Fair Quote Checklist",
       "guideUrl": "/water-heater/tank/water-heater-replacement-cost/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45518,11 +45518,11 @@
       "cost": "$250–$750",
       "costLowUSD": 250,
       "costHighUSD": 750,
-      "notes": "Expansion tank, new pan, shutoff, vent repair, and permit when billed separately",
+      "notes": "Expansion tank, new pan, shutoff, vent repair, and permit when billed separately. Source: Angi and HomeGuide 2026 guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Replacement Cost 2026: a Fair Quote Checklist",
+      "guide": "Water Heater Replacement Cost 2026: A Fair Quote Checklist",
       "guideUrl": "/water-heater/tank/water-heater-replacement-cost/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45532,11 +45532,11 @@
       "cost": "$300–$800 extra",
       "costLowUSD": 300,
       "costHighUSD": 800,
-      "notes": "Same-day and after-hours timing on top of the standard job; planned work avoids most of it",
+      "notes": "Same-day and after-hours timing on top of the standard job; planned work avoids most of it. Source: AmazingFlash and This Old House figures named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Replacement Cost 2026: a Fair Quote Checklist",
+      "guide": "Water Heater Replacement Cost 2026: A Fair Quote Checklist",
       "guideUrl": "/water-heater/tank/water-heater-replacement-cost/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45546,25 +45546,25 @@
       "cost": "$2,800–$4,800",
       "costLowUSD": 2800,
       "costHighUSD": 4800,
-      "notes": "Higher unit price and electrical work, lower running cost; needs space and a condensate drain",
+      "notes": "Higher unit price and electrical work, lower running cost; needs space and a condensate drain. Source: Angi heat pump guide named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Replacement Cost 2026: a Fair Quote Checklist",
+      "guide": "Water Heater Replacement Cost 2026: A Fair Quote Checklist",
       "guideUrl": "/water-heater/tank/water-heater-replacement-cost/",
       "category": "water-heater",
       "categoryName": "Water Heater",
       "subcategory": "tank",
       "keyword": "water heater replacement cost",
       "item": "Standard 40-50 gallon gas or electric tank, like-for-like pro install",
-      "cost": "$1,400–$2,400",
-      "costLowUSD": 1400,
-      "costHighUSD": 2400,
-      "notes": "Permit, pan, expansion tank, and haul-away included; coastal and high-cost metros run higher",
+      "cost": "$1,300–$2,500",
+      "costLowUSD": 1300,
+      "costHighUSD": 2500,
+      "notes": "Electric $1,300–$2,100 and gas $1,500–$2,500, permit, pan, expansion tank, and haul-away included; coastal and high-cost metros run higher. Source: Angi and HomeGuide 2026 guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Replacement Cost 2026: a Fair Quote Checklist",
+      "guide": "Water Heater Replacement Cost 2026: A Fair Quote Checklist",
       "guideUrl": "/water-heater/tank/water-heater-replacement-cost/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45574,7 +45574,7 @@
       "cost": "$3,200–$5,500",
       "costLowUSD": 3200,
       "costHighUSD": 5500,
-      "notes": "Gas line, venting, and condensate work drive the spread; a simple tankless swap costs less",
+      "notes": "Gas line, venting, and condensate work drive the spread; a simple tankless swap costs less. Source: Angi and HomeGuide 2026 guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45588,7 +45588,7 @@
       "cost": "$0–$25",
       "costLowUSD": 0,
       "costHighUSD": 25,
-      "notes": "A garden hose and a bucket. Add a gallon of RV antifreeze if you are draining the house traps too. Your cost is time: about half an hour each way",
+      "notes": "A garden hose and a bucket. Add a gallon of RV antifreeze if you are draining the house traps too. Your cost is time: about half an hour each way. Source: Tractor Supply listing named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45602,7 +45602,7 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Worth it for a house sitting empty and unheated, or when you want a written record of the work for your insurer. Ask for the invoice to list exactly what was drained",
+      "notes": "Worth it for a house sitting empty and unheated, or when you want a written record of the work for your insurer. Ask for the invoice to list exactly what was drained. Source: HomeAdvisor winterizing guide named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45616,7 +45616,7 @@
       "cost": "$1,200–$2,800",
       "costLowUSD": 1200,
       "costHighUSD": 2800,
-      "notes": "Installed price for a standard tank, before any water damage to floors and walls. A burst supply pipe in an empty house costs more. This row is why ten minutes at the dial is cheap insurance",
+      "notes": "Installed price for a standard tank, before any water damage to floors and walls. A burst supply pipe in an empty house costs more. This row is why ten minutes at the dial is cheap insurance. Source: HomeGuide installation guide named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45630,7 +45630,7 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "One turn of the dial on gas, a button sequence on electronic models. Saves most of the tank's standby loss while you are gone, which is real money but small money: a few dollars a week",
+      "notes": "One turn of the dial on gas, a button sequence on electronic models. Saves most of the tank's standby loss while you are gone, which is real money but small money: roughly three to five dollars over a two-week trip. Source: EnergyBillLab standby benchmark named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45644,7 +45644,7 @@
       "cost": "$450–$900",
       "costLowUSD": 450,
       "costHighUSD": 900,
-      "notes": "Pipe-in-pipe termination through one wall opening, using the kit your heater's manual lists as approved. Often the end of repeat icing on a badly laid-out pair of pipes",
+      "notes": "Pipe-in-pipe termination through one wall opening, using the kit your heater's manual lists as approved. Often the end of repeat icing on a badly laid-out pair of pipes. Source: SupplyHouse listings named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45658,7 +45658,7 @@
       "cost": "$90–$175",
       "costLowUSD": 90,
       "costHighUSD": 175,
-      "notes": "Should include a manometer check of the pressure switch and an inspection of the full vent run, not just a glance at the pipes outside. Ask whether the fee applies toward the repair",
+      "notes": "Should include a manometer check of the pressure switch and an inspection of the full vent run, not just a glance at the pipes outside. Ask whether the fee applies toward the repair. Source: HomeGuide and Fixr 2026 guides named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45672,7 +45672,7 @@
       "cost": "$0–$20",
       "costLowUSD": 0,
       "costHighUSD": 20,
-      "notes": "A soft brush and a hair dryer you already own. Fixes the shutdown tonight, and in a cold snap it may need repeating daily until the termination is fixed",
+      "notes": "A soft brush and a hair dryer you already own. Fixes the shutdown tonight, and in a cold snap it may need repeating daily until the termination is fixed. Source: unverified, owner labor with tools already owned.",
       "updated": "2026-11-19"
     },
     {
@@ -45686,7 +45686,7 @@
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Extending the pipes above the snow line or re-spacing intake and exhaust to stop recirculation. The quote should name the manufacturer-approved fittings being used",
+      "notes": "Extending the pipes above the snow line or re-spacing intake and exhaust to stop recirculation. The quote should name the manufacturer-approved fittings being used. Source: Architecture Adrenaline and TanklessWaterHeaterInstallationCost.com scopes named in this guide.",
       "updated": "2026-11-19"
     },
     {
@@ -45700,7 +45700,7 @@
       "cost": "$140–$350",
       "costLowUSD": 140,
       "costHighUSD": 350,
-      "notes": "Brass replacement costs a little more than plastic and lasts far longer; price includes draining the tank",
+      "notes": "Brass replacement costs a little more than plastic and lasts far longer; price includes draining the tank. Source: Angi and HomeGuide repair guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45711,10 +45711,10 @@
       "subcategory": "tank",
       "keyword": "water in water heater drain pan",
       "item": "Expansion tank fitted or replaced",
-      "cost": "$250–$450",
-      "costLowUSD": 250,
+      "cost": "$150–$450",
+      "costLowUSD": 150,
       "costHighUSD": 450,
-      "notes": "The hidden cause behind many T&P discharges into the pan; sizing to your tank and pressure moves the price",
+      "notes": "The hidden cause behind many T&P discharges into the pan; sizing to your tank and pressure moves the price. Source: Angi expansion tank range named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45728,7 +45728,7 @@
       "cost": "$1,200–$2,800",
       "costLowUSD": 1200,
       "costHighUSD": 2800,
-      "notes": "Gas toward the higher end; permit, pan, expansion tank and other code items can add $300–$1,500",
+      "notes": "Gas toward the higher end; permit, pan, expansion tank and other code items can add $300–$1,500. Source: Angi and HomeGuide replacement guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45742,7 +45742,7 @@
       "cost": "$100–$400",
       "costLowUSD": 100,
       "costHighUSD": 400,
-      "notes": "Cheap while a plumber is already on site for a replacement; routing distance to a real drain is the variable",
+      "notes": "Cheap while a plumber is already on site for a replacement; routing distance to a real drain is the variable. Source: Home Depot listings named in this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -45756,7 +45756,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Only fair if the quote includes finding why it discharged: pressure, expansion tank, or a fouled valve",
+      "notes": "Only fair if the quote includes finding why it discharged: pressure, expansion tank, or a fouled valve. Source: Angi and HomeGuide repair guides named in this guide.",
       "updated": "2026-11-20"
     },
     {
