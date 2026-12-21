@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "guidesCovered": 661,
   "rows": 3283,
   "data": [
@@ -742,11 +742,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "lighting",
       "keyword": "ceiling fan not spinning",
-      "item": "Capacitor replacement, pro",
+      "item": "Capacitor or remote receiver replacement, pro",
       "cost": "Quote by model",
       "costLowUSD": null,
       "costHighUSD": null,
-      "notes": "Angi 2026 publishes no separate capacitor band. Labor at Angi $50 to $150 per hour plus a matched microfarad part priced by model, so ask for parts and labor as separate quote lines. Verified December 2026",
+      "notes": "Angi 2026 publishes no separate capacitor or receiver band, so neither part gets an invented total here. Labor at Angi $50 to $150 per hour plus a matched part priced by model, so ask for parts and labor as separate quote lines. Verified December 2026",
       "updated": "2026-12-15"
     },
     {
@@ -798,11 +798,11 @@
       "categoryName": "Electrical Safety",
       "subcategory": "lighting",
       "keyword": "ceiling fan not spinning",
-      "item": "Pull chain or wall switch, pro",
+      "item": "Pull chain switch, pro (wall switch $90–$150)",
       "cost": "$85–$150",
       "costLowUSD": 85,
       "costHighUSD": 150,
-      "notes": "Parts only about $10 for a pull chain switch, estimated labor $75 to $140, parts plus labor total $85 to $150. Basis: Angi 2026 ceiling fan repair bands. Verified December 2026",
+      "notes": "Pull chain parts only about $10, estimated labor $75 to $140, parts plus labor total $85 to $150. A wall switch job totals $90 to $150 in the same source, which is why both figures appear. Basis: Angi 2026 ceiling fan repair bands. Verified December 2026",
       "updated": "2026-12-15"
     },
     {
@@ -10518,7 +10518,7 @@
       "cost": "$300–$1,500",
       "costLowUSD": 300,
       "costHighUSD": 1500,
-      "notes": "Parts plus labor. Standard motors land at the low end and variable-speed ECM motors at the top. Residential gas furnaces. Verified December 2026 against Angi 2026 blower motor data.",
+      "notes": "Parts plus labor. Standard motors land at the low end and variable-speed ECM motors (electronically commutated motors, the variable-speed blower type) at the top. Residential gas furnaces. Verified December 2026 against Angi 2026 blower motor data.",
       "updated": "2026-12-07"
     },
     {
@@ -21690,7 +21690,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "The starting point for any smoking stove you cannot explain: flue and smoke chamber brushed, cap checked, accessible parts inspected for blockages and damage",
+      "notes": "The starting point for any smoking stove you cannot explain: flue and smoke chamber (the widened space above the firebox where smoke gathers before entering the flue) brushed, cap checked, accessible parts inspected for blockages and damage",
       "updated": "2026-11-19"
     },
     {
@@ -22054,7 +22054,7 @@
       "cost": "$15–$40",
       "costLowUSD": 15,
       "costHighUSD": 40,
-      "notes": "Parts only, verified November 2026 from dealer listings for common models. Always replaced with the glass, never reused. Labor $0, fitted in the same job as the panel, so there is no separate labor line for this kit",
+      "notes": "Parts only, verified November 2026 from dealer listings for common models. The rope gasket kit alone lists at $11.98 to $12.98 at Home Depot; the $15 to $40 band covers kits sold with retainer clips and hardware. Always replaced with the glass, never reused. Labor $0, fitted in the same job as the panel, so there is no separate labor line for this kit",
       "updated": "2026-11-25"
     },
     {
@@ -22068,7 +22068,7 @@
       "cost": "$58.50–$285.40",
       "costLowUSD": 58.5,
       "costHighUSD": 285.4,
-      "notes": "Parts only, verified November 2026 from dealer listings: Lopi 19.25 by 9.75 inch panel $58.50, Vermont Castings Montpelier and Stratton panel $136.50, Regency panels $67 to $285.40 depending on model. Labor $0 DIY; fitted total is a dealer quote",
+      "notes": "Parts only, verified November 2026 from dealer listings: Lopi 19.25 by 9.75 inch panel $58.50, Vermont Castings Montpelier and Stratton panel $136.50, other dealer panels $67 to $285.40 depending on model, and Quadra-Fire panels $69 to $257.86 in the Nadia's Fireplace Tips listing. Labor $0 DIY; fitted total is a dealer quote",
       "updated": "2026-11-25"
     },
     {
@@ -22390,7 +22390,7 @@
       "cost": "$64-$100",
       "costLowUSD": 64,
       "costHighUSD": 100,
-      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: an eBay listing for a Honeywell M847D replacement at $63.59 and replacement motors generally listed at $75-$100, checked December 2026. Match the model number on the old actuator.",
+      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: a marketplace listing for a Honeywell M847D replacement at $63.59 and replacement motors generally listed at $75-$100, checked December 2026. Match the model number on the old actuator.",
       "updated": "2026-12-02"
     },
     {
@@ -25372,7 +25372,7 @@
       "cost": "$90–$180",
       "costLowUSD": 90,
       "costHighUSD": 180,
-      "notes": "Appliance only, no installation labor; parts plus labor total $90–$180 for a countertop swap you set in place yourself. Over-the-range and built-in replacements run $300–$700 before mounting work. Basis: HomeSymptom 2026 replacement pricing, checked December 2026",
+      "notes": "Appliance only, no installation labor; parts plus labor total $90–$180 for a countertop swap you set in place yourself. Over-the-range and built-in replacements run $300–$700 before mounting work. For a small coating chip, microwave cavity touch-up paint is a $15–$25 part where the maker approves its use, with owner labor only under that approval. Basis: HomeSymptom 2026 replacement and cavity paint pricing, checked December 2026",
       "updated": "2026-12-12"
     },
     {
@@ -26426,21 +26426,21 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Does My House Make Noises in Cold Weather? 4 Warnings",
+      "guide": "Why Does My House Make Noises in Cold Weather? 5 Warnings",
       "guideUrl": "/homeowner-basics/getting-started/why-does-my-house-make-noises-in-cold-weather/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
       "keyword": "why does my house make noises in cold weather",
-      "item": "Boiler kettling service (descale or powerflush)",
+      "item": "Boiler kettling service (descale or power flush)",
       "cost": "$250–$600",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Depends on system size and how much scale has built up on the heat exchanger. A chemical descale or powerflush, not a new boiler",
+      "notes": "Depends on system size and how much scale has built up on the heat exchanger. A chemical descale or power flush, a pumped chemical cleaning circulated through the system, not a new boiler",
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Does My House Make Noises in Cold Weather? 4 Warnings",
+      "guide": "Why Does My House Make Noises in Cold Weather? 5 Warnings",
       "guideUrl": "/homeowner-basics/getting-started/why-does-my-house-make-noises-in-cold-weather/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26454,7 +26454,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Does My House Make Noises in Cold Weather? 4 Warnings",
+      "guide": "Why Does My House Make Noises in Cold Weather? 5 Warnings",
       "guideUrl": "/homeowner-basics/getting-started/why-does-my-house-make-noises-in-cold-weather/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26468,7 +26468,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Does My House Make Noises in Cold Weather? 4 Warnings",
+      "guide": "Why Does My House Make Noises in Cold Weather? 5 Warnings",
       "guideUrl": "/homeowner-basics/getting-started/why-does-my-house-make-noises-in-cold-weather/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26482,7 +26482,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Does My House Make Noises in Cold Weather? 4 Warnings",
+      "guide": "Why Does My House Make Noises in Cold Weather? 5 Warnings",
       "guideUrl": "/homeowner-basics/getting-started/why-does-my-house-make-noises-in-cold-weather/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -32988,7 +32988,7 @@
       "cost": "$150–$250",
       "costLowUSD": 150,
       "costHighUSD": 250,
-      "notes": "Parts and labor total. The part alone is modest on common Fleck, Clack, Whirlpool, and GE style valves, so most of this figure is labor",
+      "notes": "Parts and labor total. The part alone is modest on common Fleck and Whirlpool style valves, so most of this figure is labor",
       "updated": "2026-12-09"
     },
     {
@@ -33461,10 +33461,10 @@
       "subcategory": "plumbing",
       "keyword": "dishwasher not draining completely",
       "item": "Drain hose replacement, pro",
-      "cost": "$75–$130",
+      "cost": "$75–$200",
       "costLowUSD": 75,
-      "costHighUSD": 130,
-      "notes": "Parts and labor are combined in the source band, so no separate parts-only figure is claimed, estimated labor is included, parts plus labor total $75 to $130. Applies to a standard corrugated drain hose on Whirlpool, GE, LG and Frigidaire built-in models. Basis: Angi 2026 dishwasher repair hose band. Verified December 2026",
+      "costHighUSD": 200,
+      "notes": "Parts and labor are combined in the source band, so no separate parts-only figure is claimed, estimated labor is included, parts plus labor total $75 to $200. Applies to a standard corrugated drain hose on Whirlpool, GE, LG and Frigidaire built-in models. Basis: Angi 2026 dishwasher repair hose band. Verified December 2026",
       "updated": "2026-12-15"
     },
     {
@@ -34441,10 +34441,10 @@
       "subcategory": "plumbing",
       "keyword": "frozen dishwasher drain line",
       "item": "Pro drain hose replacement (part and labor)",
-      "cost": "$75–$130",
+      "cost": "$75–$200",
       "costLowUSD": 75,
-      "costHighUSD": 130,
-      "notes": "Angi 2026 hose replacement range for inlet or drain hoses, parts and labor together. Hard access or pulling the machine can move a quote above this band",
+      "costHighUSD": 200,
+      "notes": "Parts and labor together. Angi 2026 puts hose replacement at $75 to $130, while Albert Lee Appliance puts a professional technician at $100 to $200, so this planning band spans both published ranges. Hard access or pulling the machine can move a quote above this band",
       "updated": "2026-12-09"
     },
     {
@@ -42172,7 +42172,7 @@
       "cost": "$100–$300",
       "costLowUSD": 100,
       "costHighUSD": 300,
-      "notes": "Part $10–$30; the rest is one to two hours of labor to drain the tank and pull the cold inlet. Basis: HomeGuide and ABS Pipes (November 2026) both put professional replacement at $100–$300; Angi's average is about $150. Only worth it on a tank young enough to justify keeping",
+      "notes": "Part $10–$30, the spread between the two guides: HomeGuide puts the part at $10–$20 and ABS Pipes at $10–$30. The rest is one to two hours of labor to drain the tank and pull the cold inlet. Basis: HomeGuide and ABS Pipes (November 2026) both put professional replacement at $100–$300; Angi's average is about $150. Only worth it on a tank young enough to justify keeping",
       "updated": "2026-11-19"
     },
     {
@@ -42200,7 +42200,7 @@
       "cost": "$25–$75",
       "costLowUSD": 25,
       "costHighUSD": 75,
-      "notes": "The permanent fix for the stretch that froze. Basis: Frost King 18 ft self-regulating heat cable kit $42.48 at Home Depot (November 2026); foam sleeves run about $0.50–$2 per foot. Sleeves alone sit near the low end; cable plus sleeves sit near the high end",
+      "notes": "The permanent fix for the stretch that froze. Basis: Frost King 18 ft Automatic Electric Heat Cable Kit HC18A $42.48 at Home Depot (November 2026); foam sleeves run about $0.50–$2 per foot. Sleeves alone sit near the low end; cable plus sleeves sit near the high end",
       "updated": "2026-11-19"
     },
     {
