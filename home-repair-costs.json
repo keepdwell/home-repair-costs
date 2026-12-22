@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "guidesCovered": 661,
   "rows": 3283,
   "data": [
@@ -6010,7 +6010,7 @@
       "cost": "$175–$400",
       "costLowUSD": 175,
       "costHighUSD": 400,
-      "notes": "Parts are minimal unless a cap or liner repair is needed; estimated labor covers cleaning, blockage removal, and draft checking; parts plus labor total $175–$400. Brand and model do not set this price, chimney height and access do. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "notes": "Parts are minimal unless a cap or liner repair is needed; estimated labor covers cleaning, blockage removal, and draft checking; parts plus labor total $175–$400. Brand and model do not set this price, chimney height and access do. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
       "updated": "2026-12-18"
     },
     {
@@ -6024,7 +6024,7 @@
       "cost": "$400–$750",
       "costLowUSD": 400,
       "costHighUSD": 750,
-      "notes": "Part varies widely by valve model and is the largest share; estimated labor includes manifold pressure setting and leak testing; parts plus labor total $400–$750 or more. Applies to standing pilot boilers such as Weil-McLain EG and PEG with Honeywell or Robertshaw valves. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "notes": "Part varies widely by valve model and is the largest share; estimated labor includes manifold pressure setting and leak testing; parts plus labor total $400–$750 or more. Applies to standing pilot boilers such as Weil-McLain EG and PEG with Honeywell or Robertshaw valves. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
       "updated": "2026-12-18"
     },
     {
@@ -6038,7 +6038,7 @@
       "cost": "$125–$225",
       "costLowUSD": 125,
       "costHighUSD": 225,
-      "notes": "Parts $0–$15 for cleaning supplies; estimated labor makes up the rest of the visit; parts plus labor total $125–$225. Applies to standing pilot cast iron boilers such as Weil-McLain EG and PEG series, model dependent. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "notes": "Parts $0–$15 for cleaning supplies; estimated labor makes up the rest of the visit; parts plus labor total $125–$225. Applies to standing pilot cast iron boilers such as Weil-McLain EG and PEG series, model dependent. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
       "updated": "2026-12-18"
     },
     {
@@ -6066,7 +6066,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "Part $35–$65 for a millivolt thermopile generator; estimated labor covers testing under load and replacement; parts plus labor total $200–$350. Applies to millivolt boilers without a 24 volt transformer, brand and model dependent. Basis: published 2026 pilot repair ranges, checked December 2026",
+      "notes": "Part $35–$65 for a millivolt thermopile generator; estimated labor covers testing under load and replacement; parts plus labor total $200–$350. Applies to millivolt boilers without a 24 volt transformer, brand and model dependent. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
       "updated": "2026-12-18"
     },
     {
@@ -25274,7 +25274,7 @@
       "cost": "$5–$10",
       "costLowUSD": 5,
       "costHighUSD": 10,
-      "notes": "Parts only $5–$10 for a model-matched coupler; estimated labor $0 for an owner swap from inside the cavity; parts plus labor total $5–$10. A technician visit for the same part runs about $40–$80 total. Basis: RepairOrBin part pricing and Appliance Repair Fallbrook technician pricing, checked December 2026",
+      "notes": "Parts only $5–$10 for a model-matched coupler; estimated labor $0 for an owner swap from inside the cavity; parts plus labor total $5–$10. A technician visit for the same part runs about $40–$80 total in the local Fallbrook sample, and that paid case is a seized or fused coupler, not a simple lift-off swap. Angi lists minimum service fees of $60–$100 nationally, so many owners will see a higher floor than the local sample. Basis: RepairOrBin part pricing, Appliance Repair Fallbrook technician pricing, and Angi 2026 minimum service fees, checked December 2026",
       "updated": "2026-12-16"
     },
     {
@@ -25302,7 +25302,7 @@
       "cost": "$100–$300",
       "costLowUSD": 100,
       "costHighUSD": 300,
-      "notes": "Appliance only, no installation labor; parts plus labor total $100–$300 for a countertop unit you set in place yourself. Over-the-range and built-in replacements cost more because fit, venting, and mounting enter the bill. Basis: Appliance Repair Fallbrook replacement range, checked December 2026",
+      "notes": "Appliance only, no installation labor; parts plus labor total $100–$300 for a countertop unit you set in place yourself. Over-the-range and built-in replacements cost more because fit, venting, and mounting enter the bill, so get that replacement quoted by exact model, opening size, vent route, and mounting scope rather than from a countertop price. Basis: Appliance Repair Fallbrook replacement range, checked December 2026",
       "updated": "2026-12-16"
     },
     {
