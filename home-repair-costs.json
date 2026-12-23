@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "guidesCovered": 661,
   "rows": 3283,
   "data": [
@@ -20756,7 +20756,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Whole House Humidifier Cost 2026: Bypass and Steam Priced",
+      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20770,7 +20770,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Cost 2026: Bypass and Steam Priced",
+      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20784,7 +20784,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Cost 2026: Bypass and Steam Priced",
+      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20798,7 +20798,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Cost 2026: Bypass and Steam Priced",
+      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20812,7 +20812,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Cost 2026: Bypass and Steam Priced",
+      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20822,7 +20822,7 @@
       "cost": "$1,500–$2,500",
       "costLowUSD": 1500,
       "costHighUSD": 2500,
-      "notes": "Unit $800–$1,700 plus a dedicated circuit and heavier plumbing. Running costs are the real difference, not just the install",
+      "notes": "Unit $800–$1,700 plus a dedicated circuit and heavier plumbing. Carrier steam humidifier cost sits in this same band. Running costs are the real difference, not just the install",
       "updated": "2026-11-20"
     },
     {
