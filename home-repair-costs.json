@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "guidesCovered": 661,
   "rows": 3283,
   "data": [
@@ -1632,7 +1632,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Generator Interlock Kit vs Transfer Switch: 2026 Cost",
+      "guide": "Generator Interlock vs Transfer Switch: Cost and Safety",
       "guideUrl": "/electrical-safety/breaker-panel/generator-interlock-kit-vs-transfer-switch/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -1646,7 +1646,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Generator Interlock Kit vs Transfer Switch: 2026 Cost",
+      "guide": "Generator Interlock vs Transfer Switch: Cost and Safety",
       "guideUrl": "/electrical-safety/breaker-panel/generator-interlock-kit-vs-transfer-switch/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -1660,7 +1660,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Generator Interlock Kit vs Transfer Switch: 2026 Cost",
+      "guide": "Generator Interlock vs Transfer Switch: Cost and Safety",
       "guideUrl": "/electrical-safety/breaker-panel/generator-interlock-kit-vs-transfer-switch/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -1674,7 +1674,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Generator Interlock Kit vs Transfer Switch: 2026 Cost",
+      "guide": "Generator Interlock vs Transfer Switch: Cost and Safety",
       "guideUrl": "/electrical-safety/breaker-panel/generator-interlock-kit-vs-transfer-switch/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2794,7 +2794,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Orange Electrical Outlet Meaning: The Triangle Test",
+      "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2808,7 +2808,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Orange Electrical Outlet Meaning: The Triangle Test",
+      "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2822,7 +2822,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Orange Electrical Outlet Meaning: The Triangle Test",
+      "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2836,7 +2836,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Orange Electrical Outlet Meaning: The Triangle Test",
+      "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2850,7 +2850,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Orange Electrical Outlet Meaning: The Triangle Test",
+      "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3270,7 +3270,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Reverse Polarity Outlet: It Works and That Is the Risk",
+      "guide": "Reverse Polarity Outlet Risks and Safe Fixes Explained",
       "guideUrl": "/electrical-safety/breaker-panel/reverse-polarity-outlet/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3284,7 +3284,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Reverse Polarity Outlet: It Works and That Is the Risk",
+      "guide": "Reverse Polarity Outlet Risks and Safe Fixes Explained",
       "guideUrl": "/electrical-safety/breaker-panel/reverse-polarity-outlet/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3298,7 +3298,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Reverse Polarity Outlet: It Works and That Is the Risk",
+      "guide": "Reverse Polarity Outlet Risks and Safe Fixes Explained",
       "guideUrl": "/electrical-safety/breaker-panel/reverse-polarity-outlet/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3312,7 +3312,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Reverse Polarity Outlet: It Works and That Is the Risk",
+      "guide": "Reverse Polarity Outlet Risks and Safe Fixes Explained",
       "guideUrl": "/electrical-safety/breaker-panel/reverse-polarity-outlet/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3326,7 +3326,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Reverse Polarity Outlet: It Works and That Is the Risk",
+      "guide": "Reverse Polarity Outlet Risks and Safe Fixes Explained",
       "guideUrl": "/electrical-safety/breaker-panel/reverse-polarity-outlet/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -5720,6 +5720,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Boiler Circulator Pump Not Working? 5 Signs It Is Bad",
+      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "circulator pump not working",
+      "item": "Diagnostic visit (pro)",
+      "cost": "$150–$300",
+      "costLowUSD": 150,
+      "costHighUSD": 300,
+      "notes": "Power, controls, rotor and flow checked in order, with the failed part named in writing. The visit that stops you buying a pump you do not need",
+      "updated": "2026-11-23"
+    },
+    {
+      "guide": "Boiler Circulator Pump Not Working? 5 Signs It Is Bad",
+      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "circulator pump not working",
+      "item": "Full pump replacement, installed (pro)",
+      "cost": "$450–$900",
+      "costLowUSD": 450,
+      "costHighUSD": 900,
+      "notes": "Isolation valves present and a standard Taco 007 class pump. No valves or an emergency call pushes it toward $1,500. Full ranges in our replacement-cost guide",
+      "updated": "2026-11-23"
+    },
+    {
+      "guide": "Boiler Circulator Pump Not Working? 5 Signs It Is Bad",
+      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "circulator pump not working",
+      "item": "Replacement cartridge, part only (cartridge-style pump)",
+      "cost": "$130–$180",
+      "costLowUSD": 130,
+      "costHighUSD": 180,
+      "notes": "Every moving part in one insert, part only. The fix to try first on a Taco 00 pump when the motor is dead but the body is sound. Fitting it is pro work in this guide",
+      "updated": "2026-11-23"
+    },
+    {
+      "guide": "Boiler Circulator Pump Not Working? 5 Signs It Is Bad",
+      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "circulator pump not working",
+      "item": "Run capacitor (pro, fitted)",
+      "cost": "$98–$230",
+      "costLowUSD": 98,
+      "costHighUSD": 230,
+      "notes": "The part itself is small money. The charge is the diagnosis and the safe discharge of the old one, which holds a charge after the power is off",
+      "updated": "2026-11-23"
+    },
+    {
+      "guide": "Boiler Circulator Pump Not Working? 5 Signs It Is Bad",
+      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "circulator pump not working",
+      "item": "Three-piece coupling kit (pro, fitted)",
+      "cost": "$120–$300",
+      "costLowUSD": 120,
+      "costHighUSD": 300,
+      "notes": "Spring coupler on older Bell & Gossett style pumps, with the bearing assembly checked while it is open. Cheap part, fiddly alignment, and the reason the motor can spin while nothing moves. A replacement bearing assembly is a bigger job: the part alone runs about $193",
+      "updated": "2026-11-23"
+    },
+    {
       "guide": "Boiler Circulator Pump Replacement Cost 2026: $450 to $1500",
       "guideUrl": "/heating-cooling/boiler/boiler-circulator-pump-replacement-cost/",
       "category": "heating-cooling",
@@ -6826,7 +6896,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Chimney Repair Cost in 2026: Every Masonry Repair Priced",
+      "guide": "Chimney Repair Cost 2026: Repointing & Rebuild Prices",
       "guideUrl": "/heating-cooling/fireplace-chimney/chimney-repair-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6840,7 +6910,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Chimney Repair Cost in 2026: Every Masonry Repair Priced",
+      "guide": "Chimney Repair Cost 2026: Repointing & Rebuild Prices",
       "guideUrl": "/heating-cooling/fireplace-chimney/chimney-repair-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6854,7 +6924,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Chimney Repair Cost in 2026: Every Masonry Repair Priced",
+      "guide": "Chimney Repair Cost 2026: Repointing & Rebuild Prices",
       "guideUrl": "/heating-cooling/fireplace-chimney/chimney-repair-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6868,7 +6938,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Chimney Repair Cost in 2026: Every Masonry Repair Priced",
+      "guide": "Chimney Repair Cost 2026: Repointing & Rebuild Prices",
       "guideUrl": "/heating-cooling/fireplace-chimney/chimney-repair-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6882,7 +6952,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Chimney Repair Cost in 2026: Every Masonry Repair Priced",
+      "guide": "Chimney Repair Cost 2026: Repointing & Rebuild Prices",
       "guideUrl": "/heating-cooling/fireplace-chimney/chimney-repair-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6894,76 +6964,6 @@
       "costHighUSD": 2500,
       "notes": "Priced at $8–$25 per sq ft of joint area. Quote must state square feet, joint depth ground out, and mortar type matched to your brick",
       "updated": "2026-11-20"
-    },
-    {
-      "guide": "Circulator Pump Not Working? Tell If It Is Bad in Minutes",
-      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "circulator pump not working",
-      "item": "Diagnostic visit (pro)",
-      "cost": "$150–$300",
-      "costLowUSD": 150,
-      "costHighUSD": 300,
-      "notes": "Power, controls, rotor and flow checked in order, with the failed part named in writing. The visit that stops you buying a pump you do not need",
-      "updated": "2026-11-23"
-    },
-    {
-      "guide": "Circulator Pump Not Working? Tell If It Is Bad in Minutes",
-      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "circulator pump not working",
-      "item": "Full pump replacement, installed (pro)",
-      "cost": "$450–$900",
-      "costLowUSD": 450,
-      "costHighUSD": 900,
-      "notes": "Isolation valves present and a standard Taco 007 class pump. No valves or an emergency call pushes it toward $1,500. Full ranges in our replacement-cost guide",
-      "updated": "2026-11-23"
-    },
-    {
-      "guide": "Circulator Pump Not Working? Tell If It Is Bad in Minutes",
-      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "circulator pump not working",
-      "item": "Replacement cartridge, part only (cartridge-style pump)",
-      "cost": "$130–$180",
-      "costLowUSD": 130,
-      "costHighUSD": 180,
-      "notes": "Every moving part in one insert, part only. The fix to try first on a Taco 00 pump when the motor is dead but the body is sound. Fitting it is pro work in this guide",
-      "updated": "2026-11-23"
-    },
-    {
-      "guide": "Circulator Pump Not Working? Tell If It Is Bad in Minutes",
-      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "circulator pump not working",
-      "item": "Run capacitor (pro, fitted)",
-      "cost": "$98–$230",
-      "costLowUSD": 98,
-      "costHighUSD": 230,
-      "notes": "The part itself is small money. The charge is the diagnosis and the safe discharge of the old one, which holds a charge after the power is off",
-      "updated": "2026-11-23"
-    },
-    {
-      "guide": "Circulator Pump Not Working? Tell If It Is Bad in Minutes",
-      "guideUrl": "/heating-cooling/boiler/circulator-pump-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "circulator pump not working",
-      "item": "Three-piece coupling kit (pro, fitted)",
-      "cost": "$120–$300",
-      "costLowUSD": 120,
-      "costHighUSD": 300,
-      "notes": "Spring coupler on older Bell & Gossett style pumps, with the bearing assembly checked while it is open. Cheap part, fiddly alignment, and the reason the motor can spin while nothing moves. A replacement bearing assembly is a bigger job: the part alone runs about $193",
-      "updated": "2026-11-23"
     },
     {
       "guide": "Circulator Pump Runs Constantly? Work the Control Chain",
@@ -8142,7 +8142,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Crawl Space Encapsulation Cost 2026: Included vs Upsell",
+      "guide": "Crawl Space Encapsulation Cost 2026: Average & Pricing",
       "guideUrl": "/heating-cooling/insulation-weatherization/crawl-space-encapsulation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -8156,7 +8156,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Crawl Space Encapsulation Cost 2026: Included vs Upsell",
+      "guide": "Crawl Space Encapsulation Cost 2026: Average & Pricing",
       "guideUrl": "/heating-cooling/insulation-weatherization/crawl-space-encapsulation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -8170,7 +8170,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Crawl Space Encapsulation Cost 2026: Included vs Upsell",
+      "guide": "Crawl Space Encapsulation Cost 2026: Average & Pricing",
       "guideUrl": "/heating-cooling/insulation-weatherization/crawl-space-encapsulation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -8184,7 +8184,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Crawl Space Encapsulation Cost 2026: Included vs Upsell",
+      "guide": "Crawl Space Encapsulation Cost 2026: Average & Pricing",
       "guideUrl": "/heating-cooling/insulation-weatherization/crawl-space-encapsulation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -8198,7 +8198,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Crawl Space Encapsulation Cost 2026: Included vs Upsell",
+      "guide": "Crawl Space Encapsulation Cost 2026: Average & Pricing",
       "guideUrl": "/heating-cooling/insulation-weatherization/crawl-space-encapsulation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15954,7 +15954,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Oil Furnace Puffback: What Soot Cleanup Costs in 2026",
+      "guide": "Oil Furnace Puffback: Causes Cleanup Costs and Fixes",
       "guideUrl": "/heating-cooling/boiler/oil-furnace-puffback/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15968,7 +15968,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Oil Furnace Puffback: What Soot Cleanup Costs in 2026",
+      "guide": "Oil Furnace Puffback: Causes Cleanup Costs and Fixes",
       "guideUrl": "/heating-cooling/boiler/oil-furnace-puffback/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15978,11 +15978,11 @@
       "cost": "$250–$750",
       "costLowUSD": 250,
       "costHighUSD": 750,
-      "notes": "Service call plus the usual culprits: nozzle, oil filter, electrodes adjusted or replaced, chamber cleaned out. A failed ignition transformer or a new primary control pushes toward the top of the range. The parts themselves are small: a nozzle runs about $10–$50 and a filter $15–$60 (PickHVAC 2026 oil burner pricing); the rest is the call and the labor",
+      "notes": "Service call plus nozzle, oil filter, electrodes, and chamber cleanout. A failed transformer or primary control pushes toward the top. Parts are small: a nozzle runs about $10–$50 and a filter $15–$60 (PickHVAC 2026); the rest is call and labor",
       "updated": "2026-11-19"
     },
     {
-      "guide": "Oil Furnace Puffback: What Soot Cleanup Costs in 2026",
+      "guide": "Oil Furnace Puffback: Causes Cleanup Costs and Fixes",
       "guideUrl": "/heating-cooling/boiler/oil-furnace-puffback/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15996,7 +15996,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Oil Furnace Puffback: What Soot Cleanup Costs in 2026",
+      "guide": "Oil Furnace Puffback: Causes Cleanup Costs and Fixes",
       "guideUrl": "/heating-cooling/boiler/oil-furnace-puffback/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16010,7 +16010,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Oil Furnace Puffback: What Soot Cleanup Costs in 2026",
+      "guide": "Oil Furnace Puffback: Causes Cleanup Costs and Fixes",
       "guideUrl": "/heating-cooling/boiler/oil-furnace-puffback/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16374,7 +16374,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Oil Tank Replacement Cost 2026: Priced Tank by Tank",
+      "guide": "Oil Tank Replacement Cost 2026: Above Ground Prices",
       "guideUrl": "/heating-cooling/furnace/oil-tank-replacement-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16388,7 +16388,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Oil Tank Replacement Cost 2026: Priced Tank by Tank",
+      "guide": "Oil Tank Replacement Cost 2026: Above Ground Prices",
       "guideUrl": "/heating-cooling/furnace/oil-tank-replacement-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16402,7 +16402,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Oil Tank Replacement Cost 2026: Priced Tank by Tank",
+      "guide": "Oil Tank Replacement Cost 2026: Above Ground Prices",
       "guideUrl": "/heating-cooling/furnace/oil-tank-replacement-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16416,7 +16416,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Oil Tank Replacement Cost 2026: Priced Tank by Tank",
+      "guide": "Oil Tank Replacement Cost 2026: Above Ground Prices",
       "guideUrl": "/heating-cooling/furnace/oil-tank-replacement-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16430,7 +16430,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Oil Tank Replacement Cost 2026: Priced Tank by Tank",
+      "guide": "Oil Tank Replacement Cost 2026: Above Ground Prices",
       "guideUrl": "/heating-cooling/furnace/oil-tank-replacement-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17004,7 +17004,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Pellet Stove Installation Cost 2026: Stove and Vent Priced",
+      "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-installation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17018,7 +17018,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Pellet Stove Installation Cost 2026: Stove and Vent Priced",
+      "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-installation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17032,7 +17032,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Pellet Stove Installation Cost 2026: Stove and Vent Priced",
+      "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-installation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17046,7 +17046,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Pellet Stove Installation Cost 2026: Stove and Vent Priced",
+      "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-installation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17060,7 +17060,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Pellet Stove Installation Cost 2026: Stove and Vent Priced",
+      "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-installation-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20756,7 +20756,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
+      "guide": "Whole House Humidifier Installation Cost Estimate 2026",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20770,7 +20770,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
+      "guide": "Whole House Humidifier Installation Cost Estimate 2026",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20784,7 +20784,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
+      "guide": "Whole House Humidifier Installation Cost Estimate 2026",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20798,7 +20798,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
+      "guide": "Whole House Humidifier Installation Cost Estimate 2026",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -20812,7 +20812,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Whole House Humidifier Installation Cost 2026 by Type",
+      "guide": "Whole House Humidifier Installation Cost Estimate 2026",
       "guideUrl": "/heating-cooling/furnace/whole-house-humidifier-cost/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -26776,77 +26776,77 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Snow Removal Cost 2026: Per-Visit Prices and the Break-Even",
+      "guide": "Snow Removal Cost 2026: Per-Visit Roof and Seasonal",
       "guideUrl": "/outdoor-exterior/snow-ice/snow-removal-cost/",
       "category": "outdoor-exterior",
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Full service visit with walkway and steps handwork (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
+      "item": "Full service visit with walkway and steps handwork",
       "cost": "$65–$150 per visit",
       "costLowUSD": 65,
       "costHighUSD": 150,
-      "notes": "Handwork is the difference. Confirm whether salting is included or billed per application, commonly $15–$40 extra. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
+      "notes": "Handwork is the difference. Confirm whether salting is included or billed per application, commonly $15–$40 extra.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Snow Removal Cost 2026: Per-Visit Prices and the Break-Even",
+      "guide": "Snow Removal Cost 2026: Per-Visit Roof and Seasonal",
       "guideUrl": "/outdoor-exterior/snow-ice/snow-removal-cost/",
       "category": "outdoor-exterior",
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Plow visit, standard driveway, driveway only (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
+      "item": "Plow visit, standard driveway, driveway only",
       "cost": "$45–$85 per visit",
       "costLowUSD": 45,
       "costHighUSD": 85,
-      "notes": "Per-push pricing. Trigger depth and driveway length move you inside the range; steep, curved, or gravel drives sit at the top. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
+      "notes": "Per-push pricing. Trigger depth and driveway length move you inside the range; steep, curved, or gravel drives sit at the top.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Snow Removal Cost 2026: Per-Visit Prices and the Break-Even",
+      "guide": "Snow Removal Cost 2026: Per-Visit Roof and Seasonal",
       "guideUrl": "/outdoor-exterior/snow-ice/snow-removal-cost/",
       "category": "outdoor-exterior",
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Roof snow removal by a crew (Source: Angi roof snow guide; Fixr ice dam figures)",
+      "item": "Roof snow removal by a crew",
       "cost": "$250–$600 per visit",
       "costLowUSD": 250,
       "costHighUSD": 600,
-      "notes": "Priced separately from driveway work, often per hour for a crew. Ice dam steaming is a different service at $400–$600 per hour. Source: Angi 2026 roof snow removal guide; Fixr ice dam removal figures.",
+      "notes": "Priced separately from driveway work, often per hour for a crew. Ice dam steaming is a different service at $400–$600 per hour.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Snow Removal Cost 2026: Per-Visit Prices and the Break-Even",
+      "guide": "Snow Removal Cost 2026: Per-Visit Roof and Seasonal",
       "guideUrl": "/outdoor-exterior/snow-ice/snow-removal-cost/",
       "category": "outdoor-exterior",
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Seasonal contract, heavy-snow or long rural driveway (Source: Angi and Lawn Love ranges; custom quotes)",
+      "item": "Seasonal contract, heavy-snow or long rural driveway",
       "cost": "$800–$1,400+ per season",
       "costLowUSD": 800,
       "costHighUSD": 1400,
-      "notes": "Longer routes, more time per pass, and more visits. Custom-quoted; no published national range covers the longest drives. Get the cap, overage rate, and windrow policy in writing. Source: Angi and Lawn Love seasonal ranges as the published floor; the long-drive figure itself is custom-quoted.",
+      "notes": "Longer routes, more time per pass, and more visits. Custom-quoted; no published national range covers the longest drives. Get the cap, overage rate, and windrow policy in writing. The long-drive figure itself is custom-quoted.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Snow Removal Cost 2026: Per-Visit Prices and the Break-Even",
+      "guide": "Snow Removal Cost 2026: Per-Visit Roof and Seasonal",
       "guideUrl": "/outdoor-exterior/snow-ice/snow-removal-cost/",
       "category": "outdoor-exterior",
       "categoryName": "Outdoor & Exterior",
       "subcategory": "snow-ice",
       "keyword": "snow removal cost",
-      "item": "Seasonal contract, moderate-snow market (Source: Angi, HomeGuide, and Lawn Love 2026 figures)",
+      "item": "Seasonal contract, moderate-snow market",
       "cost": "$350–$750 per season",
       "costLowUSD": 350,
       "costHighUSD": 750,
-      "notes": "Usually Nov to Apr with a stated trigger and a visit cap or per-visit overage. Divide by your per-visit quote to find break-even visits. Source: Angi, HomeGuide, and Lawn Love 2026 figures.",
+      "notes": "Usually Nov to Apr with a stated trigger and a visit cap or per-visit overage. Divide by your per-visit quote to find break-even visits.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Are Gutter Guards Worth It? 2026 Costs and Break-Even Math",
+      "guide": "Are Gutter Guards Worth the Cost in 2026? Pros & Cons",
       "guideUrl": "/roof-drainage/gutters/are-gutter-guards-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -26860,7 +26860,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Are Gutter Guards Worth It? 2026 Costs and Break-Even Math",
+      "guide": "Are Gutter Guards Worth the Cost in 2026? Pros & Cons",
       "guideUrl": "/roof-drainage/gutters/are-gutter-guards-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -26874,7 +26874,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Are Gutter Guards Worth It? 2026 Costs and Break-Even Math",
+      "guide": "Are Gutter Guards Worth the Cost in 2026? Pros & Cons",
       "guideUrl": "/roof-drainage/gutters/are-gutter-guards-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -26888,7 +26888,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Are Gutter Guards Worth It? 2026 Costs and Break-Even Math",
+      "guide": "Are Gutter Guards Worth the Cost in 2026? Pros & Cons",
       "guideUrl": "/roof-drainage/gutters/are-gutter-guards-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -26902,7 +26902,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Are Gutter Guards Worth It? 2026 Costs and Break-Even Math",
+      "guide": "Are Gutter Guards Worth the Cost in 2026? Pros & Cons",
       "guideUrl": "/roof-drainage/gutters/are-gutter-guards-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28120,7 +28120,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "French Drain Cost 2026: All Five Types Priced and Compared",
+      "guide": "French Drain Installation Cost 2026: Yard & Basement Prices",
       "guideUrl": "/roof-drainage/basement-water/french-drain-cost/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28134,7 +28134,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "French Drain Cost 2026: All Five Types Priced and Compared",
+      "guide": "French Drain Installation Cost 2026: Yard & Basement Prices",
       "guideUrl": "/roof-drainage/basement-water/french-drain-cost/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28148,7 +28148,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "French Drain Cost 2026: All Five Types Priced and Compared",
+      "guide": "French Drain Installation Cost 2026: Yard & Basement Prices",
       "guideUrl": "/roof-drainage/basement-water/french-drain-cost/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28162,7 +28162,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "French Drain Cost 2026: All Five Types Priced and Compared",
+      "guide": "French Drain Installation Cost 2026: Yard & Basement Prices",
       "guideUrl": "/roof-drainage/basement-water/french-drain-cost/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28176,7 +28176,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "French Drain Cost 2026: All Five Types Priced and Compared",
+      "guide": "French Drain Installation Cost 2026: Yard & Basement Prices",
       "guideUrl": "/roof-drainage/basement-water/french-drain-cost/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31116,7 +31116,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Sump Pump Airlock? Your Pump Runs but Moves No Water",
+      "guide": "Sump Pump Airlock: How to Fix It Step by Step Guide",
       "guideUrl": "/roof-drainage/basement-water/sump-pump-airlock/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31130,7 +31130,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Sump Pump Airlock? Your Pump Runs but Moves No Water",
+      "guide": "Sump Pump Airlock: How to Fix It Step by Step Guide",
       "guideUrl": "/roof-drainage/basement-water/sump-pump-airlock/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31144,7 +31144,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Sump Pump Airlock? Your Pump Runs but Moves No Water",
+      "guide": "Sump Pump Airlock: How to Fix It Step by Step Guide",
       "guideUrl": "/roof-drainage/basement-water/sump-pump-airlock/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31158,7 +31158,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Sump Pump Airlock? Your Pump Runs but Moves No Water",
+      "guide": "Sump Pump Airlock: How to Fix It Step by Step Guide",
       "guideUrl": "/roof-drainage/basement-water/sump-pump-airlock/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31662,76 +31662,6 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Water Dripping Behind Your Gutter? The Drip-Edge Gap",
-      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "gutters",
-      "keyword": "water dripping behind gutter",
-      "item": "Fascia board replacement",
-      "cost": "$5–$22 per ft",
-      "costLowUSD": 5,
-      "costHighUSD": 22,
-      "notes": "Installed, spanning the two national guides: HomeGuide $5–$12 per ft, Angi $7–$22 per ft (average about $14.60). The board itself is cheap and the labor is not. Aluminum fascia cover, painting, and any rafter-tail sistering are extra",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Dripping Behind Your Gutter? The Drip-Edge Gap",
-      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "gutters",
-      "keyword": "water dripping behind gutter",
-      "item": "Full seamless gutter replacement, if the run is spent",
-      "cost": "$7–$15 per ft",
-      "costLowUSD": 7,
-      "costHighUSD": 15,
-      "notes": "Only worth pricing if the existing gutter is dented, rusted, or pitched beyond correction. A sound gutter almost never needs replacing to cure a behind-the-gutter drip. Basis: Angi puts installed seamless aluminum at $9–$13 per ft, HomeGuide at $10–$20, Fixr at $7–$13, and GutterGuardLabs at $7–$15 (checked November 2026)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Dripping Behind Your Gutter? The Drip-Edge Gap",
-      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "gutters",
-      "keyword": "water dripping behind gutter",
-      "item": "Gutter apron flashing, DIY materials only",
-      "cost": "$3–$10 per ft",
-      "costLowUSD": 3,
-      "costHighUSD": 10,
-      "notes": "Materials only, per Angi (updated July 2026), which puts gutter apron material at $3–$10 per linear foot. Add roofing nails and a tube of roofing cement for laps and you have the whole materials list for most runs",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Dripping Behind Your Gutter? The Drip-Edge Gap",
-      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "gutters",
-      "keyword": "water dripping behind gutter",
-      "item": "Gutter apron retrofit, professionally installed",
-      "cost": "$8–$15 per ft",
-      "costLowUSD": 8,
-      "costHighUSD": 15,
-      "notes": "Priced per eave, not per house. Two-story access, steep pitch, and having to lift brittle shingles all push toward the top of the range. Basis: Angi puts apron material at $3–$10 per linear foot and pro labor at $45–$75 per hour, which lands a typical eave in this band",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Dripping Behind Your Gutter? The Drip-Edge Gap",
-      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "gutters",
-      "keyword": "water dripping behind gutter",
-      "item": "Raise and rehang one gutter run",
-      "cost": "$150–$400 per run",
-      "costLowUSD": 150,
-      "costHighUSD": 400,
-      "notes": "Covers new hidden hangers at proper spacing and resetting the slope. Costs more if the old spikes have torn the fascia or the run needs new sections. Basis: re-hanging runs $200–$450 per run (GutterGuardLabs, checked November 2026); Angi puts aluminum gutter repairs at $150–$400, and a slope adjustment alone at $80–$250 (Modernize)",
-      "updated": "2026-11-20"
-    },
-    {
       "guide": "Water Dripping From Your Soffit? Read the Timing and Find It",
       "guideUrl": "/roof-drainage/roof/water-dripping-from-soffit/",
       "category": "roof-drainage",
@@ -31802,7 +31732,77 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water-Powered Backup Sump Pump Worth It? The 3-Day Test",
+      "guide": "Water Running Behind the Gutter? Real Causes and Fixes",
+      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "gutters",
+      "keyword": "water dripping behind gutter",
+      "item": "Fascia board replacement",
+      "cost": "$5–$22 per ft",
+      "costLowUSD": 5,
+      "costHighUSD": 22,
+      "notes": "Installed, spanning the two national guides: HomeGuide $5–$12 per ft, Angi $7–$22 per ft (average about $14.60). The board itself is cheap and the labor is not. Aluminum fascia cover, painting, and any rafter-tail sistering are extra",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Water Running Behind the Gutter? Real Causes and Fixes",
+      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "gutters",
+      "keyword": "water dripping behind gutter",
+      "item": "Full seamless gutter replacement, if the run is spent",
+      "cost": "$7–$15 per ft",
+      "costLowUSD": 7,
+      "costHighUSD": 15,
+      "notes": "Only worth pricing if the existing gutter is dented, rusted, or pitched beyond correction. A sound gutter almost never needs replacing to cure a behind-the-gutter drip. Basis: Angi puts installed seamless aluminum at $9–$13 per ft, HomeGuide at $10–$20, Fixr at $7–$13, and GutterGuardLabs at $7–$15 (checked November 2026)",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Water Running Behind the Gutter? Real Causes and Fixes",
+      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "gutters",
+      "keyword": "water dripping behind gutter",
+      "item": "Gutter apron flashing, DIY materials only",
+      "cost": "$3–$10 per ft",
+      "costLowUSD": 3,
+      "costHighUSD": 10,
+      "notes": "Materials only, per Angi (updated July 2026), which puts gutter apron material at $3–$10 per linear foot. Add roofing nails and a tube of roofing cement for laps and you have the whole materials list for most runs",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Water Running Behind the Gutter? Real Causes and Fixes",
+      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "gutters",
+      "keyword": "water dripping behind gutter",
+      "item": "Gutter apron retrofit, professionally installed",
+      "cost": "$8–$15 per ft",
+      "costLowUSD": 8,
+      "costHighUSD": 15,
+      "notes": "Priced per eave, not per house. Two-story access, steep pitch, and having to lift brittle shingles all push toward the top of the range. Basis: Angi puts apron material at $3–$10 per linear foot and pro labor at $45–$75 per hour, which lands a typical eave in this band",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Water Running Behind the Gutter? Real Causes and Fixes",
+      "guideUrl": "/roof-drainage/gutters/water-dripping-behind-gutter/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "gutters",
+      "keyword": "water dripping behind gutter",
+      "item": "Raise and rehang one gutter run",
+      "cost": "$150–$400 per run",
+      "costLowUSD": 150,
+      "costHighUSD": 400,
+      "notes": "Covers new hidden hangers at proper spacing and resetting the slope. Costs more if the old spikes have torn the fascia or the run needs new sections. Basis: re-hanging runs $200–$450 per run (GutterGuardLabs, checked November 2026); Angi puts aluminum gutter repairs at $150–$400, and a slope adjustment alone at $80–$250 (Modernize)",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Water-Powered Backup Sump Pump Worth It? Costs and Fit",
       "guideUrl": "/roof-drainage/basement-water/water-powered-backup-sump-pump-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31816,7 +31816,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Water-Powered Backup Sump Pump Worth It? The 3-Day Test",
+      "guide": "Water-Powered Backup Sump Pump Worth It? Costs and Fit",
       "guideUrl": "/roof-drainage/basement-water/water-powered-backup-sump-pump-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31830,7 +31830,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Water-Powered Backup Sump Pump Worth It? The 3-Day Test",
+      "guide": "Water-Powered Backup Sump Pump Worth It? Costs and Fit",
       "guideUrl": "/roof-drainage/basement-water/water-powered-backup-sump-pump-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31844,7 +31844,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Water-Powered Backup Sump Pump Worth It? The 3-Day Test",
+      "guide": "Water-Powered Backup Sump Pump Worth It? Costs and Fit",
       "guideUrl": "/roof-drainage/basement-water/water-powered-backup-sump-pump-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -31858,7 +31858,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Water-Powered Backup Sump Pump Worth It? The 3-Day Test",
+      "guide": "Water-Powered Backup Sump Pump Worth It? Costs and Fit",
       "guideUrl": "/roof-drainage/basement-water/water-powered-backup-sump-pump-worth-it/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -32292,76 +32292,6 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Air in Your Water Lines: Why Faucets Sputter on a Well",
-      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "air in well water lines",
-      "item": "Check valve replacement",
-      "cost": "$200–$600",
-      "costLowUSD": 200,
-      "costHighUSD": 600,
-      "notes": "The valve itself is a $20–$60 part; nearly all of the bill is pulling the pump to reach it, so deeper wells cost more",
-      "updated": "2026-11-16"
-    },
-    {
-      "guide": "Air in Your Water Lines: Why Faucets Sputter on a Well",
-      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "air in well water lines",
-      "item": "Drop pipe repair or replacement",
-      "cost": "$300–$1,200",
-      "costLowUSD": 300,
-      "costHighUSD": 1200,
-      "notes": "Pull the pump, replace the cracked section or the full run. The pipe itself runs $1–$3 per foot of depth; the rest is the pump pull and labor",
-      "updated": "2026-11-16"
-    },
-    {
-      "guide": "Air in Your Water Lines: Why Faucets Sputter on a Well",
-      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "air in well water lines",
-      "item": "Lowering the pump in the well",
-      "cost": "$600–$1,800",
-      "costLowUSD": 600,
-      "costHighUSD": 1800,
-      "notes": "For drawdown problems. Roughly $500–$1,500 of the bill is pull and reset labor, priced by depth, plus the added drop pipe and cable. Not possible if the pump is already near the bottom",
-      "updated": "2026-11-16"
-    },
-    {
-      "guide": "Air in Your Water Lines: Why Faucets Sputter on a Well",
-      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "air in well water lines",
-      "item": "Pressure tank replacement",
-      "cost": "$350–$1,100",
-      "costLowUSD": 350,
-      "costHighUSD": 1100,
-      "notes": "Fitted, depending on tank size: the tank itself is typically $150–$400 and labor $125–$200 (Angi), with large tanks priced at $10–$15 per gallon of capacity. A failed bladder cannot be repaired; the tank is replaced whole",
-      "updated": "2026-11-16"
-    },
-    {
-      "guide": "Air in Your Water Lines: Why Faucets Sputter on a Well",
-      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "air in well water lines",
-      "item": "Vented aeration system (for methane / dissolved gas)",
-      "cost": "$1,500–$3,500",
-      "costLowUSD": 1500,
-      "costHighUSD": 3500,
-      "notes": "Fitted, with the vent run outdoors and a repressurization pump included. A simple vented well cap runs $75–$250 fitted and handles low gas levels",
-      "updated": "2026-11-16"
-    },
-    {
       "guide": "Ants in Your Well Pressure Switch? Why the Pump Stopped",
       "guideUrl": "/water-waste/well-water/ants-in-well-pressure-switch/",
       "category": "water-waste",
@@ -32724,6 +32654,76 @@
       "costHighUSD": 450,
       "notes": "Should include sealing the system, running the test, marking every leak point and a written list of what was found",
       "updated": "2026-11-20"
+    },
+    {
+      "guide": "Best Way to Insulate Water Pipes to Prevent Freezing",
+      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "how to insulate water pipes to prevent freezing",
+      "item": "Elastomeric rubber sleeves, 6 ft lengths",
+      "cost": "$6–$12 each",
+      "costLowUSD": 6,
+      "costHighUSD": 12,
+      "notes": "Costs more per length than foam and earns it in damp crawl spaces and on cold lines that sweat in summer; flexible, closed-cell, and the seams glue shut for a true vapor seal",
+      "updated": "2026-11-19"
+    },
+    {
+      "guide": "Best Way to Insulate Water Pipes to Prevent Freezing",
+      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "how to insulate water pipes to prevent freezing",
+      "item": "Fiberglass pipe wrap (25 ft roll) plus foam tape",
+      "cost": "$12–$22",
+      "costLowUSD": 12,
+      "costHighUSD": 22,
+      "notes": "The wrap handles odd shapes and the hot zone near a water-heater flue where foam cannot go; the foam tape, about $6–$10 a roll on its own, is what covers valves, tees and meter fittings",
+      "updated": "2026-11-19"
+    },
+    {
+      "guide": "Best Way to Insulate Water Pipes to Prevent Freezing",
+      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "how to insulate water pipes to prevent freezing",
+      "item": "Plumber: insulate and heat-tape the worst runs, or re-route one problem line",
+      "cost": "$300–$1,500",
+      "costLowUSD": 300,
+      "costHighUSD": 1500,
+      "notes": "Wrapping and taping by the hour runs a few hundred dollars; re-routing a line out of an exterior wall into the warm envelope is the top of the range and the end of the problem",
+      "updated": "2026-11-19"
+    },
+    {
+      "guide": "Best Way to Insulate Water Pipes to Prevent Freezing",
+      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "how to insulate water pipes to prevent freezing",
+      "item": "Polyethylene foam sleeves, pre-slit, 6 ft lengths",
+      "cost": "$1–$7 each",
+      "costLowUSD": 1,
+      "costHighUSD": 7,
+      "notes": "The default buy. Half-inch wall for semi-heated basements; the thickest foam wall stocked, 1/2 inch, for vented crawl spaces, attics and garages. For more, step up to elastomeric rubber; most houses need 8–20 lengths for the exposed runs",
+      "updated": "2026-11-19"
+    },
+    {
+      "guide": "Best Way to Insulate Water Pipes to Prevent Freezing",
+      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "how to insulate water pipes to prevent freezing",
+      "item": "Self-regulating heat cable kit, 12–24 ft",
+      "cost": "$25–$110",
+      "costLowUSD": 25,
+      "costHighUSD": 110,
+      "notes": "For the runs a sleeve cannot save: previously frozen lines and the coldest crawl-space corners. Goes on the pipe first, covered with the insulation its maker specifies (1/2-inch fiberglass with a vapor seal for EasyHeat cables), never a foam sleeve unless that cable's manual allows it; plugged into a GFCI outlet",
+      "updated": "2026-11-19"
     },
     {
       "guide": "Black Slime in the Toilet Tank? Mold or Manganese or Flapper",
@@ -33451,6 +33451,76 @@
       "costLowUSD": 4500,
       "costHighUSD": 8000,
       "notes": "The most common job; one story and an open basement or crawlspace sit at the low end",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
+      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming out of dishwasher air gap",
+      "item": "Appliance technician to replace the inlet valve",
+      "cost": "$175–$325",
+      "costLowUSD": 175,
+      "costHighUSD": 325,
+      "notes": "Mostly labor and the service call; the part itself is the cheap line on the invoice. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
+      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming out of dishwasher air gap",
+      "item": "Clean the air gap and clear the large drain hose (DIY)",
+      "cost": "$0–$15",
+      "costLowUSD": 0,
+      "costHighUSD": 15,
+      "notes": "Free if you own a bottle brush; a few dollars for hose clamps or a zip tie. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
+      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming out of dishwasher air gap",
+      "item": "Plumber to clear the kitchen drain line",
+      "cost": "$110–$275",
+      "costLowUSD": 110,
+      "costHighUSD": 275,
+      "notes": "For when the sink drains slowly too. The clog lives past the dishwasher plumbing. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
+      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming out of dishwasher air gap",
+      "item": "Replacement air gap (part only)",
+      "cost": "$10–$30",
+      "costLowUSD": 10,
+      "costHighUSD": 30,
+      "notes": "Only needed if the body is cracked. A standard Home Depot listing checked for this guide was $13.48, inside this part-only range. Replacement alone rarely fixes overflow. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
+      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming out of dishwasher air gap",
+      "item": "Water inlet valve (part only)",
+      "cost": "$25–$75",
+      "costLowUSD": 25,
+      "costHighUSD": 75,
+      "notes": "Priced by model number. Most OEM valves list $38–$52; a few run higher, to about $92 for some Bosch models, and aftermarket copies run under $15. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -35596,6 +35666,76 @@
       "updated": "2026-12-11"
     },
     {
+      "guide": "House Smells Like Sewer When It Rains? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewer smell when it rains",
+      "item": "Camera inspection of the sewer lateral",
+      "cost": "$250–$550",
+      "costLowUSD": 250,
+      "costHighUSD": 550,
+      "notes": "Should include the recorded video and a written location/depth report for any defect found (Angi; HomeGuide)",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "House Smells Like Sewer When It Rains? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewer smell when it rains",
+      "item": "Peppermint test (DIY) or smoke test (pro)",
+      "cost": "$5–$10 DIY · $250–$500 pro",
+      "costLowUSD": 5,
+      "costHighUSD": 10,
+      "notes": "Peppermint oil and a helper cost almost nothing; a smoke test price depends on house size and access",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "House Smells Like Sewer When It Rains? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewer smell when it rains",
+      "item": "Refill every trap, add mineral oil to slow evaporation",
+      "cost": "$0–$5",
+      "costLowUSD": 0,
+      "costHighUSD": 5,
+      "notes": "Free with tap water; a bottle of mineral oil covers every rarely used drain in the house",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "House Smells Like Sewer When It Rains? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewer smell when it rains",
+      "item": "Roof vent clearing",
+      "cost": "$0–$50 DIY · $150–$350 pro",
+      "costLowUSD": 0,
+      "costHighUSD": 50,
+      "notes": "Leaves and soft blockages hose out; a sagging vent run in the attic that holds water costs more to re-pitch",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "House Smells Like Sewer When It Rains? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "sewer smell when it rains",
+      "item": "Toilet wax ring replacement",
+      "cost": "$10–$15 DIY · $50–$300 pro",
+      "costLowUSD": 10,
+      "costHighUSD": 15,
+      "notes": "The ring is cheap; the pro price covers pulling, scraping the flange, and resetting the toilet",
+      "updated": "2026-11-20"
+    },
+    {
       "guide": "How a Septic System Works: What Year One Costs in 2026",
       "guideUrl": "/water-waste/septic-system/how-does-a-septic-system-work/",
       "category": "water-waste",
@@ -35804,6 +35944,76 @@
       "costHighUSD": 1200,
       "notes": "For pumped systems; effluent pumps are wear parts on a 10 to 20 year clock (EPA). Grinder pumps, which handle raw sewage, run $1,500–$3,000+ installed and are a different job",
       "updated": "2026-11-16"
+    },
+    {
+      "guide": "How Much Does It Cost to Drill a Water Well in 2026?",
+      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "well drilling cost",
+      "item": "Complete well system, typical house",
+      "cost": "$6,000–$15,000",
+      "costLowUSD": 6000,
+      "costHighUSD": 15000,
+      "notes": "Drilling plus pump, pressure tank, trenching, electrical, permits and testing. Source: Angi and HomeGuide complete-well figures named in this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "How Much Does It Cost to Drill a Water Well in 2026?",
+      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "well drilling cost",
+      "item": "Deep or hard-rock well, complete",
+      "cost": "$15,000–$25,000+",
+      "costLowUSD": 15000,
+      "costHighUSD": 25000,
+      "notes": "Wells past 300 feet, slow drilling in granite, or a low-yield fix added on. Source: HomeGuide deep-well figures named in this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "How Much Does It Cost to Drill a Water Well in 2026?",
+      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "well drilling cost",
+      "item": "Drilling only, per foot (hole and casing)",
+      "cost": "$25–$65 per foot",
+      "costLowUSD": 25,
+      "costHighUSD": 65,
+      "notes": "Sand and gravel sit at the low end; granite and hard bedrock at the high end. In the hardest formations and priciest areas the rate can reach $85 a foot. Source: Angi and HomeGuide well drilling cost guides named in this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "How Much Does It Cost to Drill a Water Well in 2026?",
+      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "well drilling cost",
+      "item": "Hydrofracturing a low-yield well",
+      "cost": "$1,500–$3,000",
+      "costLowUSD": 1500,
+      "costHighUSD": 3000,
+      "notes": "One rescue option when a finished well does not produce enough water; success runs 70–97% in suitable bedrock. Source: unverified planning figure, no source named in this guide for hydrofracturing.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "How Much Does It Cost to Drill a Water Well in 2026?",
+      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "well drilling cost",
+      "item": "Submersible pump and pressure tank, installed",
+      "cost": "$1,500–$4,000",
+      "costLowUSD": 1500,
+      "costHighUSD": 4000,
+      "notes": "Pump size grows with depth; a deep well needs a stronger, pricier pump. A package price: replacing the pump alone commonly runs $973–$2,822 for a typical house. Source: Angi well pump figures named in this guide, aligned to the $973 to $2,822 typical band.",
+      "updated": "2026-11-20"
     },
     {
       "guide": "How Much Does It Cost to Run Heat Tape in 2026? Real Math",
@@ -36209,76 +36419,6 @@
       "costLowUSD": 60,
       "costHighUSD": 250,
       "notes": "Materials for the area over a typical tank. About R-10 for 2 inches, roughly equal to 2 extra feet of soil cover, and it does not rot or blow away",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How to Insulate Water Pipes to Prevent Freezing at 20°F",
-      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how to insulate water pipes to prevent freezing",
-      "item": "Elastomeric rubber sleeves, 6 ft lengths",
-      "cost": "$6–$12 each",
-      "costLowUSD": 6,
-      "costHighUSD": 12,
-      "notes": "Costs more per length than foam and earns it in damp crawl spaces and on cold lines that sweat in summer; flexible, closed-cell, and the seams glue shut for a true vapor seal",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How to Insulate Water Pipes to Prevent Freezing at 20°F",
-      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how to insulate water pipes to prevent freezing",
-      "item": "Fiberglass pipe wrap (25 ft roll) plus foam tape",
-      "cost": "$12–$22",
-      "costLowUSD": 12,
-      "costHighUSD": 22,
-      "notes": "The wrap handles odd shapes and the hot zone near a water-heater flue where foam cannot go; the foam tape, about $6–$10 a roll on its own, is what covers valves, tees and meter fittings",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How to Insulate Water Pipes to Prevent Freezing at 20°F",
-      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how to insulate water pipes to prevent freezing",
-      "item": "Plumber: insulate and heat-tape the worst runs, or re-route one problem line",
-      "cost": "$300–$1,500",
-      "costLowUSD": 300,
-      "costHighUSD": 1500,
-      "notes": "Wrapping and taping by the hour runs a few hundred dollars; re-routing a line out of an exterior wall into the warm envelope is the top of the range and the end of the problem",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How to Insulate Water Pipes to Prevent Freezing at 20°F",
-      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how to insulate water pipes to prevent freezing",
-      "item": "Polyethylene foam sleeves, pre-slit, 6 ft lengths",
-      "cost": "$1–$7 each",
-      "costLowUSD": 1,
-      "costHighUSD": 7,
-      "notes": "The default buy. Half-inch wall for semi-heated basements; the thickest foam wall stocked, 1/2 inch, for vented crawl spaces, attics and garages. For more, step up to elastomeric rubber; most houses need 8–20 lengths for the exposed runs",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How to Insulate Water Pipes to Prevent Freezing at 20°F",
-      "guideUrl": "/water-waste/plumbing/how-to-insulate-water-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how to insulate water pipes to prevent freezing",
-      "item": "Self-regulating heat cable kit, 12–24 ft",
-      "cost": "$25–$110",
-      "costLowUSD": 25,
-      "costHighUSD": 110,
-      "notes": "For the runs a sleeve cannot save: previously frozen lines and the coldest crawl-space corners. Goes on the pipe first, covered with the insulation its maker specifies (1/2-inch fiberglass with a vapor seal for EasyHeat cables), never a foam sleeve unless that cable's manual allows it; plugged into a GFCI outlet",
       "updated": "2026-11-19"
     },
     {
@@ -36954,7 +37094,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Hydro Jetting Cost 2026: When the Jet Beats the Snake",
+      "guide": "Hydro Jetting Cost 2026: Average Price and When It Pays",
       "guideUrl": "/water-waste/plumbing/hydro-jetting-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -36968,7 +37108,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Hydro Jetting Cost 2026: When the Jet Beats the Snake",
+      "guide": "Hydro Jetting Cost 2026: Average Price and When It Pays",
       "guideUrl": "/water-waste/plumbing/hydro-jetting-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -36982,7 +37122,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Hydro Jetting Cost 2026: When the Jet Beats the Snake",
+      "guide": "Hydro Jetting Cost 2026: Average Price and When It Pays",
       "guideUrl": "/water-waste/plumbing/hydro-jetting-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -36992,11 +37132,11 @@
       "cost": "$450–$800",
       "costLowUSD": 450,
       "costHighUSD": 800,
-      "notes": "Angi prices hydro jetting for roots at $400–$900; the post range sits inside it as the bundled same-visit price. A cutting head or chain first, then jetting to flush and scour; ask for both prices in writing before work starts",
+      "notes": "Angi prices hydro jetting for roots at $400–$900. A cutting head or chain first, then jetting to flush and scour; ask for both prices in writing before work starts",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Hydro Jetting Cost 2026: When the Jet Beats the Snake",
+      "guide": "Hydro Jetting Cost 2026: Average Price and When It Pays",
       "guideUrl": "/water-waste/plumbing/hydro-jetting-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37006,11 +37146,11 @@
       "cost": "$200–$500",
       "costLowUSD": 200,
       "costHighUSD": 500,
-      "notes": "HomeGuide prices a sewer camera inspection at $125–$750 depending on access; the camera-only anchor is $250–$500, so the $200 floor sits $50 below it. Sometimes discounted or credited when the same company does the cleaning",
+      "notes": "HomeGuide prices a sewer camera inspection at $125–$750 depending on access. Sometimes discounted or credited when the same company does the cleaning",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Hydro Jetting Cost 2026: When the Jet Beats the Snake",
+      "guide": "Hydro Jetting Cost 2026: Average Price and When It Pays",
       "guideUrl": "/water-waste/plumbing/hydro-jetting-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37020,7 +37160,7 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "Angi prices snaking a main sewer line at $100–$400; the post range sits inside it and inside the $150–$350 drain-visit anchor. Punches a path through a clog but leaves the wall coating behind",
+      "notes": "Angi prices snaking a main sewer line at $100–$400. Punches a path through a clog but leaves the wall coating behind",
       "updated": "2026-11-20"
     },
     {
@@ -37234,7 +37374,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Kitchen Sink Draining Slowly? Clear Grease Clogs Right",
+      "guide": "Kitchen Sink Draining Slow? Fix the Clog in Minutes",
       "guideUrl": "/water-waste/plumbing/kitchen-sink-draining-slow/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37248,7 +37388,7 @@
       "updated": "2026-12-15"
     },
     {
-      "guide": "Kitchen Sink Draining Slowly? Clear Grease Clogs Right",
+      "guide": "Kitchen Sink Draining Slow? Fix the Clog in Minutes",
       "guideUrl": "/water-waste/plumbing/kitchen-sink-draining-slow/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37262,7 +37402,7 @@
       "updated": "2026-12-15"
     },
     {
-      "guide": "Kitchen Sink Draining Slowly? Clear Grease Clogs Right",
+      "guide": "Kitchen Sink Draining Slow? Fix the Clog in Minutes",
       "guideUrl": "/water-waste/plumbing/kitchen-sink-draining-slow/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37276,7 +37416,7 @@
       "updated": "2026-12-15"
     },
     {
-      "guide": "Kitchen Sink Draining Slowly? Clear Grease Clogs Right",
+      "guide": "Kitchen Sink Draining Slow? Fix the Clog in Minutes",
       "guideUrl": "/water-waste/plumbing/kitchen-sink-draining-slow/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37290,7 +37430,7 @@
       "updated": "2026-12-15"
     },
     {
-      "guide": "Kitchen Sink Draining Slowly? Clear Grease Clogs Right",
+      "guide": "Kitchen Sink Draining Slow? Fix the Clog in Minutes",
       "guideUrl": "/water-waste/plumbing/kitchen-sink-draining-slow/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -37707,76 +37847,6 @@
       "costLowUSD": 0,
       "costHighUSD": 35,
       "notes": "Chain and water-level fixes cost nothing. A universal flapper runs about $5 to $14 and a fill valve about $12 to $25 at a hardware store",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "New Washing Machine Overflows the Standpipe? Clog or Size",
-      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "new washing machine overflows standpipe",
-      "item": "Camera inspection of the branch line",
-      "cost": "$100–$300",
-      "costLowUSD": 100,
-      "costHighUSD": 300,
-      "notes": "Sometimes folded into a cleaning visit; worth it when the clog keeps coming back or the line is cast iron",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "New Washing Machine Overflows the Standpipe? Clog or Size",
-      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "new washing machine overflows standpipe",
-      "item": "DIY trap cleanout and 25-ft drum auger",
-      "cost": "$25–$60",
-      "costLowUSD": 25,
-      "costHighUSD": 60,
-      "notes": "Auger purchase or a day's rental; add $8–$15 if the trap is old enough that you replace it while it is open",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "New Washing Machine Overflows the Standpipe? Clog or Size",
-      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "new washing machine overflows standpipe",
-      "item": "Hydro-jetting the branch",
-      "cost": "$350–$650",
-      "costLowUSD": 350,
-      "costHighUSD": 650,
-      "notes": "Scours lint and soap scale off the pipe walls instead of just punching a hole through it; priced per line, not per hour",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "New Washing Machine Overflows the Standpipe? Clog or Size",
-      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "new washing machine overflows standpipe",
-      "item": "Permanent fix: 2-inch standpipe, trap and trap arm",
-      "cost": "$500–$1,400",
-      "costLowUSD": 500,
-      "costHighUSD": 1400,
-      "notes": "Open or unfinished wall access is the low end; finished walls, long runs to the stack, or a vent that also needs moving push it higher",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "New Washing Machine Overflows the Standpipe? Clog or Size",
-      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "new washing machine overflows standpipe",
-      "item": "Plumber cable cleaning of the laundry branch",
-      "cost": "$150–$350",
-      "costLowUSD": 150,
-      "costHighUSD": 350,
-      "notes": "Moves with access: an accessible cleanout is the cheap end, pulling and rodding through the standpipe costs more",
       "updated": "2026-11-20"
     },
     {
@@ -39558,76 +39628,6 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Sewer Smell Only When It Rains? The Timing Tells the Cause",
-      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "sewer smell when it rains",
-      "item": "Camera inspection of the sewer lateral",
-      "cost": "$250–$550",
-      "costLowUSD": 250,
-      "costHighUSD": 550,
-      "notes": "Should include the recorded video and a written location/depth report for any defect found (Angi; HomeGuide)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Sewer Smell Only When It Rains? The Timing Tells the Cause",
-      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "sewer smell when it rains",
-      "item": "Peppermint test (DIY) or smoke test (pro)",
-      "cost": "$5–$10 DIY · $250–$500 pro",
-      "costLowUSD": 5,
-      "costHighUSD": 10,
-      "notes": "Peppermint oil and a helper cost almost nothing; a smoke test price depends on house size and access",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Sewer Smell Only When It Rains? The Timing Tells the Cause",
-      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "sewer smell when it rains",
-      "item": "Refill every trap, add mineral oil to slow evaporation",
-      "cost": "$0–$5",
-      "costLowUSD": 0,
-      "costHighUSD": 5,
-      "notes": "Free with tap water; a bottle of mineral oil covers every rarely used drain in the house",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Sewer Smell Only When It Rains? The Timing Tells the Cause",
-      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "sewer smell when it rains",
-      "item": "Roof vent clearing",
-      "cost": "$0–$50 DIY · $150–$350 pro",
-      "costLowUSD": 0,
-      "costHighUSD": 50,
-      "notes": "Leaves and soft blockages hose out; a sagging vent run in the attic that holds water costs more to re-pitch",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Sewer Smell Only When It Rains? The Timing Tells the Cause",
-      "guideUrl": "/water-waste/plumbing/sewer-smell-when-it-rains/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "sewer smell when it rains",
-      "item": "Toilet wax ring replacement",
-      "cost": "$10–$15 DIY · $50–$300 pro",
-      "costLowUSD": 10,
-      "costHighUSD": 15,
-      "notes": "The ring is cheap; the pro price covers pulling, scraping the flange, and resetting the toilet",
-      "updated": "2026-11-20"
-    },
-    {
       "guide": "Sewer Smell When the Furnace Runs? The Blower Test Finds It",
       "guideUrl": "/water-waste/plumbing/sewer-smell-when-furnace-runs/",
       "category": "water-waste",
@@ -40132,6 +40132,76 @@
       "updated": "2026-11-20"
     },
     {
+      "guide": "Toilet and Shower Clogged at Once? Causes and Fixes",
+      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming up shower drain when toilet flushed",
+      "item": "Camera inspection of the drain line",
+      "cost": "$250–$450",
+      "costLowUSD": 250,
+      "costHighUSD": 450,
+      "notes": "Camera-only inspection through a cleanout; should include the recording and a marked location. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Toilet and Shower Clogged at Once? Causes and Fixes",
+      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming up shower drain when toilet flushed",
+      "item": "Hydro jetting a grease- or root-heavy line",
+      "cost": "$350–$650",
+      "costLowUSD": 350,
+      "costHighUSD": 650,
+      "notes": "Scours the pipe wall instead of just punching a hole through the clog. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Toilet and Shower Clogged at Once? Causes and Fixes",
+      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming up shower drain when toilet flushed",
+      "item": "Plumber clearing a branch or main line via cleanout",
+      "cost": "$200–$450",
+      "costLowUSD": 200,
+      "costHighUSD": 450,
+      "notes": "Sewer machine work through a cleanout, labor and equipment for the visit; after-hours and weekend calls sit at the top or above. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Toilet and Shower Clogged at Once? Causes and Fixes",
+      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming up shower drain when toilet flushed",
+      "item": "Pulling and resetting the toilet for access",
+      "cost": "$225–$400",
+      "costLowUSD": 225,
+      "costHighUSD": 400,
+      "notes": "Last-resort access when no cleanout exists; includes a new wax ring on reset. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Toilet and Shower Clogged at Once? Causes and Fixes",
+      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "water coming up shower drain when toilet flushed",
+      "item": "Rented sewer machine, 50–75 ft cable (DIY)",
+      "cost": "$65–$115",
+      "costLowUSD": 65,
+      "costHighUSD": 115,
+      "notes": "Per day from a tool rental counter for a 50–75 ft machine, equipment only; gloves and a drop cloth are extra. Basis: MyDecorNotes drain snake rental pricing for Home Depot and Lowes, listed in Sources.",
+      "updated": "2026-11-20"
+    },
+    {
       "guide": "Toilet Backs Up When the Washer Drains? Stop and Test First",
       "guideUrl": "/water-waste/plumbing/toilet-backs-up-when-washing-machine-drains/",
       "category": "water-waste",
@@ -40272,7 +40342,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Toilet Bubbles When the Washer Drains? Vent or Main Line",
+      "guide": "Toilet Bubbles When Washer Drains? Causes & Easy Fixes",
       "guideUrl": "/water-waste/plumbing/toilet-bubbles-when-washing-machine-drains/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -40286,7 +40356,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Toilet Bubbles When the Washer Drains? Vent or Main Line",
+      "guide": "Toilet Bubbles When Washer Drains? Causes & Easy Fixes",
       "guideUrl": "/water-waste/plumbing/toilet-bubbles-when-washing-machine-drains/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -40300,7 +40370,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Toilet Bubbles When the Washer Drains? Vent or Main Line",
+      "guide": "Toilet Bubbles When Washer Drains? Causes & Easy Fixes",
       "guideUrl": "/water-waste/plumbing/toilet-bubbles-when-washing-machine-drains/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -40314,7 +40384,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Toilet Bubbles When the Washer Drains? Vent or Main Line",
+      "guide": "Toilet Bubbles When Washer Drains? Causes & Easy Fixes",
       "guideUrl": "/water-waste/plumbing/toilet-bubbles-when-washing-machine-drains/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -40324,11 +40394,11 @@
       "cost": "$150–$400",
       "costLowUSD": 150,
       "costHighUSD": 400,
-      "notes": "Service visit plus roof work; price rises with roof height, pitch, and what is blocking the vent Unverified: no named source in methodology for this row.",
+      "notes": "Service visit plus roof work; price rises with roof height, pitch, and what is blocking the vent. Source: published vent-clearing price lists named in methodology.",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Toilet Bubbles When the Washer Drains? Vent or Main Line",
+      "guide": "Toilet Bubbles When Washer Drains? Causes & Easy Fixes",
       "guideUrl": "/water-waste/plumbing/toilet-bubbles-when-washing-machine-drains/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -40692,73 +40762,73 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Coming Out of the Dishwasher Air Gap? One Drain Path",
-      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "guide": "Washing Machine Overflows Standpipe? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "water coming out of dishwasher air gap",
-      "item": "Appliance technician to replace the inlet valve",
-      "cost": "$175–$325",
-      "costLowUSD": 175,
-      "costHighUSD": 325,
-      "notes": "Mostly labor and the service call; the part itself is the cheap line on the invoice. Basis: sources named in the methodology box for this guide.",
+      "keyword": "new washing machine overflows standpipe",
+      "item": "Camera inspection of the branch line",
+      "cost": "$100–$300",
+      "costLowUSD": 100,
+      "costHighUSD": 300,
+      "notes": "Sometimes folded into a cleaning visit; worth it when the clog keeps coming back or the line is cast iron",
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Coming Out of the Dishwasher Air Gap? One Drain Path",
-      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
+      "guide": "Washing Machine Overflows Standpipe? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "water coming out of dishwasher air gap",
-      "item": "Clean the air gap and clear the large drain hose (DIY)",
-      "cost": "$0–$15",
-      "costLowUSD": 0,
-      "costHighUSD": 15,
-      "notes": "Free if you own a bottle brush; a few dollars for hose clamps or a zip tie. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Out of the Dishwasher Air Gap? One Drain Path",
-      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming out of dishwasher air gap",
-      "item": "Plumber to clear the kitchen drain line",
-      "cost": "$110–$275",
-      "costLowUSD": 110,
-      "costHighUSD": 275,
-      "notes": "For when the sink drains slowly too. The clog lives past the dishwasher plumbing. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Out of the Dishwasher Air Gap? One Drain Path",
-      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming out of dishwasher air gap",
-      "item": "Replacement air gap (part only)",
-      "cost": "$10–$30",
-      "costLowUSD": 10,
-      "costHighUSD": 30,
-      "notes": "Only needed if the body is cracked. Replacement alone rarely fixes overflow. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Out of the Dishwasher Air Gap? One Drain Path",
-      "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming out of dishwasher air gap",
-      "item": "Water inlet valve (part only)",
-      "cost": "$25–$75",
+      "keyword": "new washing machine overflows standpipe",
+      "item": "DIY trap cleanout and 25-ft drum auger",
+      "cost": "$25–$60",
       "costLowUSD": 25,
-      "costHighUSD": 75,
-      "notes": "Priced by model number. Most OEM valves list $38–$52; a few run higher, to about $92 for some Bosch models, and aftermarket copies run under $15. Basis: sources named in the methodology box for this guide.",
+      "costHighUSD": 60,
+      "notes": "Auger purchase or a day's rental; add $8–$15 if the trap is old enough that you replace it while it is open",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Washing Machine Overflows Standpipe? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "new washing machine overflows standpipe",
+      "item": "Hydro-jetting the branch",
+      "cost": "$350–$650",
+      "costLowUSD": 350,
+      "costHighUSD": 650,
+      "notes": "Scours lint and soap scale off the pipe walls instead of just punching a hole through it; priced per line, not per hour",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Washing Machine Overflows Standpipe? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "new washing machine overflows standpipe",
+      "item": "Permanent fix: 2-inch standpipe, trap and trap arm",
+      "cost": "$500–$1,400",
+      "costLowUSD": 500,
+      "costHighUSD": 1400,
+      "notes": "Open or unfinished wall access is the low end; finished walls, long runs to the stack, or a vent that also needs moving push it higher",
+      "updated": "2026-11-20"
+    },
+    {
+      "guide": "Washing Machine Overflows Standpipe? Causes & Fixes",
+      "guideUrl": "/water-waste/plumbing/new-washing-machine-overflows-standpipe/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "new washing machine overflows standpipe",
+      "item": "Plumber cable cleaning of the laundry branch",
+      "cost": "$150–$350",
+      "costLowUSD": 150,
+      "costHighUSD": 350,
+      "notes": "Moves with access: an accessible cleanout is the cheap end, pulling and rodding through the standpipe costs more",
       "updated": "2026-11-20"
     },
     {
@@ -40899,76 +40969,6 @@
       "costLowUSD": 30,
       "costHighUSD": 90,
       "notes": "The cap or gasket itself from a well-supply house. Only the right fix when the seal alone has failed; it does not stop true artesian flow. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Up the Shower Drain When You Flush? Find It",
-      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming up shower drain when toilet flushed",
-      "item": "Camera inspection of the drain line",
-      "cost": "$250–$450",
-      "costLowUSD": 250,
-      "costHighUSD": 450,
-      "notes": "Camera-only inspection through a cleanout; should include the recording and a marked location. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Up the Shower Drain When You Flush? Find It",
-      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming up shower drain when toilet flushed",
-      "item": "Hydro jetting a grease- or root-heavy line",
-      "cost": "$350–$650",
-      "costLowUSD": 350,
-      "costHighUSD": 650,
-      "notes": "Scours the pipe wall instead of just punching a hole through the clog. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Up the Shower Drain When You Flush? Find It",
-      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming up shower drain when toilet flushed",
-      "item": "Plumber clearing a branch or main line via cleanout",
-      "cost": "$200–$450",
-      "costLowUSD": 200,
-      "costHighUSD": 450,
-      "notes": "Sewer machine work through a cleanout, labor and equipment for the visit; after-hours and weekend calls sit at the top or above. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Up the Shower Drain When You Flush? Find It",
-      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming up shower drain when toilet flushed",
-      "item": "Pulling and resetting the toilet for access",
-      "cost": "$225–$400",
-      "costLowUSD": 225,
-      "costHighUSD": 400,
-      "notes": "Last-resort access when no cleanout exists; includes a new wax ring on reset. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Water Coming Up the Shower Drain When You Flush? Find It",
-      "guideUrl": "/water-waste/plumbing/water-coming-up-shower-drain-when-toilet-flushed/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "water coming up shower drain when toilet flushed",
-      "item": "Rented sewer machine, 50–75 ft cable (DIY)",
-      "cost": "$65–$115",
-      "costLowUSD": 65,
-      "costHighUSD": 115,
-      "notes": "Per day from a tool rental counter for a 50–75 ft machine, equipment only; gloves and a drop cloth are extra. Basis: MyDecorNotes drain snake rental pricing for Home Depot and Lowes, listed in Sources. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -41180,76 +41180,6 @@
       "costHighUSD": 550,
       "notes": "A quality bladder tank this size; add $130–$195 if the tank tee package is tired and gets replaced too. Source: Angi and HomeGuide tank replacement guides named in this guide.",
       "updated": "2026-11-19"
-    },
-    {
-      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
-      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "well drilling cost",
-      "item": "Complete well system, typical house",
-      "cost": "$6,000–$15,000",
-      "costLowUSD": 6000,
-      "costHighUSD": 15000,
-      "notes": "Drilling plus pump, pressure tank, trenching, electrical, permits and testing. Source: Angi and HomeGuide complete-well figures named in this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
-      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "well drilling cost",
-      "item": "Deep or hard-rock well, complete",
-      "cost": "$15,000–$25,000+",
-      "costLowUSD": 15000,
-      "costHighUSD": 25000,
-      "notes": "Wells past 300 feet, slow drilling in granite, or a low-yield fix added on. Source: HomeGuide deep-well figures named in this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
-      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "well drilling cost",
-      "item": "Drilling only, per foot (hole and casing)",
-      "cost": "$25–$65 per foot",
-      "costLowUSD": 25,
-      "costHighUSD": 65,
-      "notes": "Sand and gravel sit at the low end; granite and hard bedrock at the high end. In the hardest formations and priciest areas the rate can reach $85 a foot. Source: Angi and HomeGuide well drilling cost guides named in this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
-      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "well drilling cost",
-      "item": "Hydrofracturing a low-yield well",
-      "cost": "$1,500–$3,000",
-      "costLowUSD": 1500,
-      "costHighUSD": 3000,
-      "notes": "One rescue option when a finished well does not produce enough water; success runs 70–97% in suitable bedrock. Source: unverified planning figure, no source named in this guide for hydrofracturing.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Well Drilling Cost 2026: The Per-Foot Quote Trap Exposed",
-      "guideUrl": "/water-waste/well-water/well-drilling-cost/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "well-water",
-      "keyword": "well drilling cost",
-      "item": "Submersible pump and pressure tank, installed",
-      "cost": "$1,500–$4,000",
-      "costLowUSD": 1500,
-      "costHighUSD": 4000,
-      "notes": "Pump size grows with depth; a deep well needs a stronger, pricier pump. A package price: replacing the pump alone commonly runs $973–$2,822 for a typical house. Source: Angi well pump figures named in this guide, aligned to the $973 to $2,822 typical band.",
-      "updated": "2026-11-20"
     },
     {
       "guide": "Well Inspection Cost 2026: What It Checks and What It Misses",
@@ -41602,7 +41532,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Well Pump Short Cycling: The Waterlogged Pressure Tank Test",
+      "guide": "Well Pump Short Cycling? Test the Waterlogged Tank",
       "guideUrl": "/water-waste/well-water/well-pump-short-cycling/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41616,7 +41546,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Well Pump Short Cycling: The Waterlogged Pressure Tank Test",
+      "guide": "Well Pump Short Cycling? Test the Waterlogged Tank",
       "guideUrl": "/water-waste/well-water/well-pump-short-cycling/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41630,7 +41560,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Well Pump Short Cycling: The Waterlogged Pressure Tank Test",
+      "guide": "Well Pump Short Cycling? Test the Waterlogged Tank",
       "guideUrl": "/water-waste/well-water/well-pump-short-cycling/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41644,7 +41574,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Well Pump Short Cycling: The Waterlogged Pressure Tank Test",
+      "guide": "Well Pump Short Cycling? Test the Waterlogged Tank",
       "guideUrl": "/water-waste/well-water/well-pump-short-cycling/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41658,7 +41588,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Well Pump Short Cycling: The Waterlogged Pressure Tank Test",
+      "guide": "Well Pump Short Cycling? Test the Waterlogged Tank",
       "guideUrl": "/water-waste/well-water/well-pump-short-cycling/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -42328,6 +42258,76 @@
       "costHighUSD": 350,
       "notes": "New tank bolts and gasket, or pulling and resetting the toilet on a fresh wax ring if the water is coming from underneath Source: Angi 2026 toilet repair guide.",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "Why Is My Well Water Sputtering? How to Get Air Out",
+      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "air in well water lines",
+      "item": "Check valve replacement",
+      "cost": "$200–$600",
+      "costLowUSD": 200,
+      "costHighUSD": 600,
+      "notes": "The valve itself is a $20–$60 part; nearly all of the bill is pulling the pump to reach it, so deeper wells cost more",
+      "updated": "2026-11-16"
+    },
+    {
+      "guide": "Why Is My Well Water Sputtering? How to Get Air Out",
+      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "air in well water lines",
+      "item": "Drop pipe repair or replacement",
+      "cost": "$300–$1,200",
+      "costLowUSD": 300,
+      "costHighUSD": 1200,
+      "notes": "Pull the pump, replace the cracked section or the full run. The pipe itself runs $1–$3 per foot of depth; the rest is the pump pull and labor",
+      "updated": "2026-11-16"
+    },
+    {
+      "guide": "Why Is My Well Water Sputtering? How to Get Air Out",
+      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "air in well water lines",
+      "item": "Lowering the pump in the well",
+      "cost": "$600–$1,800",
+      "costLowUSD": 600,
+      "costHighUSD": 1800,
+      "notes": "For drawdown problems. Roughly $500–$1,500 of the bill is pull and reset labor, priced by depth, plus the added drop pipe and cable. Not possible if the pump is already near the bottom",
+      "updated": "2026-11-16"
+    },
+    {
+      "guide": "Why Is My Well Water Sputtering? How to Get Air Out",
+      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "air in well water lines",
+      "item": "Pressure tank replacement",
+      "cost": "$350–$1,100",
+      "costLowUSD": 350,
+      "costHighUSD": 1100,
+      "notes": "Fitted, depending on tank size: the tank itself is typically $150–$400 and labor $125–$200 (Angi), with large tanks priced at $10–$15 per gallon of capacity. A failed bladder cannot be repaired; the tank is replaced whole",
+      "updated": "2026-11-16"
+    },
+    {
+      "guide": "Why Is My Well Water Sputtering? How to Get Air Out",
+      "guideUrl": "/water-waste/well-water/air-in-well-water-lines/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "well-water",
+      "keyword": "air in well water lines",
+      "item": "Vented aeration system (for methane / dissolved gas)",
+      "cost": "$1,500–$3,500",
+      "costLowUSD": 1500,
+      "costHighUSD": 3500,
+      "notes": "Fitted, with the vent run outdoors and a repressurization pump included. A simple vented well cap runs $75–$250 fitted and handles low gas levels",
+      "updated": "2026-11-16"
     },
     {
       "guide": "Why Your Jet Pump Keeps Losing Prime: Find the Real Leak",
@@ -45368,7 +45368,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "Water Heater Relief Valve Dripping? Find the Cause First",
+      "guide": "Water Heater Relief Valve Leaking? Causes & How to Fix",
       "guideUrl": "/water-heater/tank/water-heater-relief-valve-dripping/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45382,7 +45382,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Relief Valve Dripping? Find the Cause First",
+      "guide": "Water Heater Relief Valve Leaking? Causes & How to Fix",
       "guideUrl": "/water-heater/tank/water-heater-relief-valve-dripping/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45396,7 +45396,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Relief Valve Dripping? Find the Cause First",
+      "guide": "Water Heater Relief Valve Leaking? Causes & How to Fix",
       "guideUrl": "/water-heater/tank/water-heater-relief-valve-dripping/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45410,7 +45410,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Relief Valve Dripping? Find the Cause First",
+      "guide": "Water Heater Relief Valve Leaking? Causes & How to Fix",
       "guideUrl": "/water-heater/tank/water-heater-relief-valve-dripping/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45424,7 +45424,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Relief Valve Dripping? Find the Cause First",
+      "guide": "Water Heater Relief Valve Leaking? Causes & How to Fix",
       "guideUrl": "/water-heater/tank/water-heater-relief-valve-dripping/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45690,7 +45690,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Water in Water Heater Drain Pan? Find the Source Fast",
+      "guide": "Water in Drip Pan Under Water Heater? Causes and Fixes",
       "guideUrl": "/water-heater/tank/water-in-water-heater-drain-pan/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45704,7 +45704,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water in Water Heater Drain Pan? Find the Source Fast",
+      "guide": "Water in Drip Pan Under Water Heater? Causes and Fixes",
       "guideUrl": "/water-heater/tank/water-in-water-heater-drain-pan/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45718,7 +45718,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water in Water Heater Drain Pan? Find the Source Fast",
+      "guide": "Water in Drip Pan Under Water Heater? Causes and Fixes",
       "guideUrl": "/water-heater/tank/water-in-water-heater-drain-pan/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45732,7 +45732,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water in Water Heater Drain Pan? Find the Source Fast",
+      "guide": "Water in Drip Pan Under Water Heater? Causes and Fixes",
       "guideUrl": "/water-heater/tank/water-in-water-heater-drain-pan/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -45746,7 +45746,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water in Water Heater Drain Pan? Find the Source Fast",
+      "guide": "Water in Drip Pan Under Water Heater? Causes and Fixes",
       "guideUrl": "/water-heater/tank/water-in-water-heater-drain-pan/",
       "category": "water-heater",
       "categoryName": "Water Heater",
