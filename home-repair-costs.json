@@ -5,7 +5,7 @@
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
   "generatedAt": "2026-12-27",
   "guidesCovered": 661,
-  "rows": 3283,
+  "rows": 3282,
   "data": [
     {
       "guide": "Bedroom Has No Ceiling Light? Fix the Switched Outlet 4 Ways",
@@ -2724,76 +2724,6 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Open Ground Outlet: What the Inspector Means and 3 Fixes",
-      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "open ground outlet",
-      "item": "Full rewire of the ungrounded circuits",
-      "cost": "$8,000–$20,000",
-      "costLowUSD": 8000,
-      "costHighUSD": 20000,
-      "notes": "Whole-house scale; driven by house size, stories, and how much drywall has to open and be patched",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Open Ground Outlet: What the Inspector Means and 3 Fixes",
-      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "open ground outlet",
-      "item": "GFCI protection, electrician, per circuit",
-      "cost": "$150–$300",
-      "costLowUSD": 150,
-      "costHighUSD": 300,
-      "notes": "One GFCI at the first outlet protects the rest of the circuit; price is mostly labor, the device is $15–$30",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Open Ground Outlet: What the Inspector Means and 3 Fixes",
-      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "open ground outlet",
-      "item": "Plug-in outlet tester",
-      "cost": "$10–$20",
-      "costLowUSD": 10,
-      "costHighUSD": 20,
-      "notes": "The three-light tester that finds the problem; buy one before you call anyone",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Open Ground Outlet: What the Inspector Means and 3 Fixes",
-      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "open ground outlet",
-      "item": "Replacing one bad outlet or remaking a ground splice",
-      "cost": "$125–$250",
-      "costLowUSD": 125,
-      "costHighUSD": 250,
-      "notes": "The fix when the ground wire exists but was never landed or broke at one box",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Open Ground Outlet: What the Inspector Means and 3 Fixes",
-      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "open ground outlet",
-      "item": "Separate ground wire run, per circuit",
-      "cost": "$400–$1,200",
-      "costLowUSD": 400,
-      "costHighUSD": 1200,
-      "notes": "Depends on access: open basement or attic runs sit low, finished walls and second floors sit high",
-      "updated": "2026-11-20"
-    },
-    {
       "guide": "Orange Outlet Triangle Meaning: Isolated Ground Explained",
       "guideUrl": "/electrical-safety/breaker-panel/orange-electrical-outlet-meaning/",
       "category": "electrical-safety",
@@ -2934,7 +2864,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Plugs Falling Out of Outlets? Worn Contacts Are a Heat Risk",
+      "guide": "Plugs Falling Out of Outlets? Fire Risk & Easy Fixes",
       "guideUrl": "/electrical-safety/breaker-panel/plugs-falling-out-of-outlets/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2944,11 +2874,11 @@
       "cost": "$2–$4",
       "costLowUSD": 2,
       "costHighUSD": 4,
-      "notes": "The thin-contact device builders install by the box; expect the shortest grip life",
-      "updated": "2026-11-20"
+      "notes": "Thinner contacts and the shortest grip life; labor is your time if you swap it",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Plugs Falling Out of Outlets? Worn Contacts Are a Heat Risk",
+      "guide": "Plugs Falling Out of Outlets? Fire Risk & Easy Fixes",
       "guideUrl": "/electrical-safety/breaker-panel/plugs-falling-out-of-outlets/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2958,11 +2888,11 @@
       "cost": "$500–$1,200",
       "costLowUSD": 500,
       "costHighUSD": 1200,
-      "notes": "Per-outlet cost falls hard when the trip charge is spread across a room or floor",
-      "updated": "2026-11-20"
+      "notes": "Per-outlet cost falls when one trip charge covers a room or floor",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Plugs Falling Out of Outlets? Worn Contacts Are a Heat Risk",
+      "guide": "Plugs Falling Out of Outlets? Fire Risk & Easy Fixes",
       "guideUrl": "/electrical-safety/breaker-panel/plugs-falling-out-of-outlets/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2972,11 +2902,11 @@
       "cost": "$125–$250",
       "costLowUSD": 125,
       "costHighUSD": 250,
-      "notes": "Mostly the trip and minimum-service charge; the part is a small slice of it",
-      "updated": "2026-11-20"
+      "notes": "Trip and minimum-service charge dominate; part and labor are included",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Plugs Falling Out of Outlets? Worn Contacts Are a Heat Risk",
+      "guide": "Plugs Falling Out of Outlets? Fire Risk & Easy Fixes",
       "guideUrl": "/electrical-safety/breaker-panel/plugs-falling-out-of-outlets/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -2987,10 +2917,10 @@
       "costLowUSD": 6,
       "costHighUSD": 12,
       "notes": "Heavier contacts and body; a GFCI version of the same grade runs $18–$30",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Plugs Falling Out of Outlets? Worn Contacts Are a Heat Risk",
+      "guide": "Plugs Falling Out of Outlets? Fire Risk & Easy Fixes",
       "guideUrl": "/electrical-safety/breaker-panel/plugs-falling-out-of-outlets/",
       "category": "electrical-safety",
       "categoryName": "Electrical Safety",
@@ -3000,8 +2930,8 @@
       "cost": "$1,500–$3,500",
       "costLowUSD": 1500,
       "costHighUSD": 3500,
-      "notes": "Price drops if you phase it by room; aluminum-wiring remediation costs extra",
-      "updated": "2026-11-20"
+      "notes": "Phasing by room spreads cost; aluminum-wiring remediation costs extra",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Portable Generator Carbon Monoxide Safety: 20 Feet Away",
@@ -3466,62 +3396,6 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Space Heater Keeps Shutting Off? Cycling or a Real Fault",
-      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "space heater keeps shutting off",
-      "item": "Hardwired wall heater, installed (electrician)",
-      "cost": "$350–$900",
-      "costLowUSD": 350,
-      "costHighUSD": 900,
-      "notes": "Installed total: unit + mounting + connection. Angi, October 2026; a new circuit is priced separately where one is needed",
-      "updated": "2026-11-27"
-    },
-    {
-      "guide": "Space Heater Keeps Shutting Off? Cycling or a Real Fault",
-      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "space heater keeps shutting off",
-      "item": "New dedicated 20-amp circuit (electrician)",
-      "cost": "$250–$800",
-      "costLowUSD": 250,
-      "costHighUSD": 800,
-      "notes": "Installed total: breaker + cable + labor. Angi, October 2026; a short run from the panel is the low end, finished walls and long runs the high end",
-      "updated": "2026-11-27"
-    },
-    {
-      "guide": "Space Heater Keeps Shutting Off? Cycling or a Real Fault",
-      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "space heater keeps shutting off",
-      "item": "Replacement ceramic heater, 1,500W (Lasko 754201 / 751320 / CT22445)",
-      "cost": "$33–$90",
-      "costLowUSD": 33,
-      "costHighUSD": 90,
-      "notes": "Parts only, purchase price, no labor. $33 for a basic Pelonis at Home Depot, $50 to $90 for Lasko towers, November 2026 listings",
-      "updated": "2026-11-27"
-    },
-    {
-      "guide": "Space Heater Keeps Shutting Off? Cycling or a Real Fault",
-      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
-      "category": "electrical-safety",
-      "categoryName": "Electrical Safety",
-      "subcategory": "breaker-panel",
-      "keyword": "space heater keeps shutting off",
-      "item": "Worn outlet replacement, installed (electrician)",
-      "cost": "$150–$350",
-      "costLowUSD": 150,
-      "costHighUSD": 350,
-      "notes": "Installed total: receptacle $3–$7 + labor + trip charge. Angi, October 2026; a standard outlet is the low end, GFCI or AFCI the high end",
-      "updated": "2026-11-27"
-    },
-    {
       "guide": "Space Heater Keeps Tripping the Breaker? The 12.5-Amp Math",
       "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-tripping-breaker/",
       "category": "electrical-safety",
@@ -3576,6 +3450,90 @@
       "costHighUSD": 260,
       "notes": "HomeGuide's 2026 figures put this job at $100–$260: the breaker itself is $5–$40 standard, $20–$150 for AFCI/GFCI types, and the rest is labor and the call-out fee. A heat-damaged outlet gets replaced, not cleaned up and reused",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "Full rewire of the ungrounded circuits",
+      "cost": "$8,000–$20,000",
+      "costLowUSD": 8000,
+      "costHighUSD": 20000,
+      "notes": "Whole-house scale; driven by house size, stories, and how much drywall has to open and be patched",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "GFCI breaker, electrician, per circuit",
+      "cost": "$300–$360",
+      "costLowUSD": 300,
+      "costHighUSD": 360,
+      "notes": "Panel work, so pro only; protects the whole circuit when a GFCI receptacle will not fit or the first outlet is hard to reach",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "GFCI protection, electrician, per circuit",
+      "cost": "$150–$300",
+      "costLowUSD": 150,
+      "costHighUSD": 300,
+      "notes": "One GFCI at the first outlet protects the rest of the circuit; price is mostly labor, the device is $15–$30",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "Plug-in outlet tester",
+      "cost": "$10–$20",
+      "costLowUSD": 10,
+      "costHighUSD": 20,
+      "notes": "The three-light tester that finds the problem; buy one before you call anyone",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "Replacing one bad outlet or remaking a ground splice",
+      "cost": "$125–$250",
+      "costLowUSD": 125,
+      "costHighUSD": 250,
+      "notes": "The fix when the ground wire exists but was never landed or broke at one box",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "What Does Open Ground Mean on an Outlet? 3 Safe Fixes",
+      "guideUrl": "/electrical-safety/breaker-panel/open-ground-outlet/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "open ground outlet",
+      "item": "Separate ground wire run, per circuit",
+      "cost": "$400–$1,200",
+      "costLowUSD": 400,
+      "costHighUSD": 1200,
+      "notes": "Depends on access: open basement or attic runs sit low, finished walls and second floors sit high",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Whole House Generator Cost 2026: What a Fair Quote Includes",
@@ -3786,6 +3744,62 @@
       "costHighUSD": 20,
       "notes": "Three-lamp tester confirms ground and polarity after any flip; a one-time purchase you will reuse for years",
       "updated": "2026-11-20"
+    },
+    {
+      "guide": "Why Your Space Heater Keeps Shutting Off (Easy Fixes)",
+      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "space heater keeps shutting off",
+      "item": "Hardwired wall heater, installed (electrician)",
+      "cost": "$350–$900",
+      "costLowUSD": 350,
+      "costHighUSD": 900,
+      "notes": "Installed total: unit + mounting + connection. Angi, October 2026; a new circuit is priced separately where one is needed",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Why Your Space Heater Keeps Shutting Off (Easy Fixes)",
+      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "space heater keeps shutting off",
+      "item": "New dedicated 20-amp circuit (electrician)",
+      "cost": "$250–$800",
+      "costLowUSD": 250,
+      "costHighUSD": 800,
+      "notes": "Installed total: breaker + cable + labor. Angi, October 2026; a short run from the panel is the low end, finished walls and long runs the high end",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Why Your Space Heater Keeps Shutting Off (Easy Fixes)",
+      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "space heater keeps shutting off",
+      "item": "Replacement ceramic heater, 1,500W (Lasko 754201 / 751320 / CT22445)",
+      "cost": "$33–$90",
+      "costLowUSD": 33,
+      "costHighUSD": 90,
+      "notes": "Parts only, purchase price, no labor. $33 for a basic Pelonis at Home Depot, $50 to $90 for Lasko towers, November 2026 listings",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Why Your Space Heater Keeps Shutting Off (Easy Fixes)",
+      "guideUrl": "/electrical-safety/breaker-panel/space-heater-keeps-shutting-off/",
+      "category": "electrical-safety",
+      "categoryName": "Electrical Safety",
+      "subcategory": "breaker-panel",
+      "keyword": "space heater keeps shutting off",
+      "item": "Worn outlet replacement, installed (electrician)",
+      "cost": "$150–$350",
+      "costLowUSD": 150,
+      "costHighUSD": 350,
+      "notes": "Installed total: receptacle $3–$7 + labor + trip charge. Angi, October 2026; a standard outlet is the low end, GFCI or AFCI the high end",
+      "updated": "2026-12-27"
     },
     {
       "guide": "AC Blowing Warm Air? 7 Causes and the 2026 Fix Costs",
@@ -4068,7 +4082,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "AC Leaking Water Inside? Find the Cause and Clear the Drain",
+      "guide": "AC Leaking Water Inside? How to Clean the Drain Line",
       "guideUrl": "/heating-cooling/air-conditioning/ac-leaking-water-inside/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4079,10 +4093,10 @@
       "costLowUSD": 300,
       "costHighUSD": 1000,
       "notes": "Per stained section, cut out, patched and repainted; Angi prices water-damage ceiling repair at $45–$55 per square foot, and a collapsed or moldy ceiling runs well past this",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Leaking Water Inside? Find the Cause and Clear the Drain",
+      "guide": "AC Leaking Water Inside? How to Clean the Drain Line",
       "guideUrl": "/heating-cooling/air-conditioning/ac-leaking-water-inside/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4093,10 +4107,10 @@
       "costLowUSD": 200,
       "costHighUSD": 500,
       "notes": "Only on systems that pump condensate uphill to a drain; the pump itself is $40–$120, and a published installed total for a straightforward swap is $200–$400 (HVAC Laboratory)",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Leaking Water Inside? Find the Cause and Clear the Drain",
+      "guide": "AC Leaking Water Inside? How to Clean the Drain Line",
       "guideUrl": "/heating-cooling/air-conditioning/ac-leaking-water-inside/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4107,10 +4121,10 @@
       "costLowUSD": 125,
       "costHighUSD": 300,
       "notes": "The switch itself is $19–$39 at retail (RectorSeal Safe-T-Switch, Home Depot); published installed prices run $145–$295. Cheap insurance for attic units; ask about adding one during any drain repair",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Leaking Water Inside? Find the Cause and Clear the Drain",
+      "guide": "AC Leaking Water Inside? How to Clean the Drain Line",
       "guideUrl": "/heating-cooling/air-conditioning/ac-leaking-water-inside/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4121,10 +4135,10 @@
       "costLowUSD": 350,
       "costHighUSD": 1000,
       "notes": "The pan itself is $30–$200 by material (Angi); the labor is the bill, because the coil often has to be lifted or removed to swap it. Angi's 2026 average for the job is $600",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Leaking Water Inside? Find the Cause and Clear the Drain",
+      "guide": "AC Leaking Water Inside? How to Clean the Drain Line",
       "guideUrl": "/heating-cooling/air-conditioning/ac-leaking-water-inside/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4135,7 +4149,7 @@
       "costLowUSD": 75,
       "costHighUSD": 200,
       "notes": "The most common bill for this problem; Angi's figure for professional drain line cleaning, flush and test included",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
       "guide": "AC Making Strange Noises: A Sound-by-Sound Diagnosis",
@@ -4348,7 +4362,7 @@
       "updated": "2026-11-24"
     },
     {
-      "guide": "AC Short Cycling: Why Your AC Keeps Turning On and Off",
+      "guide": "AC Turning On and Off Repeatedly? Stop Short Cycling",
       "guideUrl": "/heating-cooling/air-conditioning/ac-short-cycling/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4359,10 +4373,10 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "The parts are cheap ($15–$80 at retail); Angi puts labor at $100–$250, so you're paying for the diagnosis and the electrical work",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Short Cycling: Why Your AC Keeps Turning On and Off",
+      "guide": "AC Turning On and Off Repeatedly? Stop Short Cycling",
       "guideUrl": "/heating-cooling/air-conditioning/ac-short-cycling/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4373,10 +4387,10 @@
       "costLowUSD": 75,
       "costHighUSD": 200,
       "notes": "Angi's 2026 guide puts most diagnostic fees at $75–$150; often credited toward the repair, so ask before booking",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Short Cycling: Why Your AC Keeps Turning On and Off",
+      "guide": "AC Turning On and Off Repeatedly? Stop Short Cycling",
       "guideUrl": "/heating-cooling/air-conditioning/ac-short-cycling/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4387,10 +4401,10 @@
       "costLowUSD": 400,
       "costHighUSD": 1500,
       "notes": "Leak detection alone runs $100–$330 and the recharge $150–$500 (Angi, HomeGuide); where the leak is decides the rest, and a leaking coil sits at the top of the range",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Short Cycling: Why Your AC Keeps Turning On and Off",
+      "guide": "AC Turning On and Off Repeatedly? Stop Short Cycling",
       "guideUrl": "/heating-cooling/air-conditioning/ac-short-cycling/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4401,10 +4415,10 @@
       "costLowUSD": 150,
       "costHighUSD": 500,
       "notes": "Angi's 2026 average pro install is $185; a remote-sensor thermostat that averages rooms often fixes a bad-location problem without new wiring",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "AC Short Cycling: Why Your AC Keeps Turning On and Off",
+      "guide": "AC Turning On and Off Repeatedly? Stop Short Cycling",
       "guideUrl": "/heating-cooling/air-conditioning/ac-short-cycling/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -4415,7 +4429,7 @@
       "costLowUSD": 1300,
       "costHighUSD": 2800,
       "notes": "The unit runs $1,100–$2,500 plus $500–$700 labor (Angi, HomeAdvisor); the practical fix when an oversized system is otherwise healthy and replacement isn't due",
-      "updated": "2026-11-16"
+      "updated": "2026-12-27"
     },
     {
       "guide": "AC Won't Turn On? Walk the Power, Control and Safety Chain",
@@ -4626,76 +4640,6 @@
       "costHighUSD": 4000,
       "notes": "Attic plane, rim joist, and the accessible living-space leaks, with a blower-door number before and after in writing",
       "updated": "2026-11-20"
-    },
-    {
-      "guide": "Are High MERV Filters Bad for Your Furnace? Thickness Tells",
-      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "are high MERV filters bad for your furnace",
-      "item": "1-inch MERV 13 filters, changed monthly in season",
-      "cost": "$15–$30 each",
-      "costLowUSD": 15,
-      "costHighUSD": 30,
-      "notes": "Parts only; owner-swapped, no labor. A single Filtrete 1900 MERV 13 16x25x1 lists at $23.49; multi-packs run about $15 each. The monthly habit is the price of admission; a forgotten one loads up and restricts fast. Checked November 2026",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Are High MERV Filters Bad for Your Furnace? Thickness Tells",
-      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "are high MERV filters bad for your furnace",
-      "item": "Deep media cabinet retrofit, installed (pro)",
-      "cost": "$500–$1,000",
-      "costLowUSD": 500,
-      "costHighUSD": 1000,
-      "notes": "Parts plus labor, installed, including the cabinet and the return transition. Angi puts extended media filters at $500–$1,000 installed; HVAC labor runs $100–$250 per hour where duct changes are needed, and a return enlargement is extra. The one-time fix that makes MERV 13 cheap to run for the life of the furnace. Checked November 2026",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Are High MERV Filters Bad for Your Furnace? Thickness Tells",
-      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "are high MERV filters bad for your furnace",
-      "item": "Replacement 4- or 5-inch media filter",
-      "cost": "$40–$90",
-      "costLowUSD": 40,
-      "costHighUSD": 90,
-      "notes": "Parts only; owner-swapped, no labor. A genuine AprilAire 213 20x25x4 MERV 13 lists at $76.99, with compatible replacements at $51–$58; budget compatibles start near $35. Lasts 6 to 12 months in most houses because the dust spreads over far more surface. Per month of service, usually cheaper than 1-inch filters. Checked November 2026",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Are High MERV Filters Bad for Your Furnace? Thickness Tells",
-      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "are high MERV filters bad for your furnace",
-      "item": "Standalone HEPA room air purifier",
-      "cost": "$150–$400",
-      "costLowUSD": 150,
-      "costHighUSD": 400,
-      "notes": "Parts only; a plug-in unit with no installation labor. Angi puts portable purifiers at $100–$1,000, and bedroom-size HEPA models commonly run $150–$400. The honest alternative when the furnace cannot take MERV 13: clean the bedroom air with a machine built for it and leave the furnace on MERV 8 to 11. Checked November 2026",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Are High MERV Filters Bad for Your Furnace? Thickness Tells",
-      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "are high MERV filters bad for your furnace",
-      "item": "Static-pressure and airflow diagnostic visit",
-      "cost": "$100–$250",
-      "costLowUSD": 100,
-      "costHighUSD": 250,
-      "notes": "Labor only; no parts. Angi puts an initial HVAC service call at $100–$250. The tech measures total external static pressure and the filter's share of it with a manometer. Ask for the numbers in writing, before and after any change, and ask whether the fee is credited toward repair work. Checked November 2026",
-      "updated": "2026-11-19"
     },
     {
       "guide": "Attic Insulation Cost 2026: What the Quote Leaves Out",
@@ -6070,7 +6014,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guide": "Boiler Pilot Won't Stay Lit? 5 Fast Fixes to Try Now",
       "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6080,11 +6024,11 @@
       "cost": "$175–$400",
       "costLowUSD": 175,
       "costHighUSD": 400,
-      "notes": "Parts are minimal unless a cap or liner repair is needed; estimated labor covers cleaning, blockage removal, and draft checking; parts plus labor total $175–$400. Brand and model do not set this price, chimney height and access do. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
-      "updated": "2026-12-18"
+      "notes": "Parts minimal unless a cap or liner repair is needed; estimated labor covers cleaning, blockage removal, and draft checking; total $175–$400. Brand and model do not set this price; chimney height and access do. Basis: range checked December 2026 against Angi 2026 boiler repair cost data in Sources; confirm with an itemized local quote",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guide": "Boiler Pilot Won't Stay Lit? 5 Fast Fixes to Try Now",
       "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6094,11 +6038,11 @@
       "cost": "$400–$750",
       "costLowUSD": 400,
       "costHighUSD": 750,
-      "notes": "Part varies widely by valve model and is the largest share; estimated labor includes manifold pressure setting and leak testing; parts plus labor total $400–$750 or more. Applies to standing pilot boilers such as Weil-McLain EG and PEG with Honeywell or Robertshaw valves. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
-      "updated": "2026-12-18"
+      "notes": "Part varies by valve model and is the largest share; estimated labor includes manifold pressure setting and leak testing; total $400–$750 or more. Applies to Weil-McLain EG and PEG with Honeywell or Robertshaw valves. Basis: Angi 2026 boiler repair data, checked December 2026",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guide": "Boiler Pilot Won't Stay Lit? 5 Fast Fixes to Try Now",
       "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6109,10 +6053,10 @@
       "costLowUSD": 125,
       "costHighUSD": 225,
       "notes": "Parts $0–$15 for cleaning supplies; estimated labor makes up the rest of the visit; parts plus labor total $125–$225. Applies to standing pilot cast iron boilers such as Weil-McLain EG and PEG series, model dependent. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guide": "Boiler Pilot Won't Stay Lit? 5 Fast Fixes to Try Now",
       "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6123,10 +6067,10 @@
       "costLowUSD": 150,
       "costHighUSD": 250,
       "notes": "Part $8–$30 for a universal thermocouple; estimated labor and service call make up most of the total; parts plus labor total $150–$250. Applies across common standing pilot boilers with Honeywell VR8200 or VR8300 style valves, model dependent. Basis: Angi 2026 boiler repair cost data, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Boiler Pilot Light Keeps Dying? Stop the Relight Cycle",
+      "guide": "Boiler Pilot Won't Stay Lit? 5 Fast Fixes to Try Now",
       "guideUrl": "/heating-cooling/boiler/boiler-pilot-light-keeps-going-out/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -6137,7 +6081,7 @@
       "costLowUSD": 200,
       "costHighUSD": 350,
       "notes": "Part $35–$65 for a millivolt thermopile generator; estimated labor covers testing under load and replacement; parts plus labor total $200–$350. Applies to millivolt boilers without a 24 volt transformer, brand and model dependent. Basis: range checked December 2026 against the Angi 2026 boiler repair cost data listed in Sources; confirm with an itemized local quote",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Boiler Relief Valve Leaking? The Valve Is the Messenger",
@@ -6420,6 +6364,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Can a Furnace Leak Carbon Monoxide? Signs & Causes",
+      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace carbon monoxide leak",
+      "item": "CO and combustion inspection",
+      "cost": "$150–$350",
+      "costLowUSD": 150,
+      "costHighUSD": 350,
+      "notes": "Analyzer readings, draft test and heat exchanger check; ask for the numbers in writing. A basic look-over inspection runs less; this is the deeper measured visit",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Can a Furnace Leak Carbon Monoxide? Signs & Causes",
+      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace carbon monoxide leak",
+      "item": "Full furnace replacement",
+      "cost": "$4,500–$9,500",
+      "costLowUSD": 4500,
+      "costHighUSD": 9500,
+      "notes": "Installed price varies by size, efficiency and venting; Angi's installed band for gas furnaces is $3,800–$10,000. Get two quotes when time allows",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Can a Furnace Leak Carbon Monoxide? Signs & Causes",
+      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace carbon monoxide leak",
+      "item": "Heat exchanger camera inspection",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Sometimes included in the inspection; worth paying for when a crack is suspected",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Can a Furnace Leak Carbon Monoxide? Signs & Causes",
+      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace carbon monoxide leak",
+      "item": "Heat exchanger replacement",
+      "cost": "$1,000–$3,000",
+      "costLowUSD": 1000,
+      "costHighUSD": 3000,
+      "notes": "Part $350–$850 plus labor $650–$2,150 out of warranty (HomeGuide); on an older furnace this often loses to replacement",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Can a Furnace Leak Carbon Monoxide? Signs & Causes",
+      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace carbon monoxide leak",
+      "item": "Standard tune-up special",
+      "cost": "$90–$180",
+      "costLowUSD": 90,
+      "costHighUSD": 180,
+      "notes": "Filter, cleaning and visual check; often includes no measured CO test at all",
+      "updated": "2026-12-27"
+    },
+    {
       "guide": "Can You Convert a Steam Radiator to Hot Water for Less?",
       "guideUrl": "/heating-cooling/boiler/convert-steam-radiator-to-hot-water/",
       "category": "heating-cooling",
@@ -6487,76 +6501,6 @@
       "costLowUSD": 15000,
       "costHighUSD": 30000,
       "notes": "Radiators kept, traps gutted or replaced, returns checked or upsized, new hot-water boiler, circulator, air separator and expansion tank. Finished-wall repairs are the swing item",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Can Your Furnace Leak Carbon Monoxide? The Signs to Watch",
-      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace carbon monoxide leak",
-      "item": "CO and combustion inspection",
-      "cost": "$150–$350",
-      "costLowUSD": 150,
-      "costHighUSD": 350,
-      "notes": "Analyzer readings, draft test and heat exchanger check; ask for the numbers in writing. A basic look-over inspection runs less; this is the deeper measured visit",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Can Your Furnace Leak Carbon Monoxide? The Signs to Watch",
-      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace carbon monoxide leak",
-      "item": "Full furnace replacement",
-      "cost": "$4,500–$9,500",
-      "costLowUSD": 4500,
-      "costHighUSD": 9500,
-      "notes": "Installed price varies by size, efficiency and venting; Angi's installed band for gas furnaces is $3,800–$10,000. Get two quotes when time allows",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Can Your Furnace Leak Carbon Monoxide? The Signs to Watch",
-      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace carbon monoxide leak",
-      "item": "Heat exchanger camera inspection",
-      "cost": "$100–$250",
-      "costLowUSD": 100,
-      "costHighUSD": 250,
-      "notes": "Sometimes included in the inspection; worth paying for when a crack is suspected",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Can Your Furnace Leak Carbon Monoxide? The Signs to Watch",
-      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace carbon monoxide leak",
-      "item": "Heat exchanger replacement",
-      "cost": "$1,000–$3,000",
-      "costLowUSD": 1000,
-      "costHighUSD": 3000,
-      "notes": "Part $350–$850 plus labor $650–$2,150 out of warranty (HomeGuide); on an older furnace this often loses to replacement",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Can Your Furnace Leak Carbon Monoxide? The Signs to Watch",
-      "guideUrl": "/heating-cooling/furnace/furnace-carbon-monoxide-leak/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace carbon monoxide leak",
-      "item": "Standard tune-up special",
-      "cost": "$90–$180",
-      "costLowUSD": 90,
-      "costHighUSD": 180,
-      "notes": "Filter, cleaning and visual check; often includes no measured CO test at all",
       "updated": "2026-11-19"
     },
     {
@@ -6628,6 +6572,76 @@
       "costHighUSD": 249,
       "notes": "Window Tune-Up's published installed price (Edmonton, Canada, before GST). A bare operator part alone runs about $40–$90 at a parts store, so the $249 is the fitted price, not the part. Handedness, arm length, and mounting pattern all have to match your unit, so the old one comes out first",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "Central Air On/Off Switch: What That Gray Box Does",
+      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "air-conditioning",
+      "keyword": "utility saver switch",
+      "item": "Bill credit you receive while enrolled",
+      "cost": "$25–$50 per year",
+      "costLowUSD": 25,
+      "costHighUSD": 50,
+      "notes": "Varies by utility and program. Xcel Energy has paid a $40 annual credit in some territories; other programs pay a monthly discount during the cooling season instead. This is what you give up when you unenroll. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Central Air On/Off Switch: What That Gray Box Does",
+      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "air-conditioning",
+      "keyword": "utility saver switch",
+      "item": "Enrollment and switch installation (if you choose to join)",
+      "cost": "$0",
+      "costLowUSD": 0,
+      "costHighUSD": 0,
+      "notes": "In many programs the utility installs and maintains the switch free through its contractor, but confirm your own utility terms. Some programs pay a one-time enrollment incentive, for example $50 in PG&E's SmartAC program. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Central Air On/Off Switch: What That Gray Box Does",
+      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "air-conditioning",
+      "keyword": "utility saver switch",
+      "item": "HVAC diagnostic visit if you call a tech first",
+      "cost": "$89–$199",
+      "costLowUSD": 89,
+      "costHighUSD": 199,
+      "notes": "The wasted-trip cost this guide helps you avoid. Techs regularly arrive to find a healthy system in the middle of a utility cycling event, and the diagnostic fee still applies. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Central Air On/Off Switch: What That Gray Box Does",
+      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "air-conditioning",
+      "keyword": "utility saver switch",
+      "item": "Opting out of the program and switch removal",
+      "cost": "$0",
+      "costLowUSD": 0,
+      "costHighUSD": 0,
+      "notes": "Removal is normally done free by the utility or its contractor after you unenroll by phone or online in many programs, but fees and process vary by utility, so ask first. Ask whether removal needs an appointment and whether anyone needs to be home for yard access. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Central Air On/Off Switch: What That Gray Box Does",
+      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "air-conditioning",
+      "keyword": "utility saver switch",
+      "item": "Replacing a failed contactor or capacitor found during a real breakdown check",
+      "cost": "$150–$450",
+      "costLowUSD": 150,
+      "costHighUSD": 450,
+      "notes": "Only relevant if your no-cooling problem turns out not to be the switch. Priced as a typical single-part outdoor-unit repair including the service call; the underlying HomeGuide and Angi figures for this part are not printed in this guide, so treat the band as unverified against a named source figure. Basis: sources named in the methodology box for this guide.",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Chimney Cap Screen Clogged? Why Your Stove Suddenly Smokes",
@@ -7596,7 +7610,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Condensation Between Window Panes? The Seal Has Failed",
+      "guide": "Condensation Between Window Panes: Causes & Real Fixes",
       "guideUrl": "/heating-cooling/insulation-weatherization/condensation-between-window-panes/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -7607,10 +7621,10 @@
       "costLowUSD": 450,
       "costHighUSD": 1500,
       "notes": "HomeGuide's 2026 average range is $450 to $1,500 per window (average $900); Angi's average is about $750 per window. Justified by frame damage, rot, or a planned upgrade, never by fog alone. Get the glass-only quote first so you can see exactly what the new frame is costing you",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Condensation Between Window Panes? The Seal Has Failed",
+      "guide": "Condensation Between Window Panes: Causes & Real Fixes",
       "guideUrl": "/heating-cooling/insulation-weatherization/condensation-between-window-panes/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -7621,10 +7635,10 @@
       "costLowUSD": 75,
       "costHighUSD": 200,
       "notes": "Restores the view, not the seal and not the gas fill. Angi (updated July 2026) lists $75 to $200 per window and calls defogging only cosmetic, not a long-term fix. Fog commonly returns within a few years, and the drilling usually voids whatever warranty the unit had left",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Condensation Between Window Panes? The Seal Has Failed",
+      "guide": "Condensation Between Window Panes: Causes & Real Fixes",
       "guideUrl": "/heating-cooling/insulation-weatherization/condensation-between-window-panes/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -7635,24 +7649,24 @@
       "costLowUSD": 200,
       "costHighUSD": 650,
       "notes": "A glass shop measures, orders the sealed unit, and swaps it into your existing sash and frame. Angi's 2026 data puts most standard double-pane glass jobs at $181 to $414 (average $285); HomeGuide's average range is $300 to $650 (average $475). Large picture windows, tempered glass, and grille patterns cost more",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Condensation Between Window Panes? The Seal Has Failed",
+      "guide": "Condensation Between Window Panes: Causes & Real Fixes",
       "guideUrl": "/heating-cooling/insulation-weatherization/condensation-between-window-panes/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
       "subcategory": "insulation-weatherization",
       "keyword": "condensation between window panes",
       "item": "Replacement sash (per window)",
-      "cost": "$250–$600",
-      "costLowUSD": 250,
+      "cost": "$200–$600",
+      "costLowUSD": 200,
       "costHighUSD": 600,
       "notes": "The factory route on many brands: a new sash with fresh glass that hinges or slides into the existing frame. HomeGuide lists sash replacement at $200 to $600 per window. Sensible when the sash itself is worn, warped, or due",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Condensation Between Window Panes? The Seal Has Failed",
+      "guide": "Condensation Between Window Panes: Causes & Real Fixes",
       "guideUrl": "/heating-cooling/insulation-weatherization/condensation-between-window-panes/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -7663,7 +7677,7 @@
       "costLowUSD": 0,
       "costHighUSD": 150,
       "notes": "The glass itself is free under most 10 to 20 year seal-failure warranties. Labor is often covered only in the first one to two years, so a service or installation fee may remain",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Condensation on Storm Windows? The Surface Names the Cause",
@@ -10772,62 +10786,6 @@
       "costHighUSD": 450,
       "notes": "Part runs $25–$75. Silicon nitride igniters cost more and last longer than the older silicon carbide type; ask which one is going in. Standard-hours replacements run $150–$250; the top of this band is after-hours and OEM-part work",
       "updated": "2026-11-19"
-    },
-    {
-      "guide": "Furnace Ignitor Glows but No Flame? Find the Break",
-      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace ignitor glows but no flame",
-      "item": "Flame sensor replaced by a technician",
-      "cost": "$150-$250",
-      "costLowUSD": 150,
-      "costHighUSD": 250,
-      "notes": "Parts plus labor total. Angi publishes the installed total without splitting part and labor, so no separate labor figure is stated here. Basis: Angi furnace repair pricing, checked December 2026. Relevant only when a flame appears and then drops out.",
-      "updated": "2026-12-04"
-    },
-    {
-      "guide": "Furnace Ignitor Glows but No Flame? Find the Break",
-      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace ignitor glows but no flame",
-      "item": "Gas valve replaced by a technician",
-      "cost": "$200-$600",
-      "costLowUSD": 200,
-      "costHighUSD": 600,
-      "notes": "Parts plus labor total, with the spread driven by valve model and access. Angi publishes the installed total without a part and labor split. Basis: Angi furnace repair pricing, checked December 2026.",
-      "updated": "2026-12-04"
-    },
-    {
-      "guide": "Furnace Ignitor Glows but No Flame? Find the Break",
-      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace ignitor glows but no flame",
-      "item": "Ignitor replaced by a technician",
-      "cost": "$150-$250",
-      "costLowUSD": 150,
-      "costHighUSD": 250,
-      "notes": "Parts plus labor total for a normal-hours visit. The part portion is the $20-$150 item above, so the labor portion is the remainder of the total and is derived by subtraction rather than quoted separately. Basis: Angi furnace repair pricing, checked December 2026.",
-      "updated": "2026-12-04"
-    },
-    {
-      "guide": "Furnace Ignitor Glows but No Flame? Find the Break",
-      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "furnace",
-      "keyword": "furnace ignitor glows but no flame",
-      "item": "Ignitor, part only",
-      "cost": "$20-$150",
-      "costLowUSD": 20,
-      "costHighUSD": 150,
-      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: Carrier furnace ignitor pricing by brand and model, checked December 2026. The correct part must match the furnace model number, since ignitor shapes and ratings differ.",
-      "updated": "2026-12-04"
     },
     {
       "guide": "Furnace Ignitor Replacement Cost 2026: Part and Fair Price",
@@ -15282,6 +15240,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "Is MERV 13 Too High? When High MERV Hurts Your Furnace",
+      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "are high MERV filters bad for furnace",
+      "item": "1-inch MERV 13 filters, changed monthly in season",
+      "cost": "$15–$30 each",
+      "costLowUSD": 15,
+      "costHighUSD": 30,
+      "notes": "Parts only; owner-swapped, no labor. A single Filtrete 1900 MERV 13 16x25x1 lists at $23.49; multi-packs run about $15 each. The monthly habit is the price of admission; a forgotten one loads up and restricts fast. Checked November 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Is MERV 13 Too High? When High MERV Hurts Your Furnace",
+      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "are high MERV filters bad for furnace",
+      "item": "Deep media cabinet retrofit, installed (pro)",
+      "cost": "$500–$1,000",
+      "costLowUSD": 500,
+      "costHighUSD": 1000,
+      "notes": "Parts plus labor, installed, including the cabinet and the return transition. Angi puts extended media filters at $500–$1,000 installed; HVAC labor runs $100–$250 per hour where duct changes are needed, and a return enlargement is extra. The one-time fix that makes MERV 13 cheap to run for the life of the furnace. Checked November 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Is MERV 13 Too High? When High MERV Hurts Your Furnace",
+      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "are high MERV filters bad for furnace",
+      "item": "Replacement 4- or 5-inch media filter",
+      "cost": "$40–$90",
+      "costLowUSD": 40,
+      "costHighUSD": 90,
+      "notes": "Parts only; owner-swapped, no labor. A genuine AprilAire 213 20x25x4 MERV 13 lists at $76.99, with compatible replacements at $51–$58; budget compatibles start near $35. Lasts 6 to 12 months in most houses because the dust spreads over far more surface. Per month of service, usually cheaper than 1-inch filters. Checked November 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Is MERV 13 Too High? When High MERV Hurts Your Furnace",
+      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "are high MERV filters bad for furnace",
+      "item": "Standalone HEPA room air purifier",
+      "cost": "$150–$400",
+      "costLowUSD": 150,
+      "costHighUSD": 400,
+      "notes": "Parts only; a plug-in unit with no installation labor. Angi puts portable purifiers at $100–$1,000, and bedroom-size HEPA models commonly run $150–$400. The honest alternative when the furnace cannot take MERV 13: clean the bedroom air with a machine built for it and leave the furnace on MERV 8 to 11. Checked November 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Is MERV 13 Too High? When High MERV Hurts Your Furnace",
+      "guideUrl": "/heating-cooling/furnace/are-high-merv-filters-bad-for-your-furnace/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "are high MERV filters bad for furnace",
+      "item": "Static-pressure and airflow diagnostic visit",
+      "cost": "$100–$250",
+      "costLowUSD": 100,
+      "costHighUSD": 250,
+      "notes": "Labor only; no parts. Angi puts an initial HVAC service call at $100–$250. The tech measures total external static pressure and the filter's share of it with a manometer. Ask for the numbers in writing, before and after any change, and ask whether the fee is credited toward repair work. Checked November 2026",
+      "updated": "2026-12-27"
+    },
+    {
       "guide": "Is Your Catalytic Combustor Worn Out? The Signs and Tests",
       "guideUrl": "/heating-cooling/fireplace-chimney/signs-catalytic-combustor-needs-replacing/",
       "category": "heating-cooling",
@@ -15422,76 +15450,6 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
-      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "kickspace heater not working",
-      "item": "Diagnostic visit only",
-      "cost": "$125–$225",
-      "costLowUSD": 125,
-      "costHighUSD": 225,
-      "notes": "Estimate for a heating technician to prove whether the fault is flow, aquastat, fan, or power before parts are ordered; ask whether any of the fee is credited toward the repair, since that varies by firm",
-      "updated": "2026-12-02"
-    },
-    {
-      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
-      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "kickspace heater not working",
-      "item": "Electric toe-kick unit installed by an electrician",
-      "cost": "$365–$705",
-      "costLowUSD": 365,
-      "costHighUSD": 705,
-      "notes": "Estimate built from the part prices above plus typical labor of $150 to $350 for a like-for-like swap with no new wiring; a new circuit or a moved junction box costs more and needs its own quote",
-      "updated": "2026-12-02"
-    },
-    {
-      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
-      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "kickspace heater not working",
-      "item": "Electric toe-kick unit, part only",
-      "cost": "$215–$355",
-      "costLowUSD": 215,
-      "costHighUSD": 355,
-      "notes": "Parts only, December 2026 retail: a Cadet Perfectoe unit listed at $214.99 and King Electric multi-watt units at $339.99 to $355.35; match voltage and wattage to the old unit before ordering",
-      "updated": "2026-12-02"
-    },
-    {
-      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
-      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "kickspace heater not working",
-      "item": "Hydronic fan and motor assembly or aquastat, fitted by a heating technician",
-      "cost": "Quote by part number",
-      "costLowUSD": null,
-      "costHighUSD": null,
-      "notes": "Smith Quiet-One parts are replaceable, including the fan and motor assembly and aquastat S10046 on the maker's parts list, but no verified retail part price was published in December 2026, so ask for the part number, part price, and labor as separate lines",
-      "updated": "2026-12-02"
-    },
-    {
-      "guide": "Kickspace Heater Not Working? Cold Unit or Dead Fan Fix",
-      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "boiler",
-      "keyword": "kickspace heater not working",
-      "item": "Hydronic kickspace unit replaced by a heating technician",
-      "cost": "Call for pricing",
-      "costLowUSD": null,
-      "costHighUSD": null,
-      "notes": "Smith hydronic unit pricing was not publicly listed at Ferguson in December 2026, so no honest unit price can be printed here; the written quote should separate the unit, labor, drain-down and refill, and air purging",
-      "updated": "2026-12-02"
-    },
-    {
       "guide": "Lowest Safe Thermostat Setting While Away: 55°F Fails",
       "guideUrl": "/heating-cooling/thermostat-controls/lowest-safe-thermostat-setting-while-away-in-winter/",
       "category": "heating-cooling",
@@ -15562,7 +15520,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Mini Split Clicking Noise at Night: Normal Pops or a Fault",
+      "guide": "Mini Split Clicking or Crackling Noise? Causes & Fixes",
       "guideUrl": "/heating-cooling/heat-pump/mini-split-indoor-unit-clicking-noise/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15572,11 +15530,11 @@
       "cost": "$200–$700",
       "costLowUSD": 200,
       "costHighUSD": 700,
-      "notes": "Deep cleaning the wheel runs about $150 to $450 per head in published contractor pricing and sits at the low end. Carrier lists fan motor replacement at $300 to $700, which sets the top of the range. Ask for before and after airflow checks",
-      "updated": "2026-11-19"
+      "notes": "Deep cleaning the wheel runs about $150 to $450 per head in published contractor pricing. Carrier lists fan motor replacement at $300 to $700, which sets the top of the range.",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Mini Split Clicking Noise at Night: Normal Pops or a Fault",
+      "guide": "Mini Split Clicking or Crackling Noise? Causes & Fixes",
       "guideUrl": "/heating-cooling/heat-pump/mini-split-indoor-unit-clicking-noise/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15586,11 +15544,11 @@
       "cost": "$300–$750",
       "costLowUSD": 300,
       "costHighUSD": 750,
-      "notes": "Carrier lists control board replacement at $300 to $800. The board part alone runs about $200 to $500 for mini splits (HVAC Pricing Guide); the rest is one to two hours of labor. Quote should include the board part number, configuration for your model, and a parts warranty",
-      "updated": "2026-11-19"
+      "notes": "Carrier lists control board replacement at $300 to $800. The board part alone runs about $200 to $500 for mini splits. The rest is one to two hours of labor.",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Mini Split Clicking Noise at Night: Normal Pops or a Fault",
+      "guide": "Mini Split Clicking or Crackling Noise? Causes & Fixes",
       "guideUrl": "/heating-cooling/heat-pump/mini-split-indoor-unit-clicking-noise/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15600,11 +15558,11 @@
       "cost": "$95–$200",
       "costLowUSD": 95,
       "costHighUSD": 200,
-      "notes": "Covers timing the noise through a heat and defrost cycle and testing board, relay, and motors. Ask whether the fee is credited toward the repair and get the faulty part named in writing. For comparison, Angi lists a diagnostic service call at $75 to $150, and a noise diagnosis that has to wait out a defrost cycle sits toward the top of the published range",
-      "updated": "2026-11-19"
+      "notes": "Timing the noise through heat and defrost and testing board, relay, and motors. Ask whether the fee is credited toward repair. Angi lists a diagnostic call at $75 to $150.",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Mini Split Clicking Noise at Night: Normal Pops or a Fault",
+      "guide": "Mini Split Clicking or Crackling Noise? Causes & Fixes",
       "guideUrl": "/heating-cooling/heat-pump/mini-split-indoor-unit-clicking-noise/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -15614,8 +15572,8 @@
       "cost": "$180–$400",
       "costLowUSD": 180,
       "costHighUSD": 400,
-      "notes": "The motor itself is inexpensive: retail stepper motors run about $10 to $100, with MRCOOL OEM motors listed at $60 to $97. The rest is access labor inside the head at standard HVAC hourly rates. Cheaper when combined with another repair on the same visit",
-      "updated": "2026-11-19"
+      "notes": "Retail stepper motors run about $10 to $100, with MRCOOL OEM motors at $60 to $97. The rest is access labor inside the head. Cheaper with another repair on the same visit.",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Mini Split Dripping Water in Heat Mode: Normal or a Fault?",
@@ -15812,6 +15770,62 @@
       "costHighUSD": 250,
       "notes": "Useful when the tray and line are slimed but the coil and wheel are still clean",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "No Flame in Furnace? 5 Reasons It Won't Light (Fix It)",
+      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace ignitor glows but no flame",
+      "item": "Flame sensor replaced by a technician",
+      "cost": "$150-$250",
+      "costLowUSD": 150,
+      "costHighUSD": 250,
+      "notes": "Parts plus labor total. Angi publishes the installed total without splitting part and labor, so no separate labor figure is stated here. Basis: Angi furnace repair pricing, checked December 2026. Relevant only when a flame appears and then drops out.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "No Flame in Furnace? 5 Reasons It Won't Light (Fix It)",
+      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace ignitor glows but no flame",
+      "item": "Gas valve replaced by a technician",
+      "cost": "$200-$600",
+      "costLowUSD": 200,
+      "costHighUSD": 600,
+      "notes": "Parts plus labor total, with the spread driven by valve model and access. Angi publishes the installed total without a part and labor split. Basis: Angi furnace repair pricing, checked December 2026.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "No Flame in Furnace? 5 Reasons It Won't Light (Fix It)",
+      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace ignitor glows but no flame",
+      "item": "Ignitor replaced by a technician",
+      "cost": "$150-$450",
+      "costLowUSD": 150,
+      "costHighUSD": 450,
+      "notes": "Parts plus labor total for a normal-hours visit. Angi puts a basic ignitor replacement at $150-$250, while Carrier puts professional replacement at $150-$450 when the diagnostic visit is folded in, so this row uses the wider complete-visit range. Basis: Angi and Carrier pricing, checked December 2026.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "No Flame in Furnace? 5 Reasons It Won't Light (Fix It)",
+      "guideUrl": "/heating-cooling/furnace/furnace-ignitor-glows-but-no-flame/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "furnace",
+      "keyword": "furnace ignitor glows but no flame",
+      "item": "Ignitor, part only",
+      "cost": "$20-$150",
+      "costLowUSD": 20,
+      "costHighUSD": 150,
+      "notes": "Parts only, labor $0 because nothing is installed yet, so the total is the part price. Basis: Carrier furnace ignitor pricing by brand and model, checked December 2026. The correct part must match the furnace model number, since ignitor shapes and ratings differ.",
+      "updated": "2026-12-27"
     },
     {
       "guide": "No Heat in the House: Five Checks Before You Call Anyone",
@@ -16934,7 +16948,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Pellet Stove Hopper Fire: What to Do in the First 5 Minutes",
+      "guide": "Pellet Stove Hopper Fire: Immediate Steps to Put It Out",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-hopper-fire/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16945,10 +16959,10 @@
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Heat travels up the tube and cooks the bearing grease and motor windings. Priced with the labor to pull the auger and clean the tube",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Pellet Stove Hopper Fire: What to Do in the First 5 Minutes",
+      "guide": "Pellet Stove Hopper Fire: Immediate Steps to Put It Out",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-hopper-fire/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16959,10 +16973,10 @@
       "costLowUSD": 300,
       "costHighUSD": 600,
       "notes": "Only when the board shows heat damage or the stove behaves erratically after the event. Get the diagnosis in writing before approving it",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Pellet Stove Hopper Fire: What to Do in the First 5 Minutes",
+      "guide": "Pellet Stove Hopper Fire: Immediate Steps to Put It Out",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-hopper-fire/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16973,10 +16987,10 @@
       "costLowUSD": 15,
       "costHighUSD": 40,
       "notes": "Match the temperature rating stamped on the old disc, 225 or 250 degrees on most stoves. The part is cheap; finding it is the job",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Pellet Stove Hopper Fire: What to Do in the First 5 Minutes",
+      "guide": "Pellet Stove Hopper Fire: Immediate Steps to Put It Out",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-hopper-fire/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16987,10 +17001,10 @@
       "costLowUSD": 15,
       "costHighUSD": 45,
       "notes": "Heat usually kills the lid gasket first. Match the rope diameter and length to your model; the dollar-bill test tells you if the door needs it too",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Pellet Stove Hopper Fire: What to Do in the First 5 Minutes",
+      "guide": "Pellet Stove Hopper Fire: Immediate Steps to Put It Out",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-hopper-fire/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -17001,7 +17015,7 @@
       "costLowUSD": 150,
       "costHighUSD": 300,
       "notes": "Hopper and auger emptied, feed and exhaust path cleaned, seals and switches checked, supervised test fire. The visit that decides whether the stove runs again",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Pellet Stove Installation Cost 2026: Total Price Guide",
@@ -17632,6 +17646,76 @@
       "costHighUSD": 350,
       "notes": "Slide plates, feed gates and feeder shields vary widely by brand (Harman feeder shields $181–$227); small gaskets run cheaper, and a warped or damaged hopper itself is usually a dealer-ordered part",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "Plinth Heater Not Working? Fix a Cold Unit or Dead Fan",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "plinth heater not working",
+      "item": "Diagnostic visit only",
+      "cost": "$125–$225",
+      "costLowUSD": 125,
+      "costHighUSD": 225,
+      "notes": "Estimate for a technician to prove whether the fault is flow, aquastat, fan, or power before parts are ordered; ask whether any fee is credited toward repair",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Plinth Heater Not Working? Fix a Cold Unit or Dead Fan",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "plinth heater not working",
+      "item": "Electric plinth heater installed by an electrician",
+      "cost": "$365–$705",
+      "costLowUSD": 365,
+      "costHighUSD": 705,
+      "notes": "Estimate from the part prices above plus typical labor of $150 to $350 for a like-for-like swap with no new wiring; a new circuit needs its own quote",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Plinth Heater Not Working? Fix a Cold Unit or Dead Fan",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "plinth heater not working",
+      "item": "Electric plinth heater unit, part only",
+      "cost": "$215–$355",
+      "costLowUSD": 215,
+      "costHighUSD": 355,
+      "notes": "Parts only, December 2026 retail: a Cadet Perfectoe unit listed at $214.99 and King Electric multi-watt units at $339.99 to $355.35; match voltage and wattage before ordering",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Plinth Heater Not Working? Fix a Cold Unit or Dead Fan",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "plinth heater not working",
+      "item": "Hydronic fan and motor assembly or aquastat, fitted",
+      "cost": "Quote by part number",
+      "costLowUSD": null,
+      "costHighUSD": null,
+      "notes": "Smith Quiet-One parts are replaceable, including the fan and motor assembly and aquastat S10046, but no verified retail part price was published in December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Plinth Heater Not Working? Fix a Cold Unit or Dead Fan",
+      "guideUrl": "/heating-cooling/boiler/kickspace-heater-not-working/",
+      "category": "heating-cooling",
+      "categoryName": "Heating & Cooling",
+      "subcategory": "boiler",
+      "keyword": "plinth heater not working",
+      "item": "Hydronic plinth heater replaced by a heating technician",
+      "cost": "Call for pricing",
+      "costLowUSD": null,
+      "costHighUSD": null,
+      "notes": "Smith hydronic unit pricing was not publicly listed at Ferguson in December 2026; the quote should separate unit, labor, drain-down, refill, and air purging",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Pressuretrol Settings: Why Your Boiler Runs Too High",
@@ -19787,76 +19871,6 @@
       "costLowUSD": 3000,
       "costHighUSD": 6500,
       "notes": "Compare like with like: full replacement of the same openings typically runs three to five times this figure (HomeGuide 2026)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "That Gray Box on Your Air Conditioner: Utility Saver Switch",
-      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "air-conditioning",
-      "keyword": "utility saver switch",
-      "item": "Bill credit you receive while enrolled",
-      "cost": "$25–$50 per year",
-      "costLowUSD": 25,
-      "costHighUSD": 50,
-      "notes": "Varies by utility and program. Xcel Energy has paid a $40 annual credit in some territories; other programs pay a monthly discount during the cooling season instead. This is what you give up when you unenroll. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "That Gray Box on Your Air Conditioner: Utility Saver Switch",
-      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "air-conditioning",
-      "keyword": "utility saver switch",
-      "item": "Enrollment and switch installation (if you choose to join)",
-      "cost": "$0",
-      "costLowUSD": 0,
-      "costHighUSD": 0,
-      "notes": "Utilities install and maintain the switch free through their contractor. Some programs pay a one-time enrollment incentive, for example $50 in PG&E's SmartAC program. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "That Gray Box on Your Air Conditioner: Utility Saver Switch",
-      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "air-conditioning",
-      "keyword": "utility saver switch",
-      "item": "HVAC diagnostic visit if you call a tech first",
-      "cost": "$89–$199",
-      "costLowUSD": 89,
-      "costHighUSD": 199,
-      "notes": "The wasted-trip cost this guide helps you avoid. Techs regularly arrive to find a healthy system in the middle of a utility cycling event, and the diagnostic fee still applies. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "That Gray Box on Your Air Conditioner: Utility Saver Switch",
-      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "air-conditioning",
-      "keyword": "utility saver switch",
-      "item": "Opting out of the program and switch removal",
-      "cost": "$0",
-      "costLowUSD": 0,
-      "costHighUSD": 0,
-      "notes": "Removal is normally done free by the utility or its contractor after you unenroll by phone or online. Ask whether removal needs an appointment and whether anyone needs to be home for yard access. Basis: sources named in the methodology box for this guide.",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "That Gray Box on Your Air Conditioner: Utility Saver Switch",
-      "guideUrl": "/heating-cooling/air-conditioning/utility-saver-switch/",
-      "category": "heating-cooling",
-      "categoryName": "Heating & Cooling",
-      "subcategory": "air-conditioning",
-      "keyword": "utility saver switch",
-      "item": "Replacing a failed contactor or capacitor found during a real breakdown check",
-      "cost": "$150–$450",
-      "costLowUSD": 150,
-      "costHighUSD": 450,
-      "notes": "Only relevant if your no-cooling problem turns out not to be the switch. Priced as a typical single-part outdoor-unit repair including the service call; the underlying HomeGuide and Angi figures for this part are not printed in this guide, so treat the band as unverified against a named source figure. Basis: sources named in the methodology box for this guide.",
       "updated": "2026-11-20"
     },
     {
@@ -22436,60 +22450,60 @@
       "updated": "2026-12-02"
     },
     {
-      "guide": "9 Essential Tools Every New Homeowner Actually Needs",
+      "guide": "9 Best Starter Tools Every First-Time Home Buyer Needs",
       "guideUrl": "/homeowner-basics/getting-started/homeowner-tools-starter-list/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
-      "keyword": "essential tools for new homeowners",
+      "keyword": "tools for first time home buyers",
       "item": "All nine tools plus the yard kit, bought this way",
       "cost": "$330–$570",
       "costLowUSD": 330,
       "costHighUSD": 570,
       "notes": "The three trip totals added together, rounded. Compare the 200-piece boxed set at $80–$150: cheaper on the day, and you will buy half of it twice. One avoided handyman call-out ($100–$200 minimum in most metros) pays for trip 1 outright",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "9 Essential Tools Every New Homeowner Actually Needs",
+      "guide": "9 Best Starter Tools Every First-Time Home Buyer Needs",
       "guideUrl": "/homeowner-basics/getting-started/homeowner-tools-starter-list/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
-      "keyword": "essential tools for new homeowners",
+      "keyword": "tools for first time home buyers",
       "item": "Trip 1, this weekend: plunger, tape, screwdriver, utility knife, headlamp",
       "cost": "$65–$120",
       "costLowUSD": 65,
       "costHighUSD": 120,
       "notes": "The hand basics, added up from the five tools' own ranges in this guide (checked November 2026). Every one of them gets used in the first week of living in a house, most of them in the first 48 hours",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "9 Essential Tools Every New Homeowner Actually Needs",
+      "guide": "9 Best Starter Tools Every First-Time Home Buyer Needs",
       "guideUrl": "/homeowner-basics/getting-started/homeowner-tools-starter-list/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
-      "keyword": "essential tools for new homeowners",
+      "keyword": "tools for first time home buyers",
       "item": "Trip 2, first month: drill/driver kit with bit set, hammer, pliers, adjustable wrench",
       "cost": "$165–$275",
       "costLowUSD": 165,
       "costHighUSD": 275,
       "notes": "The drill kit is $100–$160 of this on a mainstream 18V or 20V platform, plus a $15–$25 bit set; the hammer, pliers and wrench ranges in this guide make up the rest. The item ranges add to $163–$273, rounded here",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "9 Essential Tools Every New Homeowner Actually Needs",
+      "guide": "9 Best Starter Tools Every First-Time Home Buyer Needs",
       "guideUrl": "/homeowner-basics/getting-started/homeowner-tools-starter-list/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
       "subcategory": "getting-started",
-      "keyword": "essential tools for new homeowners",
+      "keyword": "tools for first time home buyers",
       "item": "Trip 3, first season: yard add-on kit (pruners, spade, hose, leaf rake, gloves)",
       "cost": "$100–$175",
       "costLowUSD": 100,
       "costHighUSD": 175,
       "notes": "Timed to the season you actually face first; a mower is a separate, bigger decision and is covered in this guide, not buried in this line",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Alarm System Beeping With No Code? Silence or Revive It",
@@ -23164,7 +23178,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guide": "Dryer Not Heating Up? 6 Common Causes & How to Fix It",
       "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23178,7 +23192,7 @@
       "updated": "2026-12-16"
     },
     {
-      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guide": "Dryer Not Heating Up? 6 Common Causes & How to Fix It",
       "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23192,7 +23206,7 @@
       "updated": "2026-12-16"
     },
     {
-      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guide": "Dryer Not Heating Up? 6 Common Causes & How to Fix It",
       "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23206,7 +23220,7 @@
       "updated": "2026-12-16"
     },
     {
-      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guide": "Dryer Not Heating Up? 6 Common Causes & How to Fix It",
       "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23220,7 +23234,7 @@
       "updated": "2026-12-16"
     },
     {
-      "guide": "Dryer Not Heating Up? Find Why Your Clothes Stay Damp",
+      "guide": "Dryer Not Heating Up? 6 Common Causes & How to Fix It",
       "guideUrl": "/homeowner-basics/getting-started/dryer-not-heating-up/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23234,7 +23248,7 @@
       "updated": "2026-12-16"
     },
     {
-      "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
+      "guide": "Dryer Takes Two Cycles to Dry? Top Causes & Quick Fixes",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23245,10 +23259,10 @@
       "costLowUSD": 150,
       "costHighUSD": 220,
       "notes": "Parts $20 to $50 plus estimated labor $130 to $170, same Denver May 2026 repair data. The part is cheap and the visit is most of the bill",
-      "updated": "2026-12-09"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
+      "guide": "Dryer Takes Two Cycles to Dry? Top Causes & Quick Fixes",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23259,10 +23273,10 @@
       "costLowUSD": 220,
       "costHighUSD": 330,
       "notes": "Parts $70 to $140 plus estimated labor $150 to $200, same Denver May 2026 repair data. Gas work belongs to a qualified technician and the vent must be checked first",
-      "updated": "2026-12-09"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
+      "guide": "Dryer Takes Two Cycles to Dry? Top Causes & Quick Fixes",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23273,10 +23287,10 @@
       "costLowUSD": 180,
       "costHighUSD": 280,
       "notes": "Parts $60 to $130 plus estimated labor $120 to $170, from Denver metro invoiced repairs in May 2026 on standard residential dryers. Brand and access change the part price",
-      "updated": "2026-12-09"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
+      "guide": "Dryer Takes Two Cycles to Dry? Top Causes & Quick Fixes",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23287,10 +23301,10 @@
       "costLowUSD": 104,
       "costHighUSD": 188,
       "notes": "Service total with labor included and no parts, Angi 2026 national range with a $145 average across 15,385 verified projects. Roof and second-floor exits sit above this band because access drives the price",
-      "updated": "2026-12-09"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Dryer Takes Two Cycles to Dry? Test the Vent First",
+      "guide": "Dryer Takes Two Cycles to Dry? Top Causes & Quick Fixes",
       "guideUrl": "/homeowner-basics/getting-started/dryer-takes-two-cycles-to-dry/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23301,7 +23315,7 @@
       "costLowUSD": 20,
       "costHighUSD": 50,
       "notes": "Parts only, checked December 2026 against Angi 2026 guidance for do-it-yourself kits. Buy enough rod length for your full run and tape the joints so they cannot unscrew inside the duct",
-      "updated": "2026-12-09"
+      "updated": "2026-12-27"
     },
     {
       "guide": "First Time Homeowner Checklist: The First 30 Days Done Right",
@@ -23514,7 +23528,7 @@
       "updated": "2026-12-18"
     },
     {
-      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guide": "Fridge Leaking Water Inside or Underneath? 5 Easy Fixes",
       "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23525,10 +23539,10 @@
       "costLowUSD": 150,
       "costHighUSD": 260,
       "notes": "Parts usually $0 to $30 for a drain tube or duckbill piece; estimated labor $40 to $120 per hour plus diagnostic time within the total; parts plus labor total $150 to $260. Applies across Samsung, LG, GE, Whirlpool and Frigidaire models, access dependent. Basis: Angi 2026 refrigerator repair cost data and published drain cleaning ranges, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guide": "Fridge Leaking Water Inside or Underneath? 5 Easy Fixes",
       "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23539,10 +23553,10 @@
       "costLowUSD": 100,
       "costHighUSD": 250,
       "notes": "Heater part varies by model and sits inside the installed total; estimated labor $40 to $120 per hour; parts plus labor total $100 to $250 when the heater alone failed. Sensor or control faults beside it change the bill. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guide": "Fridge Leaking Water Inside or Underneath? 5 Easy Fixes",
       "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23553,10 +23567,10 @@
       "costLowUSD": 75,
       "costHighUSD": 200,
       "notes": "Gasket part about $30 to $50 for many models; estimated labor $40 to $120 per hour within the total; parts plus labor total $75 to $200. Brand and model set the exact gasket shape and price. Basis: Angi 2026 refrigerator repair cost data, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guide": "Fridge Leaking Water Inside or Underneath? 5 Easy Fixes",
       "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23567,10 +23581,10 @@
       "costLowUSD": 100,
       "costHighUSD": 300,
       "notes": "Parts vary from a fill tube to a module by brand and model; estimated labor $40 to $120 per hour within the total; parts plus labor total $100 to $300. A full ice maker assembly can cost more. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Fridge Leaking Water Inside? Stop Puddles Under Drawers",
+      "guide": "Fridge Leaking Water Inside or Underneath? 5 Easy Fixes",
       "guideUrl": "/homeowner-basics/built-in-systems/refrigerator-leaking-water-inside/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -23581,7 +23595,7 @@
       "costLowUSD": 100,
       "costHighUSD": 250,
       "notes": "Valve part varies by brand and model and sits inside the installed total; estimated labor $40 to $120 per hour; parts plus labor total $100 to $250 for common models. French door and built-in access can raise the quote. Basis: Angi 2026 refrigerator repair data quoted in published cost guides, checked December 2026",
-      "updated": "2026-12-18"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Front Door Sticks in Winter? Read the Rub Marks First",
@@ -24914,6 +24928,76 @@
       "updated": "2026-11-19"
     },
     {
+      "guide": "How to Replace a Snow Blower Pull Cord (Step-by-Step)",
+      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "snow blower pull cord won't retract",
+      "item": "Complete recoil starter assembly (parts)",
+      "cost": "$45–$75",
+      "costLowUSD": 45,
+      "costHighUSD": 75,
+      "notes": "Parts only, matched by part number to your engine. The Briggs and Stratton rewind starter 497680 lists at $52.95 at AppliancePartsPros (checked December 2026); aftermarket assemblies for Ariens AX engines run $27 to $32. Labor (est.): $40–$90, so $85–$165 fitted. Buy by engine model number, never by looks alone",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How to Replace a Snow Blower Pull Cord (Step-by-Step)",
+      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "snow blower pull cord won't retract",
+      "item": "Flywheel shear key replacement (shop)",
+      "cost": "$80–$155",
+      "costLowUSD": 80,
+      "costHighUSD": 155,
+      "notes": "Parts plus labor. Parts: $5–$15 for the key itself. Labor (est.): $75–$140 at typical small-engine shop rates, because the flywheel must come off with a puller and the nut torqued to the manufacturer's specification. Brand and model move this figure more than any other in the table",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How to Replace a Snow Blower Pull Cord (Step-by-Step)",
+      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "snow blower pull cord won't retract",
+      "item": "Recoil pulley and spring assembly (parts)",
+      "cost": "$20–$25",
+      "costLowUSD": 20,
+      "costHighUSD": 25,
+      "notes": "Parts only. The Briggs and Stratton pulley and spring assembly 498144 lists at $20.59 at AppliancePartsPros (checked December 2026) and fits a wide range of Briggs snow engines. Labor (est.): $40–$90 at typical shop rates, so $60–$115 fitted. A spring that snapped from fatigue is replaced, not reused",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How to Replace a Snow Blower Pull Cord (Step-by-Step)",
+      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "snow blower pull cord won't retract",
+      "item": "Shop diagnosis (bench check)",
+      "cost": "$40–$90",
+      "costLowUSD": 40,
+      "costHighUSD": 90,
+      "notes": "Labor only; no parts. You are buying certainty about whether the fault is the recoil or the engine. Ask first whether the fee is credited toward the repair. Basis: typical independent small-engine shop charges, December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How to Replace a Snow Blower Pull Cord (Step-by-Step)",
+      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "getting-started",
+      "keyword": "snow blower pull cord won't retract",
+      "item": "Starter rope (parts)",
+      "cost": "$5–$12",
+      "costLowUSD": 5,
+      "costHighUSD": 12,
+      "notes": "Parts only, matched by diameter and length to your model. Labor (est.): $40–$75 at typical small-engine shop rates, so $45–$85 fitted. Basis: UpgradedHome lists a replacement rope at about $5 on average and a spring at $5 to $25; checked December 2026",
+      "updated": "2026-12-27"
+    },
+    {
       "guide": "How to Winterize a Hot Tub Before the First Hard Freeze",
       "guideUrl": "/homeowner-basics/getting-started/how-to-winterize-a-hot-tub/",
       "category": "homeowner-basics",
@@ -25264,76 +25348,6 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
-      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "built-in-systems",
-      "keyword": "microwave plate not turning",
-      "item": "Drive coupler, owner fitted",
-      "cost": "$5–$10",
-      "costLowUSD": 5,
-      "costHighUSD": 10,
-      "notes": "Parts only $5–$10 for a model-matched coupler; estimated labor $0 for an owner swap from inside the cavity; parts plus labor total $5–$10. A technician visit for the same part runs about $40–$80 total in the local Fallbrook sample, and that paid case is a seized or fused coupler, not a simple lift-off swap. Angi lists minimum service fees of $60–$100 nationally, so many owners will see a higher floor than the local sample. Basis: RepairOrBin part pricing, Appliance Repair Fallbrook technician pricing, and Angi 2026 minimum service fees, checked December 2026",
-      "updated": "2026-12-16"
-    },
-    {
-      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
-      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "built-in-systems",
-      "keyword": "microwave plate not turning",
-      "item": "Glass turntable plate, owner fitted",
-      "cost": "$15–$30",
-      "costLowUSD": 15,
-      "costHighUSD": 30,
-      "notes": "Parts only $15–$30 for a replacement glass tray in the cited range; estimated labor $0; parts plus labor total $15–$30. Measure diameter and center pattern and confirm by model number before ordering. Basis: RepairOrBin part pricing, checked December 2026",
-      "updated": "2026-12-16"
-    },
-    {
-      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
-      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "built-in-systems",
-      "keyword": "microwave plate not turning",
-      "item": "New countertop microwave",
-      "cost": "$100–$300",
-      "costLowUSD": 100,
-      "costHighUSD": 300,
-      "notes": "Appliance only, no installation labor; parts plus labor total $100–$300 for a countertop unit you set in place yourself. Over-the-range and built-in replacements cost more because fit, venting, and mounting enter the bill, so get that replacement quoted by exact model, opening size, vent route, and mounting scope rather than from a countertop price. Basis: Appliance Repair Fallbrook replacement range, checked December 2026",
-      "updated": "2026-12-16"
-    },
-    {
-      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
-      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "built-in-systems",
-      "keyword": "microwave plate not turning",
-      "item": "Roller ring or roller guide, owner fitted",
-      "cost": "$5–$15",
-      "costLowUSD": 5,
-      "costHighUSD": 15,
-      "notes": "Parts only $5–$15; estimated labor $0 for an owner swap with power disconnected; parts plus labor total $5–$15. Ring diameter and wheel count must match the model. Basis: RepairOrBin part pricing, checked December 2026",
-      "updated": "2026-12-16"
-    },
-    {
-      "guide": "Microwave Plate Not Turning? Fix the Stuck Turntable",
-      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "built-in-systems",
-      "keyword": "microwave plate not turning",
-      "item": "Turntable motor replaced by a technician",
-      "cost": "$80–$150",
-      "costLowUSD": 80,
-      "costHighUSD": 150,
-      "notes": "Parts plus labor total $80–$150; motor part alone is commonly $10–$20 in the cited part pricing, with estimated labor and service visit making up the rest at $50–$100 per hour. Basis: Angi 2026 microwave repair cost guide and RepairOrBin part pricing, checked December 2026",
-      "updated": "2026-12-16"
-    },
-    {
       "guide": "Microwave Sparking Inside? Stop Arcing Before It Burns",
       "guideUrl": "/homeowner-basics/built-in-systems/microwave-sparking-inside/",
       "category": "homeowner-basics",
@@ -25402,6 +25416,76 @@
       "costHighUSD": 180,
       "notes": "Part about $6–$12; estimated labor and service visit make up the rest; parts plus labor total $100–$180. Basis: LEVKO published pricing for GE, Samsung, Whirlpool and similar countertop and over-the-range models, checked December 2026",
       "updated": "2026-12-12"
+    },
+    {
+      "guide": "Microwave Turntable Won't Turn? How to Fix It Fast",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Drive coupler, owner fitted",
+      "cost": "$5–$10",
+      "costLowUSD": 5,
+      "costHighUSD": 10,
+      "notes": "Parts $5–$10, model-matched coupler; owner labor $0 from inside cavity; total $5–$10. Technician visit, same part: about $40–$80 in local Fallbrook sample, for seized/fused coupler, not simple lift-off swap. Angi national minimum service fees $60–$100, so many owners see higher floor. Basis: RepairOrBin, Appliance Repair Fallbrook, Angi 2026; checked December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Microwave Turntable Won't Turn? How to Fix It Fast",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Glass turntable plate, owner fitted",
+      "cost": "$15–$30",
+      "costLowUSD": 15,
+      "costHighUSD": 30,
+      "notes": "Parts only $15–$30 for a replacement glass tray in the cited range; estimated labor $0; parts plus labor total $15–$30. Measure diameter and center pattern and confirm by model number before ordering. Basis: RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Microwave Turntable Won't Turn? How to Fix It Fast",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "New countertop microwave",
+      "cost": "$100–$300",
+      "costLowUSD": 100,
+      "costHighUSD": 300,
+      "notes": "Appliance only, no installation labor; total $100–$300 for a countertop unit you set in place. Over-the-range and built-in replacements cost more, since fit, venting, and mounting enter the bill. Quote by exact model, opening size, vent route, and mounting scope, not from a countertop price. Basis: Appliance Repair Fallbrook replacement range, checked December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Microwave Turntable Won't Turn? How to Fix It Fast",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Roller ring or roller guide, owner fitted",
+      "cost": "$5–$15",
+      "costLowUSD": 5,
+      "costHighUSD": 15,
+      "notes": "Parts only $5–$15; estimated labor $0 for an owner swap with power disconnected; parts plus labor total $5–$15. Ring diameter and wheel count must match the model. Basis: RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Microwave Turntable Won't Turn? How to Fix It Fast",
+      "guideUrl": "/homeowner-basics/built-in-systems/microwave-plate-not-turning/",
+      "category": "homeowner-basics",
+      "categoryName": "Homeowner Basics",
+      "subcategory": "built-in-systems",
+      "keyword": "microwave plate not turning",
+      "item": "Turntable motor replaced by a technician",
+      "cost": "$80–$150",
+      "costLowUSD": 80,
+      "costHighUSD": 150,
+      "notes": "Parts plus labor total $80–$150; motor part alone is commonly $10–$20 in the cited part pricing, with estimated labor and service visit making up the rest at $50–$100 per hour. Basis: Angi 2026 microwave repair cost guide and RepairOrBin part pricing, checked December 2026",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Monthly Home Maintenance Checklist: The 15-Minute Routine",
@@ -26034,77 +26118,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Snow Blower Pull Cord Won't Retract? Fix the Recoil Starter",
-      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "getting-started",
-      "keyword": "snow blower pull cord won't retract",
-      "item": "Complete recoil starter assembly (parts)",
-      "cost": "$45–$75",
-      "costLowUSD": 45,
-      "costHighUSD": 75,
-      "notes": "Parts only, matched by part number to your engine. The Briggs and Stratton rewind starter 497680 lists at $52.95 at AppliancePartsPros (checked December 2026); aftermarket assemblies for Ariens AX engines run $27 to $32. Labor (est.): $40–$90, so $85–$165 fitted. Buy by engine model number, never by looks alone",
-      "updated": "2026-12-07"
-    },
-    {
-      "guide": "Snow Blower Pull Cord Won't Retract? Fix the Recoil Starter",
-      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "getting-started",
-      "keyword": "snow blower pull cord won't retract",
-      "item": "Flywheel shear key replacement (shop)",
-      "cost": "$80–$155",
-      "costLowUSD": 80,
-      "costHighUSD": 155,
-      "notes": "Parts plus labor. Parts: $5–$15 for the key itself. Labor (est.): $75–$140 at typical small-engine shop rates, because the flywheel must come off with a puller and the nut torqued to the manufacturer's specification. Brand and model move this figure more than any other in the table",
-      "updated": "2026-12-07"
-    },
-    {
-      "guide": "Snow Blower Pull Cord Won't Retract? Fix the Recoil Starter",
-      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "getting-started",
-      "keyword": "snow blower pull cord won't retract",
-      "item": "Recoil pulley and spring assembly (parts)",
-      "cost": "$20–$25",
-      "costLowUSD": 20,
-      "costHighUSD": 25,
-      "notes": "Parts only. The Briggs and Stratton pulley and spring assembly 498144 lists at $20.59 at AppliancePartsPros (checked December 2026) and fits a wide range of Briggs snow engines. Labor (est.): $40–$90 at typical shop rates, so $60–$115 fitted. A spring that snapped from fatigue is replaced, not reused",
-      "updated": "2026-12-07"
-    },
-    {
-      "guide": "Snow Blower Pull Cord Won't Retract? Fix the Recoil Starter",
-      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "getting-started",
-      "keyword": "snow blower pull cord won't retract",
-      "item": "Shop diagnosis (bench check)",
-      "cost": "$40–$90",
-      "costLowUSD": 40,
-      "costHighUSD": 90,
-      "notes": "Labor only; no parts. What you are buying is certainty about whether the fault is the recoil or the engine before you pay for parts. Before you hand the machine over, ask whether the fee is credited toward the repair if you go ahead with them: some shops credit it in full, some in part, some not at all, and it is a fair question to settle first. Basis: typical independent small-engine shop charges, December 2026",
-      "updated": "2026-12-07"
-    },
-    {
-      "guide": "Snow Blower Pull Cord Won't Retract? Fix the Recoil Starter",
-      "guideUrl": "/homeowner-basics/getting-started/snow-blower-pull-cord-wont-retract/",
-      "category": "homeowner-basics",
-      "categoryName": "Homeowner Basics",
-      "subcategory": "getting-started",
-      "keyword": "snow blower pull cord won't retract",
-      "item": "Starter rope (parts)",
-      "cost": "$5–$12",
-      "costLowUSD": 5,
-      "costHighUSD": 12,
-      "notes": "Parts only, matched by diameter and length to your model. Labor (est.): $40–$75 at typical small-engine shop rates, so $45–$85 fitted. Basis: UpgradedHome lists a replacement rope at about $5 on average and a spring at $5 to $25; checked December 2026",
-      "updated": "2026-12-07"
-    },
-    {
-      "guide": "Snow Blower Repair Cost 2026: What Each Fix Runs and Why",
+      "guide": "Snow Blower Repair & Service Cost: 2026 Price Guide",
       "guideUrl": "/homeowner-basics/getting-started/snow-blower-repair-cost/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26115,10 +26129,10 @@
       "costLowUSD": 120,
       "costHighUSD": 220,
       "notes": "The most common snow-season bill. A replacement carburetor fitted runs $180–$320 and shops often prefer it on badly varnished units because the result is guaranteed. Source: Toolbench and KitQuarter repair pricing.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Snow Blower Repair Cost 2026: What Each Fix Runs and Why",
+      "guide": "Snow Blower Repair & Service Cost: 2026 Price Guide",
       "guideUrl": "/homeowner-basics/getting-started/snow-blower-repair-cost/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26129,10 +26143,10 @@
       "costLowUSD": 90,
       "costHighUSD": 180,
       "notes": "Belt itself is $15–$40. Price assumes one belt; a shop that finds both belts worn will quote $140–$240 for the pair, which is usually worth doing while the cover is off. Source: Home Depot and Zoro parts prices; shop rate pages.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Snow Blower Repair Cost 2026: What Each Fix Runs and Why",
+      "guide": "Snow Blower Repair & Service Cost: 2026 Price Guide",
       "guideUrl": "/homeowner-basics/getting-started/snow-blower-repair-cost/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26142,11 +26156,11 @@
       "cost": "$150–$300",
       "costLowUSD": 150,
       "costHighUSD": 300,
-      "notes": "The rubber-rimmed drive disc itself is $20–$50. The rest is labor to split the machine and stand it in the manual's service position on its housing, with fuel shut off or drained as directed so fuel and oil do not spill. The classic fix when the engine runs but the wheels will not pull. Source: Ariens store and Zoro parts prices; shop rate pages.",
-      "updated": "2026-11-20"
+      "notes": "The rubber-rimmed drive disc itself is $20–$50. The rest is labor to split the machine and stand it in the manual's service position on its housing, with fuel shut off or drained as directed so fuel and oil do not spill. The classic fix when the engine runs but the wheels will not pull.",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Snow Blower Repair Cost 2026: What Each Fix Runs and Why",
+      "guide": "Snow Blower Repair & Service Cost: 2026 Price Guide",
       "guideUrl": "/homeowner-basics/getting-started/snow-blower-repair-cost/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26157,10 +26171,10 @@
       "costLowUSD": 90,
       "costHighUSD": 160,
       "notes": "Oil change, new plug, fuel system check, belt and cable inspection, shear pin and scraper check. Mobile services charge $120–$200 because they come to your garage. Source: Theisen Service Center and West Michigan Small Engine Repair rate pages.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Snow Blower Repair Cost 2026: What Each Fix Runs and Why",
+      "guide": "Snow Blower Repair & Service Cost: 2026 Price Guide",
       "guideUrl": "/homeowner-basics/getting-started/snow-blower-repair-cost/",
       "category": "homeowner-basics",
       "categoryName": "Homeowner Basics",
@@ -26171,7 +26185,7 @@
       "costLowUSD": 40,
       "costHighUSD": 90,
       "notes": "The pins themselves are $5–$15 a pair. You are paying the shop minimum, which is why owners do this one themselves from the manual, with a spare pin from the parts drawer. Source: Ariens store parts prices; shop rate pages.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Snow Blower Won't Move? Diagnose the Drive System in Order",
@@ -28750,7 +28764,7 @@
       "updated": "2026-11-16"
     },
     {
-      "guide": "How Many Layers of Shingles on the Roof? Count in 10 Minutes",
+      "guide": "How Many Layers of Shingles Are Allowed on a Roof?",
       "guideUrl": "/roof-drainage/roof/how-many-layers-of-shingles-on-my-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28760,11 +28774,11 @@
       "cost": "$0",
       "costLowUSD": 0,
       "costHighUSD": 0,
-      "notes": "Ladder, phone camera and a flashlight; the count itself is free and takes about ten minutes",
-      "updated": "2026-11-20"
+      "notes": "Ladder, phone camera and a flashlight; the count itself is free and done from the roof edge",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "How Many Layers of Shingles on the Roof? Count in 10 Minutes",
+      "guide": "How Many Layers of Shingles Are Allowed on a Roof?",
       "guideUrl": "/roof-drainage/roof/how-many-layers-of-shingles-on-my-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28775,10 +28789,10 @@
       "costLowUSD": 750,
       "costHighUSD": 2000,
       "notes": "Extra stripping labor plus dump weight per layer across a whole roof; this is the line to pin down in writing before work starts",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "How Many Layers of Shingles on the Roof? Count in 10 Minutes",
+      "guide": "How Many Layers of Shingles Are Allowed on a Roof?",
       "guideUrl": "/roof-drainage/roof/how-many-layers-of-shingles-on-my-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28789,10 +28803,10 @@
       "costLowUSD": 9000,
       "costHighUSD": 16000,
       "notes": "Includes stripping to the deck, new underlayment and disposal; steep, cut-up or two-story roofs run higher",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "How Many Layers of Shingles on the Roof? Count in 10 Minutes",
+      "guide": "How Many Layers of Shingles Are Allowed on a Roof?",
       "guideUrl": "/roof-drainage/roof/how-many-layers-of-shingles-on-my-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28803,10 +28817,10 @@
       "costLowUSD": 150,
       "costHighUSD": 400,
       "notes": "A roofer or home inspector who is not bidding the job; worth it when a quote claims three or more layers",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "How Many Layers of Shingles on the Roof? Count in 10 Minutes",
+      "guide": "How Many Layers of Shingles Are Allowed on a Roof?",
       "guideUrl": "/roof-drainage/roof/how-many-layers-of-shingles-on-my-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -28817,7 +28831,7 @@
       "costLowUSD": 7000,
       "costHighUSD": 12000,
       "notes": "Typical single-story house roof; skips tear-off labor and disposal, which is the entire saving",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
       "guide": "How Much Do Roof De-Icing Cables Cost in 2026? Kits vs Pro",
@@ -28888,6 +28902,62 @@
       "costHighUSD": 2000,
       "notes": "Covers most single-eave and two-eave jobs on walkable roofs. Steep, two-story, valley-heavy or hard-wired self-regulating jobs run $2,000–$4,500",
       "updated": "2026-11-19"
+    },
+    {
+      "guide": "How Much Does a Radon Mitigation System Cost in 2026?",
+      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "basement-water",
+      "keyword": "radon mitigation cost",
+      "item": "Crawl-space, block-wall, or multi-point system",
+      "cost": "$1,500–$3,500",
+      "costLowUSD": 1500,
+      "costHighUSD": 3500,
+      "notes": "A membrane over crawl-space soil, suction into hollow block walls, or a second suction point adds material and labor. Combined systems can pass this band.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How Much Does a Radon Mitigation System Cost in 2026?",
+      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "basement-water",
+      "keyword": "radon mitigation cost",
+      "item": "Fan replacement, installed",
+      "cost": "$300–$600",
+      "costLowUSD": 300,
+      "costHighUSD": 600,
+      "notes": "The fan is the only moving part and the predictable wear item. Expect this once in a typical 10-year window, plus yearly electricity while it runs.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How Much Does a Radon Mitigation System Cost in 2026?",
+      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "basement-water",
+      "keyword": "radon mitigation cost",
+      "item": "Professional radon test, before and after mitigation",
+      "cost": "$150–$700",
+      "costLowUSD": 150,
+      "costHighUSD": 700,
+      "notes": "Short do-it-yourself kits cost far less. The hired price covers a certified tester, closed-house setup, and a written report a buyer or lender will accept.",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "How Much Does a Radon Mitigation System Cost in 2026?",
+      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
+      "category": "roof-drainage",
+      "categoryName": "Roof & Drainage",
+      "subcategory": "basement-water",
+      "keyword": "radon mitigation cost",
+      "item": "Standard sub-slab system, one suction point",
+      "cost": "$1,000–$2,000",
+      "costLowUSD": 1000,
+      "costHighUSD": 2000,
+      "notes": "The common basement job: suction pit, PVC pipe, inline fan, sealing, and a manometer. Finished walls and long pipe runs land high.",
+      "updated": "2026-12-27"
     },
     {
       "guide": "How Much Snow Can a Roof Hold? Weight Decides Not Depth",
@@ -29856,62 +29926,6 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Radon Mitigation Cost in 2026: the Real Installed Price",
-      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "basement-water",
-      "keyword": "radon mitigation cost",
-      "item": "Crawl-space, block-wall, or multi-point system",
-      "cost": "$1,500–$3,500",
-      "costLowUSD": 1500,
-      "costHighUSD": 3500,
-      "notes": "A membrane over crawl-space soil, suction into hollow block walls, or a second suction point all add material and labor. Very large or combined systems can pass this band",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Radon Mitigation Cost in 2026: the Real Installed Price",
-      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "basement-water",
-      "keyword": "radon mitigation cost",
-      "item": "Fan replacement, installed",
-      "cost": "$300–$600",
-      "costLowUSD": 300,
-      "costHighUSD": 600,
-      "notes": "The fan is the only moving part and the predictable wear item. Expect to pay this once in a typical 10-year window, plus $65 to $113 a year in electricity while it runs",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Radon Mitigation Cost in 2026: the Real Installed Price",
-      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "basement-water",
-      "keyword": "radon mitigation cost",
-      "item": "Professional radon test, before and after mitigation",
-      "cost": "$150–$700",
-      "costLowUSD": 150,
-      "costHighUSD": 700,
-      "notes": "Short do-it-yourself kits cost far less; the hired price covers a certified tester, closed-house setup, and a written report a buyer, seller, or lender will accept",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Radon Mitigation Cost in 2026: the Real Installed Price",
-      "guideUrl": "/roof-drainage/basement-water/radon-mitigation-cost/",
-      "category": "roof-drainage",
-      "categoryName": "Roof & Drainage",
-      "subcategory": "basement-water",
-      "keyword": "radon mitigation cost",
-      "item": "Standard sub-slab system, one suction point",
-      "cost": "$1,000–$2,000",
-      "costLowUSD": 1000,
-      "costHighUSD": 2000,
-      "notes": "The common basement job: suction pit under the slab, PVC pipe, inline fan, sealing, and a manometer. Simple slab houses land low; finished walls and long pipe runs land high",
-      "updated": "2026-11-20"
-    },
-    {
       "guide": "Roof Flashing Leak Repair Cost 2026: Reseal vs Reflash",
       "guideUrl": "/roof-drainage/roof/roof-flashing-repair-cost/",
       "category": "roof-drainage",
@@ -30556,21 +30570,21 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Should You Rake Snow Off Your Roof? How to Do It Safely",
+      "guide": "Should You Remove Snow From Your Roof? Safe Limits",
       "guideUrl": "/roof-drainage/roof/should-you-rake-snow-off-your-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
       "subcategory": "roof",
       "keyword": "how to rake snow off a roof safely (roof rake)",
-      "item": "Calcium chloride ice melt, 20–50 lb bag",
-      "cost": "$15–$30",
-      "costLowUSD": 15,
-      "costHighUSD": 30,
+      "item": "Calcium chloride ice melt, 50 lb bag",
+      "cost": "$29.97",
+      "costLowUSD": 29.97,
+      "costHighUSD": 29.97,
       "notes": "For the stocking/channel trick on an existing dam. Calcium chloride only. Never rock salt on a roof. Source: Home Depot retail listing.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Should You Rake Snow Off Your Roof? How to Do It Safely",
+      "guide": "Should You Remove Snow From Your Roof? Safe Limits",
       "guideUrl": "/roof-drainage/roof/should-you-rake-snow-off-your-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -30581,10 +30595,10 @@
       "costLowUSD": 200,
       "costHighUSD": 600,
       "notes": "Crew clears the roof from ladders or the roof itself; price climbs with pitch, height and snow depth. Source: Angi.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Should You Rake Snow Off Your Roof? How to Do It Safely",
+      "guide": "Should You Remove Snow From Your Roof? Safe Limits",
       "guideUrl": "/roof-drainage/roof/should-you-rake-snow-off-your-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
@@ -30595,35 +30609,35 @@
       "costLowUSD": 600,
       "costHighUSD": 1800,
       "notes": "Often billed around $400–$600 an hour with a two-hour minimum; the fix once a dam is built and leaking. Source: Fixr.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Should You Rake Snow Off Your Roof? How to Do It Safely",
+      "guide": "Should You Remove Snow From Your Roof? Safe Limits",
       "guideUrl": "/roof-drainage/roof/should-you-rake-snow-off-your-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
       "subcategory": "roof",
       "keyword": "how to rake snow off a roof safely (roof rake)",
       "item": "Roof rake with wheels or rollers (up to 24 ft)",
-      "cost": "$50–$200",
-      "costLowUSD": 50,
-      "costHighUSD": 200,
+      "cost": "$51–$192",
+      "costLowUSD": 51,
+      "costHighUSD": 192,
       "notes": "Rolls on the shingles instead of scraping; the kindest option for older roofs and longer reaches. Source: Home Depot retail listings.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Should You Rake Snow Off Your Roof? How to Do It Safely",
+      "guide": "Should You Remove Snow From Your Roof? Safe Limits",
       "guideUrl": "/roof-drainage/roof/should-you-rake-snow-off-your-roof/",
       "category": "roof-drainage",
       "categoryName": "Roof & Drainage",
       "subcategory": "roof",
       "keyword": "how to rake snow off a roof safely (roof rake)",
       "item": "Roof rake, telescoping, plastic blade (16–21 ft)",
-      "cost": "$35–$90",
-      "costLowUSD": 35,
-      "costHighUSD": 90,
+      "cost": "$49–$70",
+      "costLowUSD": 49,
+      "costHighUSD": 70,
       "notes": "The standard DIY tool; buy for reach first, blade width second. Source: Home Depot retail listings.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Should You Run a Dehumidifier in the Basement in Winter?",
@@ -33454,6 +33468,76 @@
       "updated": "2026-11-20"
     },
     {
+      "guide": "Cost to Thaw Frozen Pipes: 2026 Plumber Price Guide",
+      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "cost to thaw frozen pipes",
+      "item": "DIY thaw (hair dryer, heating pad, hot towels)",
+      "cost": "$0–$40",
+      "costLowUSD": 0,
+      "costHighUSD": 40,
+      "notes": "Free with tools you own. The $40 end buys heat tape or a heating pad. Your real cost is one to three hours of slow, careful warming",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Cost to Thaw Frozen Pipes: 2026 Plumber Price Guide",
+      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "cost to thaw frozen pipes",
+      "item": "Emergency or after-hours thaw visit",
+      "cost": "$300–$800",
+      "costLowUSD": 300,
+      "costHighUSD": 800,
+      "notes": "Nights, weekends, and holidays carry a call-out fee plus rates 1.5 to 3 times standard. Still cheaper than a burst pipe",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Cost to Thaw Frozen Pipes: 2026 Plumber Price Guide",
+      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "cost to thaw frozen pipes",
+      "item": "If the pipe already burst: section repair (accessible pipe)",
+      "cost": "$150–$1,000",
+      "costLowUSD": 150,
+      "costHighUSD": 1000,
+      "notes": "A different job from thawing: cut out and replace the split section where you can reach it. Angi puts the average burst repair near $500",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Cost to Thaw Frozen Pipes: 2026 Plumber Price Guide",
+      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "cost to thaw frozen pipes",
+      "item": "If the pipe already burst: section repair (pipe in a finished wall)",
+      "cost": "$1,000–$2,500+",
+      "costLowUSD": 1000,
+      "costHighUSD": 2500,
+      "notes": "The same repair behind finished drywall, including opening and patching the wall. Water damage cleanup is separate, mostly $1,400 to $6,400",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Cost to Thaw Frozen Pipes: 2026 Plumber Price Guide",
+      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "cost to thaw frozen pipes",
+      "item": "Plumber thaw-only visit, standard hours",
+      "cost": "$100–$500",
+      "costLowUSD": 100,
+      "costHighUSD": 500,
+      "notes": "Pipe intact, thaw only. Advertised flat thaw fees sit near $100 for an easy freeze. Hard access and hourly billing push toward $500",
+      "updated": "2026-12-27"
+    },
+    {
       "guide": "Dishwasher Air Gap Leaking? Causes and Cleaning Fix",
       "guideUrl": "/water-waste/plumbing/water-coming-out-of-dishwasher-air-gap/",
       "category": "water-waste",
@@ -35526,74 +35610,144 @@
       "updated": "2026-12-11"
     },
     {
-      "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
+      "guide": "Hot Water Frozen but Cold Works? Why & How to Thaw It",
+      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "why is my hot water frozen but cold works",
+      "item": "Dip tube replaced (pro), if the heater is the real culprit",
+      "cost": "$100–$300",
+      "costLowUSD": 100,
+      "costHighUSD": 300,
+      "notes": "Part $10–$30 across HomeGuide and ABS Pipes; the rest is labor to drain the tank and pull the cold inlet. Basis: both guides (November 2026) put professional replacement at $100–$300; Angi's average is about $150. Only worth it on a tank young enough to keep",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Hot Water Frozen but Cold Works? Why & How to Thaw It",
+      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "why is my hot water frozen but cold works",
+      "item": "DIY thaw of an exposed line (hair dryer, towels, an hour of patience)",
+      "cost": "$0–$20",
+      "costLowUSD": 0,
+      "costHighUSD": 20,
+      "notes": "Costs nothing if you own a hair dryer. A basic heating pad runs about $15–$20 at a big-box store (Sunbeam standard pad $18.54 at Walmart, November 2026) and will serve every cold snap after it",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Hot Water Frozen but Cold Works? Why & How to Thaw It",
+      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "why is my hot water frozen but cold works",
+      "item": "Foam sleeves and heat tape on the exposed run (DIY)",
+      "cost": "$25–$75",
+      "costLowUSD": 25,
+      "costHighUSD": 75,
+      "notes": "The permanent fix for the stretch that froze. Basis: Frost King 18 ft Automatic Electric Heat Cable Kit HC18A $42.48 at Home Depot (November 2026); foam sleeves run about $0.50–$2 per foot. Sleeves alone sit near the low end; cable plus sleeves sit near the high end",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Hot Water Frozen but Cold Works? Why & How to Thaw It",
+      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "why is my hot water frozen but cold works",
+      "item": "Plumber service call to locate and thaw a frozen line",
+      "cost": "$150–$400",
+      "costLowUSD": 150,
+      "costHighUSD": 400,
+      "notes": "Higher when the freeze is inside a wall and the plumber has to open drywall to reach it. Basis: Angi puts a simple thaw at a flat fee of about $100; ABS Pipes puts standard professional thawing at $200–$600; a cold-snap visit lands between the two. Ask whether the visit includes checking the rest of the run for splits",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Hot Water Frozen but Cold Works? Why & How to Thaw It",
+      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "category": "water-waste",
+      "categoryName": "Water & Waste",
+      "subcategory": "plumbing",
+      "keyword": "why is my hot water frozen but cold works",
+      "item": "Split pipe repair (pro), accessible pipe or inside a finished wall",
+      "cost": "$150–$2,500+",
+      "costLowUSD": 150,
+      "costHighUSD": 2500,
+      "notes": "Accessible pipe sits at the low end; inside a finished wall, opening and patching afterwards, sits at the high end. Basis: Angi puts the average burst pipe repair at about $500, with small-area repairs as low as $150; published 2026 cost guides put in-wall burst repair at $1,000–$2,000 and up, with complex jobs reaching $4,000",
+      "updated": "2026-12-27"
+    },
+    {
+      "guide": "Hot Water in Toilet? Causes, Crossover & How to Fix It",
       "guideUrl": "/water-waste/plumbing/hot-water-in-toilet-tank/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "hot water in toilet tank",
+      "keyword": "hot water in toilet",
       "item": "Anti-sweat tempering valve replaced by a plumber",
       "cost": "$150–$600",
       "costLowUSD": 150,
       "costHighUSD": 600,
       "notes": "Valve itself is $60–$150; access through a wall or ceiling pushes the price up",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
+      "guide": "Hot Water in Toilet? Causes, Crossover & How to Fix It",
       "guideUrl": "/water-waste/plumbing/hot-water-in-toilet-tank/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "hot water in toilet tank",
+      "keyword": "hot water in toilet",
       "item": "Check valves on fixture stops, DIY",
       "cost": "$20–$50",
       "costLowUSD": 20,
       "costHighUSD": 50,
       "notes": "Per fixture; a stopgap that can mask a worn cartridge, so fix the cartridge first if you find one",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
+      "guide": "Hot Water in Toilet? Causes, Crossover & How to Fix It",
       "guideUrl": "/water-waste/plumbing/hot-water-in-toilet-tank/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "hot water in toilet tank",
+      "keyword": "hot water in toilet",
       "item": "Reroute a truly mis-piped toilet supply",
       "cost": "$400–$1,200",
       "costLowUSD": 400,
       "costHighUSD": 1200,
-      "notes": "Only for a confirmed wrong-pipe job; get the crossover hunt in writing before you approve this",
-      "updated": "2026-12-11"
+      "notes": "Only for a confirmed wrong-pipe job; get the crossover check in writing before you approve this",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
+      "guide": "Hot Water in Toilet? Causes, Crossover & How to Fix It",
       "guideUrl": "/water-waste/plumbing/hot-water-in-toilet-tank/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "hot water in toilet tank",
+      "keyword": "hot water in toilet",
       "item": "Shower cartridge fitted by a plumber",
       "cost": "$150–$450",
       "costLowUSD": 150,
       "costHighUSD": 450,
       "notes": "Mostly labor and the visit; higher if the old cartridge is seized in the valve body",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Hot Water in the Toilet Tank? Hunt the Crossover First",
+      "guide": "Hot Water in Toilet? Causes, Crossover & How to Fix It",
       "guideUrl": "/water-waste/plumbing/hot-water-in-toilet-tank/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "hot water in toilet tank",
+      "keyword": "hot water in toilet",
       "item": "Shower or tub cartridge, part only (DIY)",
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
       "notes": "Price depends on brand; bring the old cartridge to match the replacement exactly",
-      "updated": "2026-12-11"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Hot Water Recirculating Pump Noise? What Each Sound Means",
@@ -36083,76 +36237,6 @@
       "costLowUSD": 25,
       "costHighUSD": 60,
       "notes": "Switches the cable off above the mid-40s. Pays for itself in about a season on any run longer than 25 feet",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How Much Does It Cost to Thaw Frozen Pipes in 2026?",
-      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how much does it cost to thaw frozen pipes",
-      "item": "DIY thaw (hair dryer, heating pad, hot towels)",
-      "cost": "$0–$40",
-      "costLowUSD": 0,
-      "costHighUSD": 40,
-      "notes": "Free with tools you own. The $40 end buys a length of heat tape or a heating pad. Your real cost is one to three hours of slow, careful warming",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How Much Does It Cost to Thaw Frozen Pipes in 2026?",
-      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how much does it cost to thaw frozen pipes",
-      "item": "Emergency or after-hours thaw visit",
-      "cost": "$300–$800",
-      "costLowUSD": 300,
-      "costHighUSD": 800,
-      "notes": "Nights, weekends, and holidays carry a call-out fee plus rates 1.5 to 3 times standard. This is the Sunday-morning price, and it is still cheaper than a burst",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How Much Does It Cost to Thaw Frozen Pipes in 2026?",
-      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how much does it cost to thaw frozen pipes",
-      "item": "If the pipe already burst: section repair (accessible pipe)",
-      "cost": "$150–$1,000",
-      "costLowUSD": 150,
-      "costHighUSD": 1000,
-      "notes": "A different job from thawing: cut out and replace the split section where you can reach it. Angi's national average for burst pipe repair is about $500, and a reachable split sits at the low end of this band",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How Much Does It Cost to Thaw Frozen Pipes in 2026?",
-      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how much does it cost to thaw frozen pipes",
-      "item": "If the pipe already burst: section repair (pipe in a finished wall)",
-      "cost": "$1,000–$2,500+",
-      "costLowUSD": 1000,
-      "costHighUSD": 2500,
-      "notes": "The same repair behind finished drywall, including opening the wall and patching it afterward. Water damage cleanup is separate again: Angi puts most restoration jobs at $1,400 to $6,400",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "How Much Does It Cost to Thaw Frozen Pipes in 2026?",
-      "guideUrl": "/water-waste/plumbing/how-much-does-it-cost-to-thaw-frozen-pipes/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "how much does it cost to thaw frozen pipes",
-      "item": "Plumber thaw-only visit, standard hours",
-      "cost": "$100–$500",
-      "costLowUSD": 100,
-      "costHighUSD": 500,
-      "notes": "Pipe intact, thaw only. Advertised flat thaw fees sit near $100 for an easy, reachable freeze; most visits price by the hour with a first-hour minimum, and hard access pushes toward $500",
       "updated": "2026-11-19"
     },
     {
@@ -39768,76 +39852,6 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Shower Makes a High-Pitched Whistling Noise: Find the Part",
-      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "shower makes a high-pitched whistling noise",
-      "item": "Clean or replace the showerhead (DIY)",
-      "cost": "$5–$75",
-      "costLowUSD": 5,
-      "costHighUSD": 75,
-      "notes": "Vinegar and a brush cost almost nothing; a basic replacement head runs $25–$75 and needs no wall work (Source: Home Depot listings)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Shower Makes a High-Pitched Whistling Noise: Find the Part",
-      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "shower makes a high-pitched whistling noise",
-      "item": "Hose-bib pressure gauge (DIY test)",
-      "cost": "$12–$18",
-      "costLowUSD": 12,
-      "costHighUSD": 18,
-      "notes": "Reusable for every pressure question in the house; a lazy-hand model records the highest overnight reading (Source: Home Depot listings)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Shower Makes a High-Pitched Whistling Noise: Find the Part",
-      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "shower makes a high-pitched whistling noise",
-      "item": "Pressure-reducing valve replacement by a plumber",
-      "cost": "$350–$650",
-      "costLowUSD": 350,
-      "costHighUSD": 650,
-      "notes": "For a failing regulator on the main; price moves with access, pipe size, and whether a bypass or gauge port is fitted (Source: HomeGuide)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Shower Makes a High-Pitched Whistling Noise: Find the Part",
-      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "shower makes a high-pitched whistling noise",
-      "item": "Shower cartridge replacement (plumber-fitted price)",
-      "cost": "$180–$350",
-      "costLowUSD": 180,
-      "costHighUSD": 350,
-      "notes": "The cartridge itself is often $35–$85; the bill rises if the old cartridge is seized or the valve is an uncommon model (Source: Angi and HomeGuide)",
-      "updated": "2026-11-20"
-    },
-    {
-      "guide": "Shower Makes a High-Pitched Whistling Noise: Find the Part",
-      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "shower makes a high-pitched whistling noise",
-      "item": "Tub-spout diverter replacement (DIY)",
-      "cost": "$20–$55",
-      "costLowUSD": 20,
-      "costHighUSD": 55,
-      "notes": "Price depends on slip-on versus threaded spout; match the stub-out length and diameter before you buy (Source: Home Depot listings)",
-      "updated": "2026-11-20"
-    },
-    {
       "guide": "Shower Water Smells Musty at First: The Cup Test Tells All",
       "guideUrl": "/water-waste/plumbing/shower-water-smells-musty-for-the-first-seconds/",
       "category": "water-waste",
@@ -41252,7 +41266,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Well Pressure Tank Replacement Cost 2026: Free Check First",
+      "guide": "Well Pressure Tank Replacement: DIY Guide & Cost 2026",
       "guideUrl": "/water-waste/well-water/well-pressure-tank-replacement-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41263,10 +41277,10 @@
       "costLowUSD": 0,
       "costHighUSD": 25,
       "notes": "Tire gauge plus a bicycle pump or small compressor you may already own. If the bladder is sound, this is the whole repair. Source: Home Depot tire gauge listing named in this guide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Well Pressure Tank Replacement Cost 2026: Free Check First",
+      "guide": "Well Pressure Tank Replacement: DIY Guide & Cost 2026",
       "guideUrl": "/water-waste/well-water/well-pressure-tank-replacement-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41277,10 +41291,10 @@
       "costLowUSD": 1100,
       "costHighUSD": 3500,
       "notes": "A large 81 to 86 gallon tank installed runs $1,100 to $1,900; a new tank tee package, galvanized-to-bladder conversion plumbing, or difficult access push a job toward this band. Source: HomeGuide large tank figures named in this guide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Well Pressure Tank Replacement Cost 2026: Free Check First",
+      "guide": "Well Pressure Tank Replacement: DIY Guide & Cost 2026",
       "guideUrl": "/water-waste/well-water/well-pressure-tank-replacement-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41291,10 +41305,10 @@
       "costLowUSD": 600,
       "costHighUSD": 1200,
       "notes": "Tank, $125–$400 labor, fittings, and haul-away. Most straightforward swaps land here, inside the wider $400–$1,500 range. Source: Angi and HomeGuide installed tank figures named in this guide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Well Pressure Tank Replacement Cost 2026: Free Check First",
+      "guide": "Well Pressure Tank Replacement: DIY Guide & Cost 2026",
       "guideUrl": "/water-waste/well-water/well-pressure-tank-replacement-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41305,10 +41319,10 @@
       "costLowUSD": 250,
       "costHighUSD": 700,
       "notes": "Budget brands sit at the low end, Amtrol and Flexcon at the high end. Price follows drawdown and warranty, not just gallons. Source: Angi well tank replacement guide named in this guide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Well Pressure Tank Replacement Cost 2026: Free Check First",
+      "guide": "Well Pressure Tank Replacement: DIY Guide & Cost 2026",
       "guideUrl": "/water-waste/well-water/well-pressure-tank-replacement-cost/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
@@ -41319,7 +41333,7 @@
       "costLowUSD": 600,
       "costHighUSD": 1100,
       "notes": "For pumps around 15 gpm or houses that need longer pump runs. Two smaller tanks teed together are an alternative. Source: HomeGuide pressure tank figures named in this guide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Well Pressure Tank Sweating? When It Is Normal and When Not",
@@ -42092,102 +42106,74 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "guide": "Why Does My Shower Head Whistle? Causes & Quick Fixes",
+      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Dip tube replaced (pro), if the heater is the real culprit",
-      "cost": "$100–$300",
-      "costLowUSD": 100,
-      "costHighUSD": 300,
-      "notes": "Part $10–$30, the spread between the two guides: HomeGuide puts the part at $10–$20 and ABS Pipes at $10–$30. The rest is one to two hours of labor to drain the tank and pull the cold inlet. Basis: HomeGuide and ABS Pipes (November 2026) both put professional replacement at $100–$300; Angi's average is about $150. Only worth it on a tank young enough to justify keeping",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "DIY thaw of an exposed line (hair dryer, towels, an hour of patience)",
-      "cost": "$0–$20",
-      "costLowUSD": 0,
-      "costHighUSD": 20,
-      "notes": "Costs nothing if you own a hair dryer. A basic heating pad runs about $15–$20 at a big-box store (Sunbeam standard pad $18.54 at Walmart, November 2026) and will serve every cold snap after it",
-      "updated": "2026-11-19"
-    },
-    {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
-      "category": "water-waste",
-      "categoryName": "Water & Waste",
-      "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Foam sleeves and heat tape on the exposed run (DIY)",
-      "cost": "$25–$75",
-      "costLowUSD": 25,
+      "keyword": "why does my shower head whistle",
+      "item": "Clean or replace the showerhead (DIY)",
+      "cost": "$5–$75",
+      "costLowUSD": 5,
       "costHighUSD": 75,
-      "notes": "The permanent fix for the stretch that froze. Basis: Frost King 18 ft Automatic Electric Heat Cable Kit HC18A $42.48 at Home Depot (November 2026); foam sleeves run about $0.50–$2 per foot. Sleeves alone sit near the low end; cable plus sleeves sit near the high end",
-      "updated": "2026-11-19"
+      "notes": "Vinegar and a brush cost almost nothing; a basic replacement head runs $25–$75 and needs no wall work (Source: Home Depot listings)",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "guide": "Why Does My Shower Head Whistle? Causes & Quick Fixes",
+      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Plumber service call to locate and thaw a frozen line",
-      "cost": "$150–$400",
-      "costLowUSD": 150,
-      "costHighUSD": 400,
-      "notes": "Higher when the freeze is inside a wall and the plumber has to open drywall to reach it. Basis: Angi puts a simple thaw at a flat fee of about $100; ABS Pipes puts standard professional thawing at $200–$600; a cold-snap visit lands between the two. Ask whether the visit includes checking the rest of the run for splits",
-      "updated": "2026-11-19"
+      "keyword": "why does my shower head whistle",
+      "item": "Hose-bib pressure gauge (DIY test)",
+      "cost": "$12–$18",
+      "costLowUSD": 12,
+      "costHighUSD": 18,
+      "notes": "Reusable for every pressure question in the house; a lazy-hand model records the highest overnight reading (Source: Home Depot listings)",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "guide": "Why Does My Shower Head Whistle? Causes & Quick Fixes",
+      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Split pipe repair (pro), accessible pipe",
-      "cost": "$150–$1,000",
-      "costLowUSD": 150,
-      "costHighUSD": 1000,
-      "notes": "Cutting out and replacing the split section of copper or PEX. Basis: Angi puts the average burst pipe repair at about $500, with small-area repairs as low as $150; most of the bill is labor",
-      "updated": "2026-11-19"
+      "keyword": "why does my shower head whistle",
+      "item": "Pressure-reducing valve replacement by a plumber",
+      "cost": "$350–$650",
+      "costLowUSD": 350,
+      "costHighUSD": 650,
+      "notes": "For a failing regulator on the main; price moves with access, pipe size, and whether a bypass or gauge port is fitted (Source: HomeGuide)",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "guide": "Why Does My Shower Head Whistle? Causes & Quick Fixes",
+      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Split pipe repair (pro), inside a finished wall",
-      "cost": "$1,000–$2,500+",
-      "costLowUSD": 1000,
-      "costHighUSD": 2500,
-      "notes": "Includes opening the wall and patching it afterwards. Basis: published 2026 cost guides put in-wall burst repair at $1,000–$2,000 and up, with complex jobs reaching $4,000",
-      "updated": "2026-11-19"
+      "keyword": "why does my shower head whistle",
+      "item": "Shower cartridge replacement, fitted by a plumber (part alone $35–$85)",
+      "cost": "$180–$350",
+      "costLowUSD": 180,
+      "costHighUSD": 350,
+      "notes": "The cartridge itself is often $35–$85; the bill rises if the old cartridge is seized or the valve is an uncommon model (Source: Angi and HomeGuide)",
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Why Is My Hot Water Frozen but Cold Works? The Fixture Test",
-      "guideUrl": "/water-waste/plumbing/why-is-my-hot-water-frozen-but-cold-works/",
+      "guide": "Why Does My Shower Head Whistle? Causes & Quick Fixes",
+      "guideUrl": "/water-waste/plumbing/shower-makes-a-high-pitched-whistling-noise/",
       "category": "water-waste",
       "categoryName": "Water & Waste",
       "subcategory": "plumbing",
-      "keyword": "why is my hot water frozen but cold works",
-      "item": "Water damage cleanup after a burst",
-      "cost": "$1,500–$8,000+",
-      "costLowUSD": 1500,
-      "costHighUSD": 8000,
-      "notes": "Drying, flooring, and mold remediation: the bill the careful thaw avoids. Basis: 2026 cost-guide data puts water damage restoration at $1,000–$5,000 and drying with remediation at $1,500–$6,000 and up, before flooring and cabinetry; Angi's national average restoration job is about $3,860",
-      "updated": "2026-11-19"
+      "keyword": "why does my shower head whistle",
+      "item": "Tub-spout diverter replacement (DIY)",
+      "cost": "$20–$55",
+      "costLowUSD": 20,
+      "costHighUSD": 55,
+      "notes": "Price depends on slip-on versus threaded spout; match the stub-out length and diameter before you buy (Source: Home Depot listings)",
+      "updated": "2026-12-27"
     },
     {
       "guide": "Why Is My Toilet Tank Sweating? The 10-Minute Leak Test",
@@ -44878,7 +44864,7 @@
       "updated": "2026-11-20"
     },
     {
-      "guide": "Water Heater Leaking at the Element After a Swap? Reseat",
+      "guide": "Water Heater Leaking at Heating Element? Fix the Seal",
       "guideUrl": "/water-heater/tank/water-heater-leaking-from-heating-element-after-replacement/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -44889,10 +44875,10 @@
       "costLowUSD": 8,
       "costHighUSD": 15,
       "notes": "5-inch wrench made for the job (Camco 09883); a regular socket often slips on the hex. Source: Home Depot retail listings.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Water Heater Leaking at the Element After a Swap? Reseat",
+      "guide": "Water Heater Leaking at Heating Element? Fix the Seal",
       "guideUrl": "/water-heater/tank/water-heater-leaking-from-heating-element-after-replacement/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -44903,10 +44889,10 @@
       "costLowUSD": 600,
       "costHighUSD": 3100,
       "notes": "The bill when the tank boss is pitted or warped and no gasket will ever seal; 40-gallon jobs sit at the low end, 50-gallon at the top. Source: HomeGuide.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Water Heater Leaking at the Element After a Swap? Reseat",
+      "guide": "Water Heater Leaking at Heating Element? Fix the Seal",
       "guideUrl": "/water-heater/tank/water-heater-leaking-from-heating-element-after-replacement/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -44917,10 +44903,10 @@
       "costLowUSD": 15,
       "costHighUSD": 60,
       "notes": "Price moves with wattage and fold-back vs straight loop; gasket is included; premium and titanium elements sit at the top of the range. Source: Angi and Home Depot retail listings.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Water Heater Leaking at the Element After a Swap? Reseat",
+      "guide": "Water Heater Leaking at Heating Element? Fix the Seal",
       "guideUrl": "/water-heater/tank/water-heater-leaking-from-heating-element-after-replacement/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -44931,10 +44917,10 @@
       "costLowUSD": 200,
       "costHighUSD": 450,
       "notes": "Mostly labor and the drain-down; after-hours calls sit at the top of the range. Source: Angi.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
-      "guide": "Water Heater Leaking at the Element After a Swap? Reseat",
+      "guide": "Water Heater Leaking at Heating Element? Fix the Seal",
       "guideUrl": "/water-heater/tank/water-heater-leaking-from-heating-element-after-replacement/",
       "category": "water-heater",
       "categoryName": "Water Heater",
@@ -44945,7 +44931,7 @@
       "costLowUSD": 3,
       "costHighUSD": 8,
       "notes": "Buy two so a pinched one does not end the job. Source: unverified against a published retail listing, as stated in the methodology caveat.",
-      "updated": "2026-11-20"
+      "updated": "2026-12-27"
     },
     {
       "guide": "Water Heater Leaking From the Bottom? Find the Source First",
