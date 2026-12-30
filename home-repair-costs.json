@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "guidesCovered": 661,
   "rows": 3281,
   "data": [
@@ -21900,7 +21900,7 @@
       "cost": "$200–$350",
       "costLowUSD": 200,
       "costHighUSD": 350,
-      "notes": "The starting point when puffs persist; confirms blockage, creosote, joint leaks, and whether the flue size matches the stove",
+      "notes": "Sweep plus inspection visit",
       "updated": "2026-11-19"
     },
     {
@@ -21914,7 +21914,7 @@
       "cost": "$100–$250",
       "costLowUSD": 100,
       "costHighUSD": 250,
-      "notes": "Leaking gaskets let puffs out and let uncontrolled air in; a cheap repair that should be ruled out before anyone quotes a liner",
+      "notes": "Fitted by a sweep",
       "updated": "2026-11-19"
     },
     {
@@ -21928,7 +21928,7 @@
       "cost": "$300–$500",
       "costLowUSD": 300,
       "costHighUSD": 500,
-      "notes": "Worth it after strong puffs, a chimney fire, or before relining; shows cracked tiles, gaps, and hidden damage a visual check misses",
+      "notes": "Camera scan included",
       "updated": "2026-11-19"
     },
     {
@@ -21942,7 +21942,7 @@
       "cost": "$250–$700",
       "costLowUSD": 250,
       "costHighUSD": 700,
-      "notes": "Part alone often $100–$250; the fix when cracking a window cures the puffing and exhaust fans are starving the stove",
+      "notes": "Part plus installation",
       "updated": "2026-11-19"
     },
     {
@@ -21956,7 +21956,7 @@
       "cost": "$2,000–$4,500",
       "costLowUSD": 2000,
       "costHighUSD": 4500,
-      "notes": "The main mechanical fix for an oversized masonry flue; price swings with chimney height, access, and whether old tile must be broken out",
+      "notes": "Installed, insulated stainless",
       "updated": "2026-11-19"
     },
     {
