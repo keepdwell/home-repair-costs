@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "guidesCovered": 661,
   "rows": 3281,
   "data": [
@@ -22642,7 +22642,7 @@
       "cost": "$75–$200",
       "costLowUSD": 75,
       "costHighUSD": 200,
-      "notes": "Book in March for the full inspection-and-cleaning visit at shoulder-season prices, not the July emergency rate (Angi, 2026)",
+      "notes": "March booking, shoulder-season rate (Angi, 2026)",
       "updated": "2026-12-28"
     },
     {
@@ -22656,7 +22656,7 @@
       "cost": "$130–$380",
       "costLowUSD": 130,
       "costHighUSD": 380,
-      "notes": "Standard sweep with a Level 1 inspection; national average about $254 (Angi, 2026). Creosote-heavy flues cost more, and a Level 2 camera inspection runs about $260–$460",
+      "notes": "Sweep with Level 1 inspection; average about $254 (Angi, 2026)",
       "updated": "2026-12-28"
     },
     {
@@ -22670,7 +22670,7 @@
       "cost": "$70–$200",
       "costLowUSD": 70,
       "costHighUSD": 200,
-      "notes": "Book in September; the same visit in the first cold snap comes with a waiting list. See our furnace tune-up cost guide for what the visit should include (HomeGuide, 2026)",
+      "notes": "September booking, before the cold-snap waiting list (HomeGuide, 2026)",
       "updated": "2026-12-28"
     },
     {
@@ -22684,7 +22684,7 @@
       "cost": "$120–$235",
       "costLowUSD": 120,
       "costHighUSD": 235,
-      "notes": "Angi's 2026 national range, average job about $168. One-story DIY is free; two-story ladder work is the case for paying",
+      "notes": "Per visit, twice a year; average about $168 (Angi, 2026)",
       "updated": "2026-12-28"
     },
     {
@@ -22698,7 +22698,7 @@
       "cost": "$300–$600",
       "costLowUSD": 300,
       "costHighUSD": 600,
-      "notes": "National average about $428 (Angi, 2026); a 1,000-gallon tank typically runs $325–$700. Budgeted yearly, that is roughly $100–$150 a year",
+      "notes": "Every 3 to 5 years; average about $428 (Angi, 2026)",
       "updated": "2026-12-28"
     },
     {
