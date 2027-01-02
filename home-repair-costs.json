@@ -3,7 +3,7 @@
   "description": "US homeowner repair and maintenance cost ranges compiled from KeepDwell's published guides. Each row is one costed item from one guide, with the guide's own cost text, parsed USD low/high where the text states figures, and a link to the source guide.",
   "license": "CC-BY-4.0",
   "attribution": "KeepDwell (https://keepdwell.com/cost-index/)",
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "guidesCovered": 661,
   "rows": 3281,
   "data": [
@@ -16878,7 +16878,7 @@
       "updated": "2026-11-19"
     },
     {
-      "guide": "Pellet Stove Clinkers in the Burn Pot: Why They Form",
+      "guide": "Pellet Stove Clinkers: What They Are & How to Stop Them",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-clinkers-in-burn-pot/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16888,11 +16888,11 @@
       "cost": "$15–$60",
       "costLowUSD": 15,
       "costHighUSD": 60,
-      "notes": "A stiff scraper or old wood chisel you already own does the chipping; budget for the ash-rated vacuum and fine filter if you do not have one, never a household vacuum",
-      "updated": "2026-11-19"
+      "notes": "Scraper plus ash-rated filtration",
+      "updated": "2027-01-01"
     },
     {
-      "guide": "Pellet Stove Clinkers in the Burn Pot: Why They Form",
+      "guide": "Pellet Stove Clinkers: What They Are & How to Stop Them",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-clinkers-in-burn-pot/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16902,11 +16902,11 @@
       "cost": "$300–$550",
       "costLowUSD": 300,
       "costHighUSD": 550,
-      "notes": "Part plus labor when weak airflow, not fuel, is the proven cause; ask for the old blower's condition and the new one's part number on the invoice",
-      "updated": "2026-11-19"
+      "notes": "Part plus labor, proven cause only",
+      "updated": "2027-01-01"
     },
     {
-      "guide": "Pellet Stove Clinkers in the Burn Pot: Why They Form",
+      "guide": "Pellet Stove Clinkers: What They Are & How to Stop Them",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-clinkers-in-burn-pot/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16916,11 +16916,11 @@
       "cost": "$175–$350",
       "costLowUSD": 175,
       "costHighUSD": 350,
-      "notes": "One visit should include a full clean, blower and vent check, gasket check, and the stove run on your pellets while the tech watches the flame; get the findings in writing",
-      "updated": "2026-11-19"
+      "notes": "Clean, checks and run test",
+      "updated": "2027-01-01"
     },
     {
-      "guide": "Pellet Stove Clinkers in the Burn Pot: Why They Form",
+      "guide": "Pellet Stove Clinkers: What They Are & How to Stop Them",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-clinkers-in-burn-pot/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16930,11 +16930,11 @@
       "cost": "$300–$425",
       "costLowUSD": 300,
       "costHighUSD": 425,
-      "notes": "PFI Premium grade, 1% ash or less on the bag; standard-grade pellets run $250–$325 a ton and often cost more in cleaning and shutdowns than they save",
-      "updated": "2026-11-19"
+      "notes": "Premium grade, low ash",
+      "updated": "2027-01-01"
     },
     {
-      "guide": "Pellet Stove Clinkers in the Burn Pot: Why They Form",
+      "guide": "Pellet Stove Clinkers: What They Are & How to Stop Them",
       "guideUrl": "/heating-cooling/fireplace-chimney/pellet-stove-clinkers-in-burn-pot/",
       "category": "heating-cooling",
       "categoryName": "Heating & Cooling",
@@ -16944,8 +16944,8 @@
       "cost": "$60–$340",
       "costLowUSD": 60,
       "costHighUSD": 340,
-      "notes": "Part only, model-specific; Harman, Englander and Quadra-Fire pots differ, so match the exact model and check whether yours is a removable liner or a whole pot. Aftermarket liners run about $60–$75; an OEM cast weldment runs to about $340",
-      "updated": "2026-11-19"
+      "notes": "Part only, model-specific",
+      "updated": "2027-01-01"
     },
     {
       "guide": "Pellet Stove Glass Dirty Fast: One Fault Behind the Soot",
